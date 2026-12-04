@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T09:24:55.039537+00:00",
+  "generatedAt": "2026-12-04T20:03:44.252209+00:00",
   "model": "glm-4-flash",
   "sourceStats": [
     {
@@ -47,8 +47,8 @@
     {
       "id": "gn-cn",
       "name": "Google 新闻 · 中文",
-      "count": 20,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "id": "weibo",
@@ -59,7 +59,7 @@
     {
       "id": "zhihu",
       "name": "知乎热榜",
-      "count": 12,
+      "count": 18,
       "ok": true
     },
     {
@@ -90,43 +90,492 @@
   "sections": {
     "international": {
       "title": "国际热点 20",
-      "digest": "今日国际局势呈现出多领域多方面的复杂态势。地缘政治方面，基辅中心区遭受袭击及委内瑞拉政治局势的动态变化值得关注。经济领域，印度央行加息及AI焦虑推动伦敦股市超越美国纳斯达克显示全球经济的不确定性。环境问题方面，全球气温升温及气候目标调整成为焦点。此外，印尼稀土储备的发现、梵蒂冈宗教团体成员的虐待问题等，都反映了当前国际形势的多样性和复杂性。",
+      "digest": "今日国际局势呈现出多领域紧张与变革并存的态势。地缘政治方面，俄罗斯核中心爆炸事件引发国际关注，克里姆林宫利用虚假录音阻止乌克兰谈判，显示出地区紧张局势加剧。以色列前军长寻求组建新政府，乌尔夫·克勒斯特松再次出任瑞典首相，反映出政治局势的不确定性。经济领域，美国10年期国债收益率下滑，比特币面临量子威胁，凸显全球经济波动。社会事件方面，肯尼亚野生动物保护区负责人被捕引发保护辩论，西班牙实行大赦，百万移民申请合法身份，反映出社会问题的复杂性和多元性。总体而言，当前国际局势充满变数，值得持续关注。",
       "totalSelected": 20,
       "items": [
         {
-          "title": "基辅中心区遭受袭击后的后果",
-          "titleOrig": "The Aftermath of a Strike in Central Kyiv",
-          "url": "https://www.nytimes.com/video/world/europe/100000011320902/the-aftermath-of-a-strike-in-central-kyiv.html",
+          "title": "克里姆林宫利用虚假录音阻止欧洲参与乌克兰谈判",
+          "titleOrig": "Kremlin Seizes on Implausible ‘Transcript’ to Block Europe From Ukraine Talks",
+          "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html",
           "source": "NYT World",
           "sourceId": "nyt",
           "tier": "s",
           "cat": "intl",
           "region": "美国",
           "lang": "en",
-          "publishedAt": "2026-12-03T10:31:51+00:00",
-          "desc": "Amid intensifying Russian strikes on Kyiv, Ukraine, in recent months, two strikes hit the very center of the city, an area long considered relatively safe. The attacks on Kyiv and its suburbs killed at least 10 and injured dozens, according to Ukrainian officials. Constant Méheut reports from the sc",
+          "publishedAt": "2026-12-04T16:33:03+00:00",
+          "desc": "A supposed conversation between the leaders of France and Britain is widely considered bogus. Moscow says it is proof of anti-Russia scheming.",
           "hotLabel": "",
-          "summary": "在基辅持续遭受俄罗斯袭击的情况下，市中心两次遭受打击，造成至少10人死亡，数十人受伤。",
-          "analysis": "基辅市中心遭受袭击反映了乌克兰战争的残酷性。这一事件表明，即使在被认为是相对安全的区域，战争也可能带来不可预测的破坏。对乌克兰而言，这加剧了国内的人道主义危机，并可能削弱其抵抗能力。对国际格局而言，这可能会加剧国际社会对乌克兰冲突的关注，并可能促使更多国家对俄罗斯施加制裁。未来，乌克兰战争可能进一步升级，对地区安全产生深远影响。",
+          "summary": "俄罗斯利用假录音指控法国和英国反俄，阻止欧洲参与乌克兰谈判。",
+          "analysis": "克里姆林宫的这一行为显示了俄罗斯在国际舞台上的策略，试图通过虚假信息来阻止国际社会对乌克兰问题的介入。这反映了俄罗斯与欧洲在乌克兰问题上的严重对立，可能加剧乌克兰局势的复杂性和紧张度。后续可能看到乌克兰问题在国际舞台上的进一步紧张。",
           "keywords": [
-            "乌克兰战争",
-            "基辅袭击",
-            "人道主义危机",
-            "国际制裁",
-            "地区安全"
+            "俄罗斯",
+            "乌克兰",
+            "欧洲",
+            "政治策略",
+            "虚假信息"
           ],
           "category": "international",
           "importance": 90,
           "sources": [
             {
               "name": "NYT World",
-              "url": "https://www.nytimes.com/video/world/europe/100000011320902/the-aftermath-of-a-strike-in-central-kyiv.html"
+              "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html"
             }
           ],
           "rank": 1
         },
         {
-          "title": "西班牙让100万移民申请大赦：一位无证移民的故事",
+          "title": "俄罗斯顶级核武器中心发生爆炸，造成5人死亡",
+          "titleOrig": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
+          "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
+          "source": "NYT World",
+          "sourceId": "nyt",
+          "tier": "s",
+          "cat": "intl",
+          "region": "美国",
+          "lang": "en",
+          "publishedAt": "2026-12-04T18:14:41+00:00",
+          "desc": "The authorities said that the situation was under control.",
+          "hotLabel": "",
+          "summary": "俄罗斯顶级核武器中心发生爆炸，当局称情况已得到控制。",
+          "analysis": "俄罗斯顶级核武器中心的爆炸事件可能对国际核安全产生重大影响。这一事件可能引发国际社会对俄罗斯核安全能力的担忧，并可能影响国际核不扩散体系的稳定性。后续可能看到国际社会对俄罗斯核安全的进一步关注。",
+          "keywords": [
+            "俄罗斯",
+            "核武器中心",
+            "爆炸",
+            "核安全",
+            "国际关注"
+          ],
+          "category": "international",
+          "importance": 90,
+          "sources": [
+            {
+              "name": "NYT World",
+              "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "title": "俄罗斯核研究中心爆炸致5人死亡",
+          "titleOrig": "Explosion at Russian nuclear research center kills 5 employees",
+          "url": "https://www.dw.com/en/explosion-at-russian-nuclear-research-center-kills-5-employees/a-80138476?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "tier": "a",
+          "cat": "intl",
+          "region": "德国",
+          "lang": "en",
+          "publishedAt": "2026-12-04T12:17:00+00:00",
+          "desc": "The five people killed worked at an \"experimental assembly site\" in the secretive Russian city of Sarov.",
+          "hotLabel": "",
+          "summary": "俄罗斯秘密城市萨拉夫的核研究中心发生爆炸，造成5人死亡。",
+          "analysis": "俄罗斯核研究中心的爆炸事件表明了该领域潜在的安全风险。这一事件可能对俄罗斯的国际形象和核安全标准产生负面影响，并可能引发国际社会对俄罗斯核设施安全的关注。后续可能对俄罗斯核能领域的监管和安全措施产生重大影响。",
+          "keywords": [
+            "俄罗斯",
+            "核安全",
+            "爆炸",
+            "国际影响"
+          ],
+          "category": "international",
+          "importance": 90,
+          "sources": [
+            {
+              "name": "Deutsche Welle",
+              "url": "https://www.dw.com/en/explosion-at-russian-nuclear-research-center-kills-5-employees/a-80138476?maca=en-rss-en-all-1573-rdf"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "title": "俄罗斯核中心爆炸，五人死亡",
+          "titleOrig": "Five killed in explosion at Russian nuclear centre, officials say",
+          "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "sourceId": "bbc",
+          "tier": "s",
+          "cat": "intl",
+          "region": "英国",
+          "lang": "en",
+          "publishedAt": "2026-12-04T18:19:52+00:00",
+          "desc": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
+          "hotLabel": "",
+          "summary": "俄罗斯一核中心发生爆炸，造成五人死亡。",
+          "analysis": "这起爆炸事件凸显了核安全的重要性。俄罗斯作为核大国，其核设施的安全问题不仅关系到本国，也对国际核安全构成挑战。事件后，国际社会可能会加强对俄罗斯核设施的监督，同时这也可能影响国际核不扩散的进程。后续可能包括对事故原因的调查和国际合作。",
+          "keywords": [
+            "俄罗斯",
+            "核安全",
+            "国际关系",
+            "核不扩散"
+          ],
+          "category": "international",
+          "importance": 90,
+          "sources": [
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "title": "以色列前军长寻求组建新政府",
+          "titleOrig": "Eisenkot Says He Hopes to Have New Israel Government in Place in the Next Week",
+          "url": "https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html",
+          "source": "NYT World",
+          "sourceId": "nyt",
+          "tier": "s",
+          "cat": "intl",
+          "region": "美国",
+          "lang": "en",
+          "publishedAt": "2026-12-04T17:47:34+00:00",
+          "desc": "Gadi Eisenkot, the former military chief looking to oust Prime Minister Benjamin Netanyahu, sought to reassure voters as he tries to secure the backing of an ultra-Orthodox party.",
+          "hotLabel": "",
+          "summary": "以色列前军长Gadi Eisenkot寻求推翻内塔尼亚胡，争取 Ultra-Orthodox 党派支持。",
+          "analysis": "Gadi Eisenkot试图推翻内塔尼亚胡，反映了以色列国内政治的激烈竞争。他寻求 Ultra-Orthodox 党派的支持，意味着以色列政治可能进一步向宗教派别倾斜。这一事件可能影响以色列国内政治稳定，并对中东地区的政治格局产生长远影响。后续可能看到以色列政治局势的进一步动荡。",
+          "keywords": [
+            "以色列",
+            "政治动荡",
+            "内塔尼亚胡",
+            "宗教派别"
+          ],
+          "category": "international",
+          "importance": 85,
+          "sources": [
+            {
+              "name": "NYT World",
+              "url": "https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html"
+            }
+          ],
+          "rank": 5
+        },
+        {
+          "title": "印尼巴布亚独立运动引发暴乱致64人死亡",
+          "titleOrig": "Riots linked to Papua independence movement in Indonesia kill at least 64",
+          "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia",
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "tier": "a",
+          "cat": "intl",
+          "region": "英国",
+          "lang": "en",
+          "publishedAt": "2026-12-04T14:46:45+00:00",
+          "desc": "Police say 69 people injured during violence that erupted after anniversary of Papua’s independence declarationTwo days of riots linked to the independence ambitions of Indonesia’s easternmost Papua region killed 64 people and displaced thousands across multiple cities, police have said.Violence eru",
+          "hotLabel": "",
+          "summary": "巴布亚独立运动引发的暴乱已致64人死亡，数千人被迫流离失所。",
+          "analysis": "巴布亚独立运动长期存在，此次暴乱反映了该地区对印尼统治的不满。事件可能加剧印尼国内民族矛盾，影响印尼与周边国家的关系。后续可能引发国际关注，对印尼的稳定和地区安全构成挑战。",
+          "keywords": [
+            "印尼",
+            "巴布亚",
+            "独立运动",
+            "暴乱",
+            "民族矛盾"
+          ],
+          "category": "international",
+          "importance": 85,
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia"
+            }
+          ],
+          "rank": 6
+        },
+        {
+          "title": "乌尔夫·克勒斯特松再次出任瑞典首相，组建少数派政府",
+          "titleOrig": "Sweden forms new government under Prime Minister Ulf Kristersson",
+          "url": "https://www.dw.com/en/sweden-forms-new-government-under-prime-minister-ulf-kristersson/a-80142310?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "tier": "a",
+          "cat": "intl",
+          "region": "德国",
+          "lang": "en",
+          "publishedAt": "2026-12-04T14:43:00+00:00",
+          "desc": "Sweden's Ulf Kristersson has begun his second term as prime minister, leading a four-party minority government after months of negotiations. Supporting Ukraine and tackling gang crime remain key priorities.",
+          "hotLabel": "",
+          "summary": "瑞典新政府成立，支持乌克兰和打击帮派犯罪为首要任务。",
+          "analysis": "乌尔夫·克勒斯特松领导的少数派政府反映了瑞典政治的分裂和复杂性。支持乌克兰表明瑞典在国际事务中的立场，可能加剧与俄罗斯的紧张关系。打击帮派犯罪是内政问题，但可能影响瑞典的社会稳定和欧洲的安全。后续可能面临政策执行和议会支持的双重挑战。",
+          "keywords": [
+            "瑞典",
+            "政府",
+            "少数派",
+            "乌克兰",
+            "帮派犯罪"
+          ],
+          "category": "international",
+          "importance": 85,
+          "sources": [
+            {
+              "name": "Deutsche Welle",
+              "url": "https://www.dw.com/en/sweden-forms-new-government-under-prime-minister-ulf-kristersson/a-80142310?maca=en-rss-en-all-1573-rdf"
+            }
+          ],
+          "rank": 7
+        },
+        {
+          "title": "肯尼亚野生动物保护区负责人被捕引发保护辩论",
+          "titleOrig": "Arrest of wildlife reserve head sparks debate over conservation in Kenya",
+          "url": "https://www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe",
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "tier": "a",
+          "cat": "intl",
+          "region": "英国",
+          "lang": "en",
+          "publishedAt": "2026-12-04T07:00:39+00:00",
+          "desc": "Justin Heath’s detention comes amid audit of Ol Pejeta after 17 black rhinos die at leading conservation site this yearOne of Kenya’s best-known wildlife conservancies has confirmed the arrest of its chief executive after the alleged discovery of illegal firearms and wildlife trophies.Justin Heath w",
+          "hotLabel": "",
+          "summary": "肯尼亚知名野生动物保护区负责人被捕，引发关于野生动物保护的讨论。",
+          "analysis": "肯尼亚野生动物保护区的负责人被捕，背后反映了该地区野生动物保护面临的严峻挑战。这一事件可能加剧肯尼亚国内对于野生动物保护与经济发展的矛盾，同时也可能影响国际社会对肯尼亚野生动物保护工作的评价。后续可能引发更多关于野生动物保护的国际合作和资金投入。",
+          "keywords": [
+            "肯尼亚",
+            "野生动物保护",
+            "非法狩猎",
+            "国际合作"
+          ],
+          "category": "international",
+          "importance": 85,
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe"
+            }
+          ],
+          "rank": 8
+        },
+        {
+          "title": "美国10年期国债收益率下滑",
+          "titleOrig": "10-year Treasury yield slides after unexpected November decline in jobs",
+          "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
+          "source": "CNBC World",
+          "sourceId": "cnbc",
+          "tier": "a",
+          "cat": "economy",
+          "region": "美国",
+          "lang": "en",
+          "publishedAt": "2026-12-04T15:50:03+00:00",
+          "desc": "Treasury yields were lower on Friday as the economy unexpectedly lost 6,000 jobs in November.",
+          "hotLabel": "",
+          "summary": "美国11月失业人数意外下降，10年期国债收益率下滑。",
+          "analysis": "这一经济数据可能反映了美国经济复苏的迹象，但同时也可能表明市场对未来经济增长的担忧。国债收益率下滑通常意味着投资者对经济前景持谨慎态度。后续可能包括对经济政策的调整和市场对经济前景的进一步评估。",
+          "keywords": [
+            "美国",
+            "经济",
+            "国债收益率",
+            "市场预期"
+          ],
+          "category": "economy",
+          "importance": 85,
+          "sources": [
+            {
+              "name": "CNBC World",
+              "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html"
+            }
+          ],
+          "rank": 9
+        },
+        {
+          "title": "委内瑞拉反对派领导人Edmundo González返回国内",
+          "titleOrig": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
+          "url": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela",
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "tier": "a",
+          "cat": "intl",
+          "region": "英国",
+          "lang": "en",
+          "publishedAt": "2026-12-04T14:14:50+00:00",
+          "desc": "The recognised winner of Venezuela's last presidential election fled the country two years ago to avoid arrestEdmundo González, the man widely believed to have beaten Nicolás Maduro in Venezuela’s stolen 2024 presidential election, has returned to the South American country after more than two years",
+          "hotLabel": "",
+          "summary": "委内瑞拉反对派领导人Edmundo González在逃离马杜罗打压后返回国内。",
+          "analysis": "Edmundo González的返回可能标志着委内瑞拉反对派力量的复兴。这一事件可能对委内瑞拉国内政治产生重要影响，并可能加剧国内的政治对立。后续可能看到委内瑞拉国内政治局势的进一步动荡。",
+          "keywords": [
+            "委内瑞拉",
+            "反对派",
+            "Edmundo González",
+            "政治对立",
+            "国内动荡"
+          ],
+          "category": "international",
+          "importance": 80,
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela"
+            }
+          ],
+          "rank": 10
+        },
+        {
+          "title": "比特币面临量子威胁，时间紧迫",
+          "titleOrig": "Bitcoin faces a race against time to prepare for quantum threat",
+          "url": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
+          "source": "CNBC World",
+          "sourceId": "cnbc",
+          "tier": "a",
+          "cat": "economy",
+          "region": "美国",
+          "lang": "en",
+          "publishedAt": "2026-12-04T18:42:58+00:00",
+          "desc": "The challenge for Bitcoin is not just cracking the quantum problem, but getting its decentralized community to agree on a solution and put it into action.",
+          "hotLabel": "",
+          "summary": "比特币面临量子计算威胁，需加快应对。",
+          "analysis": "比特币作为加密货币的代表，其安全面临挑战。量子计算的发展可能威胁比特币的安全性和价值。事件可能促使加密货币行业加快技术升级，对加密货币市场产生深远影响。",
+          "keywords": [
+            "比特币",
+            "量子计算",
+            "加密货币",
+            "安全威胁",
+            "技术升级"
+          ],
+          "category": "tech",
+          "importance": 80,
+          "sources": [
+            {
+              "name": "CNBC World",
+              "url": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html"
+            },
+            {
+              "name": "CNBC World",
+              "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html"
+            },
+            {
+              "name": "CNBC World",
+              "url": "https://www.cnbc.com/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html"
+            }
+          ],
+          "rank": 11
+        },
+        {
+          "title": "尼泊尔夏季洪水官方死亡人数超过5000人",
+          "titleOrig": "Nepal’s Official Death Toll From Summer Floods Rises Past 5,000",
+          "url": "https://www.nytimes.com/article/nepal-tibet-flood-death-toll.html",
+          "source": "NYT World",
+          "sourceId": "nyt",
+          "tier": "s",
+          "cat": "intl",
+          "region": "美国",
+          "lang": "en",
+          "publishedAt": "2026-12-04T12:38:52+00:00",
+          "desc": "Thousands of people who went missing after the deadly Himalayan landslide and glacial collapse in August were declared dead this week. Here’s what to know.",
+          "hotLabel": "",
+          "summary": "尼泊尔洪水死亡人数上升，数千人失踪。",
+          "analysis": "尼泊尔洪水事件揭示了该国的自然灾害风险和基础设施脆弱性。对于尼泊尔而言，重建和灾后恢复是一个长期挑战，可能需要国际援助。此外，这也对尼泊尔的社会和经济产生了重大影响。",
+          "keywords": [
+            "尼泊尔",
+            "洪水",
+            "死亡",
+            "自然灾害",
+            "国际援助"
+          ],
+          "category": "international",
+          "importance": 80,
+          "sources": [
+            {
+              "name": "NYT World",
+              "url": "https://www.nytimes.com/article/nepal-tibet-flood-death-toll.html"
+            }
+          ],
+          "rank": 12
+        },
+        {
+          "title": "以色列称在叙利亚南部击毙武装分子",
+          "titleOrig": "Israel Says It Killed Armed Militants in Southern Syria",
+          "url": "https://www.nytimes.com/2026/12/04/world/middleeast/israel-deadly-strike-syria.html",
+          "source": "NYT World",
+          "sourceId": "nyt",
+          "tier": "s",
+          "cat": "intl",
+          "region": "美国",
+          "lang": "en",
+          "publishedAt": "2026-12-04T17:28:55+00:00",
+          "desc": "The latest clash underscores lingering tensions with Israeli forces occupying a stretch of southern Syria since the dictator Bashar al-Assad was deposed.",
+          "hotLabel": "",
+          "summary": "以色列称在叙利亚南部击毙武装分子，加剧了与以色列占领该地区以来的紧张关系。",
+          "analysis": "以色列在叙利亚南部的行动反映了该地区复杂的地缘政治局势。这一事件可能加剧以色列与叙利亚以及周边国家之间的紧张关系，并可能影响整个中东地区的稳定。后续可能引发更多地区冲突和国际干预。",
+          "keywords": [
+            "以色列",
+            "叙利亚",
+            "武装冲突",
+            "地区稳定"
+          ],
+          "category": "international",
+          "importance": 80,
+          "sources": [
+            {
+              "name": "NYT World",
+              "url": "https://www.nytimes.com/2026/12/04/world/middleeast/israel-deadly-strike-syria.html"
+            }
+          ],
+          "rank": 13
+        },
+        {
+          "title": "缅怀奥斯卡获奖演员迈克尔·凯恩",
+          "titleOrig": "Remembering Oscar-winning actor Michael Caine",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6063485/remembering-oscar-winning-actor-michael-caine",
+          "source": "NPR News",
+          "sourceId": "npr",
+          "tier": "a",
+          "cat": "intl",
+          "region": "美国",
+          "lang": "en",
+          "publishedAt": "2026-12-04T15:33:28+00:00",
+          "desc": "Caine, who died on Dec. 1, appeared in more than 100 films over the course of his career, including Alfie, The Ipcress File and The Dark Knight Batman films. Originally broadcast in 1992 and 2010.",
+          "hotLabel": "",
+          "summary": "奥斯卡获奖演员迈克尔·凯恩逝世。",
+          "analysis": "迈克尔·凯恩是一位国际知名的演员，他的逝世对电影界是一个巨大的损失。他的作品代表了英国乃至国际电影的经典，他的去世可能会引发对电影艺术和历史的回顾。对个人而言，这可能是对一位伟大艺术家的缅怀，对电影行业而言，则可能是一个反思和纪念的时刻。",
+          "keywords": [
+            "迈克尔·凯恩",
+            "电影",
+            "艺术",
+            "缅怀"
+          ],
+          "category": "international",
+          "importance": 80,
+          "sources": [
+            {
+              "name": "NPR News",
+              "url": "https://www.npr.org/2026/12/04/nx-s1-6063485/remembering-oscar-winning-actor-michael-caine"
+            }
+          ],
+          "rank": 14
+        },
+        {
+          "title": "前特朗普国家安全顾问约翰·博尔顿因泄密被判6个月监禁",
+          "titleOrig": "John Bolton sentenced to 6 months in prison over sharing classified materials",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material",
+          "source": "NPR News",
+          "sourceId": "npr",
+          "tier": "a",
+          "cat": "intl",
+          "region": "美国",
+          "lang": "en",
+          "publishedAt": "2026-12-04T19:33:51+00:00",
+          "desc": "Bolton was a former national security adviser to President Trump who later became a staunch critic of the president.",
+          "hotLabel": "",
+          "summary": "前特朗普国家安全顾问博尔顿因泄露机密文件被判6个月监禁。",
+          "analysis": "博尔顿案件反映了美国政治斗争的激烈程度。事件可能加剧美国政治极化，对特朗普政府的外交政策产生负面影响。后续可能影响美国政治生态和外交关系。",
+          "keywords": [
+            "博尔顿",
+            "泄密",
+            "美国政治",
+            "特朗普政府",
+            "外交政策"
+          ],
+          "category": "international",
+          "importance": 75,
+          "sources": [
+            {
+              "name": "NPR News",
+              "url": "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material"
+            }
+          ],
+          "rank": 15
+        },
+        {
+          "title": "西班牙实行大赦，百万移民申请合法身份",
           "titleOrig": "Spain Let 1 Million Migrants Apply for Amnesty. This Is the Story of One.",
           "url": "https://www.nytimes.com/2026/12/04/world/europe/spain-immigrant-sanchez-legalization.html",
           "source": "NYT World",
@@ -138,605 +587,159 @@
           "publishedAt": "2026-12-04T05:01:15+00:00",
           "desc": "Juan Bedoya, an undocumented migrant in Spain, applied for legal status as part of a mass legalization scheme created by the outgoing Spanish government.",
           "hotLabel": "",
-          "summary": "西班牙前政府推出大规模合法化计划，无证移民Juan Bedoya申请合法身份。",
-          "analysis": "西班牙此举是应对国内移民压力和欧洲难民危机的一部分。这表明西班牙政府试图通过合法化移民来稳定社会，同时减轻对欧洲其他国家的依赖。对西班牙而言，这可能有助于缓解劳动力短缺问题。对欧洲来说，这可能成为处理难民问题的模板。后续可能看到更多国家效仿此政策。",
+          "summary": "西班牙实施大规模合法化计划，让无证移民申请身份。",
+          "analysis": "西班牙的这一举措反映了欧洲移民政策的转变，可能缓解西班牙的移民压力，但同时也可能引发其他国家的反应。对于移民个人而言，合法化可能改善其生活条件，但对于西班牙社会和经济的影响尚不明确。",
           "keywords": [
             "西班牙",
             "移民",
             "大赦",
             "欧洲",
-            "难民危机"
+            "政策"
           ],
           "category": "international",
-          "importance": 85,
+          "importance": 75,
           "sources": [
             {
               "name": "NYT World",
               "url": "https://www.nytimes.com/2026/12/04/world/europe/spain-immigrant-sanchez-legalization.html"
             },
             {
-              "name": "NYT World",
-              "url": "https://www.nytimes.com/2026/12/04/world/europe/turkey-antiquities.html"
-            }
-          ],
-          "rank": 2
-        },
-        {
-          "title": "中国最大规模高尔夫球场整顿突然关闭",
-          "titleOrig": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
-          "url": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html",
-          "source": "CNBC World",
-          "sourceId": "cnbc",
-          "tier": "a",
-          "cat": "economy",
-          "region": "美国",
-          "lang": "en",
-          "publishedAt": "2026-12-04T05:17:33+00:00",
-          "desc": "Golf has long had a tenuous relationship with Beijing, which has sought to build international champions while restricting golf course development.",
-          "hotLabel": "",
-          "summary": "中国高尔夫球场因政策整顿突然关闭。",
-          "analysis": "这一举措反映了北京在国际体育发展中的平衡策略，一方面寻求培养国际冠军，另一方面限制高尔夫球场的发展。这可能是为了集中资源发展其他体育项目，同时也体现了对土地资源利用的严格控制。此举可能对高尔夫产业和土地市场产生长远影响，并对国际投资者产生警示作用。后续可能继续加强对体育产业的监管。",
-          "keywords": [
-            "高尔夫球场",
-            "政策整顿",
-            "土地资源",
-            "国际体育",
-            "监管"
-          ],
-          "category": "international",
-          "importance": 85,
-          "sources": [
-            {
-              "name": "CNBC World",
-              "url": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html"
-            }
-          ],
-          "rank": 3
-        },
-        {
-          "title": "印尼发现超过2000亿美元稀土储备，普拉博沃表示",
-          "titleOrig": "Indonesia discovers over $200 billion in rare earth reserves, Prabowo says",
-          "url": "https://www.cnbc.com/2026/12/04/indonesia-rare-earth-financial-center.html",
-          "source": "CNBC World",
-          "sourceId": "cnbc",
-          "tier": "a",
-          "cat": "economy",
-          "region": "美国",
-          "lang": "en",
-          "publishedAt": "2026-12-04T06:50:38+00:00",
-          "desc": "President Prabowo Subianto said Indonesia has identified more than $200 billion in new rare earth reserves as it expands its mineral ambitions.",
-          "hotLabel": "",
-          "summary": "印尼总统普拉博沃表示，印尼发现大量稀土储备，扩大其矿业野心。",
-          "analysis": "印尼发现稀土储备，将增强其在全球稀土市场的影响力。这可能会改变全球稀土供应链，对依赖进口稀土的国家构成挑战。未来，印尼可能成为稀土出口国，对全球经济和政治格局产生影响。后续可能引发国际投资和贸易合作。",
-          "keywords": [
-            "印尼",
-            "稀土",
-            "矿业",
-            "全球供应链",
-            "经济影响"
-          ],
-          "category": "international",
-          "importance": 85,
-          "sources": [
-            {
-              "name": "CNBC World",
-              "url": "https://www.cnbc.com/2026/12/04/indonesia-rare-earth-financial-center.html"
-            }
-          ],
-          "rank": 4
-        },
-        {
-          "title": "委内瑞拉反对派领导人乌雷蒂亚返回国内",
-          "titleOrig": "Venezuela opposition leader Urrutia returns after 27 months in exile",
-          "url": "https://www.dw.com/en/venezuela-opposition-leader-urrutia-returns-after-27-months-in-exile/a-80137558?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "sourceId": "dw",
-          "tier": "a",
-          "cat": "intl",
-          "region": "德国",
-          "lang": "en",
-          "publishedAt": "2026-12-04T05:22:00+00:00",
-          "desc": "Supporters chanting \"Elections now!\" have welcomed Edmundo Gonzalez Urrutia back to Venezuela. The former presidential candidate returns to a country where Nicolas Maduro is gone and no election date has been set.",
-          "hotLabel": "",
-          "summary": "乌雷蒂亚结束流亡返回委内瑞拉，国家领导层变动，选举日期未定。",
-          "analysis": "乌雷蒂亚的回归反映了委内瑞拉国内政治斗争的持续，尼古拉斯·马杜罗的政权变动可能预示着新的选举周期的开始。这一事件对委内瑞拉国内政治格局和国际关系都将产生重要影响。后续可能出现的选举将决定委内瑞拉未来的政治走向，并对周边国家及国际社会产生连锁反应。",
-          "keywords": [
-            "委内瑞拉",
-            "政治斗争",
-            "选举",
-            "乌雷蒂亚",
-            "流亡"
-          ],
-          "category": "international",
-          "importance": 85,
-          "sources": [
-            {
-              "name": "Deutsche Welle",
-              "url": "https://www.dw.com/en/venezuela-opposition-leader-urrutia-returns-after-27-months-in-exile/a-80137558?maca=en-rss-en-all-1573-rdf"
-            }
-          ],
-          "rank": 5
-        },
-        {
-          "title": "全球气温如何进一步升温？",
-          "titleOrig": "Just How Hot Could It Get?",
-          "url": "https://www.nytimes.com/2026/12/03/climate/just-how-hot-could-it-get.html",
-          "source": "NYT World",
-          "sourceId": "nyt",
-          "tier": "s",
-          "cat": "intl",
-          "region": "美国",
-          "lang": "en",
-          "publishedAt": "2026-12-03T18:50:45+00:00",
-          "desc": "Average global temperatures have broken an ominous record over the last two weeks. Here is what to expect over the next year or so.",
-          "hotLabel": "",
-          "summary": "过去两周全球平均气温创下新纪录，未来一年或更长时间将面临何种影响。",
-          "analysis": "过去两周全球气温创下新纪录，反映了全球气候变化的严峻形势。这一现象背后的原因是人类活动导致的温室气体排放增加。这一事件对全球气候治理提出了更高要求，各国需要加强合作，采取更有效的减排措施。对国际格局而言，这可能导致更多国家关注气候变化问题，并可能引发全球气候治理的重新洗牌。未来，全球可能会面临更多极端天气事件，对农业、水资源、生态系统等产生深远影响。",
-          "keywords": [
-            "全球变暖",
-            "气候变化",
-            "温室气体",
-            "气候治理",
-            "极端天气"
-          ],
-          "category": "international",
-          "importance": 85,
-          "sources": [
-            {
-              "name": "NYT World",
-              "url": "https://www.nytimes.com/2026/12/03/climate/just-how-hot-could-it-get.html"
-            }
-          ],
-          "rank": 6
-        },
-        {
-          "title": "2024年委内瑞拉总统选举获胜者Edmundo González回国",
-          "titleOrig": "Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home",
-          "url": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html",
-          "source": "NYT World",
-          "sourceId": "nyt",
-          "tier": "s",
-          "cat": "intl",
-          "region": "美国",
-          "lang": "en",
-          "publishedAt": "2026-12-04T07:45:53+00:00",
-          "desc": "His return follows that of his ally, María Corina Machado, the country’s most popular opposition leader.",
-          "hotLabel": "",
-          "summary": "Edmundo González回国，紧随其盟友、该国最受欢迎的反对派领导人María Corina Machado。",
-          "analysis": "González的回国可能标志着委内瑞拉政治局势的进一步动荡。他的胜利可能加剧国内政治对立，并对地区稳定构成威胁。对委内瑞拉而言，这可能预示着政治斗争的加剧。对拉丁美洲地区来说，这可能影响该地区的政治格局。",
-          "keywords": [
-            "委内瑞拉",
-            "总统选举",
-            "回国",
-            "政治对立",
-            "拉丁美洲"
-          ],
-          "category": "international",
-          "importance": 80,
-          "sources": [
-            {
-              "name": "NYT World",
-              "url": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html"
-            }
-          ],
-          "rank": 7
-        },
-        {
-          "title": "印度央行加息50个基点，通胀风险上升",
-          "titleOrig": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
-          "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
-          "source": "CNBC World",
-          "sourceId": "cnbc",
-          "tier": "a",
-          "cat": "economy",
-          "region": "美国",
-          "lang": "en",
-          "publishedAt": "2026-12-04T06:03:37+00:00",
-          "desc": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
-          "hotLabel": "",
-          "summary": "印度央行为应对通胀风险加息。",
-          "analysis": "印度此次加息反映了其国内通胀压力的加剧，可能对经济增长产生负面影响。此举可能引发其他新兴市场国家的跟风加息，进而影响全球货币政策。长期来看，印度央行可能需要采取更多措施来控制通胀。",
-          "keywords": [
-            "印度央行",
-            "加息",
-            "通胀",
-            "货币政策",
-            "新兴市场"
-          ],
-          "category": "international",
-          "importance": 80,
-          "sources": [
-            {
-              "name": "CNBC World",
-              "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html"
-            }
-          ],
-          "rank": 8
-        },
-        {
-          "title": "与巴布亚独立运动有关的暴乱在印尼造成至少62人死亡",
-          "titleOrig": "Riots linked to Papua independence movement kill at least 62 in Indonesia",
-          "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia",
-          "source": "The Guardian",
-          "sourceId": "guardian",
-          "tier": "a",
-          "cat": "intl",
-          "region": "英国",
-          "lang": "en",
-          "publishedAt": "2026-12-04T07:38:20+00:00",
-          "desc": "Police say 69 people injured during violence that erupted after anniversary of Papua’s independence declarationClashes linked to the independence ambitions of Indonesia’s easternmost Papua island killed at least 62 people over two days this week, national police have said.“A total of 62 people died,",
-          "hotLabel": "",
-          "summary": "与巴布亚独立运动有关的暴乱导致至少62人死亡，69人受伤。",
-          "analysis": "巴布亚独立运动引发的暴乱反映了印尼国内民族矛盾和地区不稳定。这将对印尼国内政治稳定和地区安全构成威胁。国际社会可能对印尼的人权状况和地区冲突表示关注，并可能对印尼政府提出要求。",
-          "keywords": [
-            "印尼",
-            "巴布亚",
-            "独立运动",
-            "暴乱",
-            "地区安全"
-          ],
-          "category": "international",
-          "importance": 80,
-          "sources": [
-            {
               "name": "The Guardian",
-              "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia"
-            },
-            {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary"
-            }
-          ],
-          "rank": 9
-        },
-        {
-          "title": "莫迪巩固权力，印度政治局势稳定",
-          "titleOrig": "Modi Reasserts Grip on Power in India After Months of Struggle",
-          "url": "https://www.nytimes.com/2026/12/03/world/asia/india-modi-parliament-women.html",
-          "source": "NYT World",
-          "sourceId": "nyt",
-          "tier": "s",
-          "cat": "intl",
-          "region": "美国",
-          "lang": "en",
-          "publishedAt": "2026-12-03T15:37:40+00:00",
-          "desc": "Prime Minister Narendra Modi of India has the path to a bigger Parliament he wanted, conquering an opposition that had gained momentum from widespread youth protests.",
-          "hotLabel": "",
-          "summary": "印度总理莫迪在青年抗议浪潮中巩固权力，赢得议会多数。",
-          "analysis": "莫迪的胜利巩固了其在印度的政治地位，但青年抗议反映了社会不满。莫迪的政策和领导风格可能继续影响印度国内政治和国际关系，尤其是与邻国的关系。",
-          "keywords": [
-            "印度",
-            "莫迪",
-            "政治稳定",
-            "青年抗议",
-            "议会选举"
-          ],
-          "category": "international",
-          "importance": 80,
-          "sources": [
-            {
-              "name": "NYT World",
-              "url": "https://www.nytimes.com/2026/12/03/world/asia/india-modi-parliament-women.html"
-            }
-          ],
-          "rank": 10
-        },
-        {
-          "title": "叙利亚海军军官在沙特阿拉伯训练中遇袭身亡",
-          "titleOrig": "Syrian Military Officers Killed in Incident in Saudi Arabia",
-          "url": "https://www.nytimes.com/2026/12/03/world/middleeast/syria-officers-killed-saudi-arabia.html",
-          "source": "NYT World",
-          "sourceId": "nyt",
-          "tier": "s",
-          "cat": "intl",
-          "region": "美国",
-          "lang": "en",
-          "publishedAt": "2026-12-04T06:28:41+00:00",
-          "desc": "The head of the navy and three others died during a training exercise as Syria considers whether to send troops to help Saudi Arabia in its war with the Houthis in Yemen.",
-          "hotLabel": "",
-          "summary": "叙利亚海军司令及三人于沙特训练时遇袭身亡，叙利亚考虑派兵支援沙特与胡塞武装的战争。",
-          "analysis": "此次事件可能加剧地区紧张局势，并引发叙利亚对沙特的支持。对沙特来说，这可能增加其与胡塞武装对抗的难度。对叙利亚而言，这可能意味着其在中东地区的外交立场将更加复杂。对整个中东地区来说，这可能加剧冲突。",
-          "keywords": [
-            "叙利亚",
-            "沙特",
-            "海军军官",
-            "遇袭",
-            "中东冲突"
-          ],
-          "category": "international",
-          "importance": 75,
-          "sources": [
-            {
-              "name": "NYT World",
-              "url": "https://www.nytimes.com/2026/12/03/world/middleeast/syria-officers-killed-saudi-arabia.html"
-            }
-          ],
-          "rank": 11
-        },
-        {
-          "title": "盗版流媒体团伙从广告中窃取1300万美元加密货币，头目获刑10年",
-          "titleOrig": "A piracy ring nabbed nearly $13 million in crypto from streaming ads. Its leader got 10 years in prison",
-          "url": "https://www.cnbc.com/2026/12/04/hianime-piracy-vietnam-sentence.html",
-          "source": "CNBC World",
-          "sourceId": "cnbc",
-          "tier": "a",
-          "cat": "economy",
-          "region": "美国",
-          "lang": "en",
-          "publishedAt": "2026-12-04T06:19:31+00:00",
-          "desc": "The leader of a Vietnamese streaming piracy ring was sentenced to 10 years in prison after taking in nearly $13 million in USDT, or Tether, for seven years.",
-          "hotLabel": "",
-          "summary": "盗版流媒体团伙头目因盗取1300万美元加密货币获刑。",
-          "analysis": "这一案件揭示了加密货币在非法活动中的使用，以及流媒体盗版对内容产业的冲击。对盗版团伙的打击表明了美国政府对知识产权保护的重视。此案可能促使相关行业加强版权保护措施，并对加密货币的监管提出新的挑战。",
-          "keywords": [
-            "盗版",
-            "加密货币",
-            "知识产权",
-            "监管",
-            "流媒体"
-          ],
-          "category": "international",
-          "importance": 75,
-          "sources": [
-            {
-              "name": "CNBC World",
-              "url": "https://www.cnbc.com/2026/12/04/hianime-piracy-vietnam-sentence.html"
-            }
-          ],
-          "rank": 12
-        },
-        {
-          "title": "刚果（金）新希望：引入试验性埃博拉疫苗",
-          "titleOrig": "New hope in DRC after introduction of trial Ebola vaccine",
-          "url": "https://www.dw.com/en/new-hope-in-drc-after-introduction-of-trial-ebola-vaccine/a-80128409?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "sourceId": "dw",
-          "tier": "a",
-          "cat": "intl",
-          "region": "德国",
-          "lang": "en",
-          "publishedAt": "2026-12-04T08:21:00+00:00",
-          "desc": "The development of vaccines targeting the Bundibugyo virus marks a new step in the fight against Ebola, which has left communities in DR Congo devastated. Survivors say the research is giving them hope.",
-          "hotLabel": "",
-          "summary": "刚果（金）引入针对邦迪布吉奥病毒的疫苗，为抗击埃博拉带来新希望。",
-          "analysis": "试验性疫苗的引入为刚果（金）抗击埃博拉疫情提供了新的工具，有助于减少疫情对当地社区的影响。这可能会提高国际社会对刚果（金）疫情的关注，并可能促进国际援助和合作。",
-          "keywords": [
-            "刚果（金）",
-            "埃博拉",
-            "疫苗",
-            "疫情",
-            "国际援助"
-          ],
-          "category": "international",
-          "importance": 75,
-          "sources": [
-            {
-              "name": "Deutsche Welle",
-              "url": "https://www.dw.com/en/new-hope-in-drc-after-introduction-of-trial-ebola-vaccine/a-80128409?maca=en-rss-en-all-1573-rdf"
-            }
-          ],
-          "rank": 13
-        },
-        {
-          "title": "卡尼放弃2030年气候目标，其重大项目法案在议会通过",
-          "titleOrig": "Carney abandons 2030 climate target as his major projects bill advances",
-          "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC World",
-          "sourceId": "bbc",
-          "tier": "s",
-          "cat": "intl",
-          "region": "英国",
-          "lang": "en",
-          "publishedAt": "2026-12-04T01:41:18+00:00",
-          "desc": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
-          "hotLabel": "",
-          "summary": "卡尼表示，之前的气候目标无法应对加拿大当前面临的挑战，而加快重大项目审批的法案在议会获得关键投票通过。",
-          "analysis": "卡尼放弃2030年气候目标表明加拿大在应对气候变化方面的政策可能发生重大转变。这一决策可能反映了加拿大在能源政策、经济发展和环境保护之间的权衡。加快重大项目审批可能有助于推动经济增长，但也可能加剧环境问题。对国际格局而言，这可能会影响全球气候治理的进程，并可能引发其他国家对气候政策的重新评估。未来，加拿大在气候政策和能源发展方面的决策将受到国际社会的关注。",
-          "keywords": [
-            "加拿大气候政策",
-            "能源政策",
-            "重大项目审批",
-            "全球气候治理",
-            "政策转变"
-          ],
-          "category": "international",
-          "importance": 75,
-          "sources": [
-            {
-              "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss"
-            }
-          ],
-          "rank": 14
-        },
-        {
-          "title": "AI焦虑推动伦敦股市超越美国纳斯达克",
-          "titleOrig": "AI jitters are giving this 'Victorian' market an edge over U.S. stocks this year",
-          "url": "https://www.cnbc.com/2026/12/04/ftse-100-ai-volatility-uk-stocks.html",
-          "source": "CNBC World",
-          "sourceId": "cnbc",
-          "tier": "a",
-          "cat": "economy",
-          "region": "美国",
-          "lang": "en",
-          "publishedAt": "2026-12-04T09:07:43+00:00",
-          "desc": "London's FTSE 100 has outpaced the Nasdaq-100 as investors look for a defense against market volatility.",
-          "hotLabel": "",
-          "summary": "投资者寻求市场波动防御，伦敦FTSE 100指数跑赢纳斯达克。",
-          "analysis": "伦敦股市的强势可能反映了投资者对AI技术发展的担忧。这可能表明投资者对欧洲市场的信心增强，同时也反映了美国股市的波动性。对全球经济而言，这可能影响全球资本流动。对英国来说，这可能是一个提升其金融中心地位的机会。",
-          "keywords": [
-            "AI",
-            "伦敦股市",
-            "纳斯达克",
-            "市场波动",
-            "全球资本流动"
-          ],
-          "category": "economy",
-          "importance": 70,
-          "sources": [
-            {
-              "name": "CNBC World",
-              "url": "https://www.cnbc.com/2026/12/04/ftse-100-ai-volatility-uk-stocks.html"
-            }
-          ],
-          "rank": 15
-        },
-        {
-          "title": "数据驱动赛车手：维斯塔潘如何平衡数据、经验和直觉",
-          "titleOrig": "How much data is too much? Inside Max Verstappen's data-driven approach to Formula 1",
-          "url": "https://www.cnbc.com/2026/12/04/max-verstappen-f1-data-driven-ai.html",
-          "source": "CNBC World",
-          "sourceId": "cnbc",
-          "tier": "a",
-          "cat": "economy",
-          "region": "美国",
-          "lang": "en",
-          "publishedAt": "2026-12-04T06:55:42+00:00",
-          "desc": "Max Verstappen told CNBC how he balances data, experience and instinct as Formula 1 teams process ever growing amounts of information.",
-          "hotLabel": "",
-          "summary": "维斯塔潘分享数据驱动赛车策略。",
-          "analysis": "这个故事展示了数据在赛车运动中的重要性，以及如何将数据与经验、直觉相结合。这反映了现代体育竞技中科技和数据的作用日益增强。未来，数据驱动的决策可能成为体育竞技的关键。",
-          "keywords": [
-            "数据驱动",
-            "赛车运动",
-            "科技",
-            "经验",
-            "直觉"
-          ],
-          "category": "international",
-          "importance": 70,
-          "sources": [
-            {
-              "name": "CNBC World",
-              "url": "https://www.cnbc.com/2026/12/04/max-verstappen-f1-data-driven-ai.html"
+              "url": "https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions"
             }
           ],
           "rank": 16
         },
         {
-          "title": "印度新闻：莫迪称女性配额发展是“里程碑”",
-          "titleOrig": "India news: Modi says women's quota development 'milestone'",
-          "url": "https://www.dw.com/en/india-news-modi-says-women-s-quota-development-milestone/live-80137562?maca=en-rss-en-all-1573-rdf",
+          "title": "日本法院首次支持海外同性婚姻",
+          "titleOrig": "Japanese court backs overseas same-sex marriage for first time",
+          "url": "https://www.dw.com/en/japanese-court-backs-overseas-same-sex-marriage-for-first-time/a-80138279?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "sourceId": "dw",
           "tier": "a",
           "cat": "intl",
           "region": "德国",
           "lang": "en",
-          "publishedAt": "2026-12-04T06:59:00+00:00",
-          "desc": "The wheels are churning to make India's parliament bigger, and have more representation from women lawmakers. But Modi's electoral reform project faces scrutiny over \"political gains.\" DW has the latest.",
+          "publishedAt": "2026-12-04T10:55:00+00:00",
+          "desc": "A Japanese court ruled that a gay couple married in France would be recognized as legally wed in the country too. But there's still a legal battle that could take place.",
           "hotLabel": "",
-          "summary": "印度扩大议会规模，增加女性议员比例，莫迪认为这是“里程碑”。",
-          "analysis": "印度政府推动女性配额政策，旨在提高女性在政治决策中的代表性。这一改革可能对印度女性权益和性别平等产生积极影响，但也可能引发政治争议和权力分配问题。",
+          "summary": "日本法院首次承认在法国结婚的同性伴侣在日本的法律婚姻地位。",
+          "analysis": "日本法院的这一裁决标志着日本社会对同性婚姻态度的逐渐开放，但同时也反映了日本法律体系中的性别平等问题。这一事件可能促进日本社会对同性婚姻的进一步讨论，并可能影响亚洲其他国家的同性婚姻法律改革。",
           "keywords": [
-            "印度",
-            "女性配额",
-            "政治改革",
-            "性别平等",
-            "政治争议"
+            "日本",
+            "同性婚姻",
+            "法律改革",
+            "社会态度"
+          ],
+          "category": "international",
+          "importance": 75,
+          "sources": [
+            {
+              "name": "Deutsche Welle",
+              "url": "https://www.dw.com/en/japanese-court-backs-overseas-same-sex-marriage-for-first-time/a-80138279?maca=en-rss-en-all-1573-rdf"
+            }
+          ],
+          "rank": 17
+        },
+        {
+          "title": "黎巴嫩爆发抗议，真主党号召“愤怒之日”",
+          "titleOrig": "Protests, clashes in Lebanon as Hezbollah calls 'day of rage'",
+          "url": "https://www.dw.com/en/protests-clashes-in-lebanon-as-hezbollah-calls-day-of-rage/a-80144708?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "tier": "a",
+          "cat": "intl",
+          "region": "德国",
+          "lang": "en",
+          "publishedAt": "2026-12-04T17:30:00+00:00",
+          "desc": "Iran-backed Hezbollah is upset after explosives were seized and members arrested. Protesters gathered outside mosques across the country, while police and demonstrators clashed in the south of Beirut, a Hezbollah hub.",
+          "hotLabel": "",
+          "summary": "黎巴嫩真主党因爆炸物被查和成员被捕，引发全国抗议。",
+          "analysis": "黎巴嫩经济困境和社会矛盾激化，真主党面临内外压力。事件可能加剧黎巴嫩政治动荡，影响地区稳定。后续可能引发中东地区局势变化。",
+          "keywords": [
+            "黎巴嫩",
+            "真主党",
+            "抗议",
+            "经济困境",
+            "地区稳定"
           ],
           "category": "international",
           "importance": 70,
           "sources": [
             {
               "name": "Deutsche Welle",
-              "url": "https://www.dw.com/en/india-news-modi-says-women-s-quota-development-milestone/live-80137562?maca=en-rss-en-all-1573-rdf"
-            }
-          ],
-          "rank": 17
-        },
-        {
-          "title": "梵蒂冈报告警告天主教宗教团体成员易受虐待",
-          "titleOrig": "Catholic Religious Order Members Vulnerable to Abuse, Vatican Report Warns",
-          "url": "https://www.nytimes.com/2026/12/03/world/europe/vatican-abuse-clerical-orders.html",
-          "source": "NYT World",
-          "sourceId": "nyt",
-          "tier": "s",
-          "cat": "intl",
-          "region": "美国",
-          "lang": "en",
-          "publishedAt": "2026-12-03T20:21:11+00:00",
-          "desc": "Having vowed obedience and often financially dependent, monks, nuns, friars and priests are seen as particularly vulnerable to abuse by their superiors.",
-          "hotLabel": "",
-          "summary": "梵蒂冈报告指出，僧侣、修女、神父等宗教人员易受上级虐待。",
-          "analysis": "该报告揭示了宗教团体内部的管理问题，可能引发对宗教组织管理和监督的全球性讨论。这对宗教组织的形象和权威性造成影响，并可能促使宗教改革和内部治理的加强。",
-          "keywords": [
-            "梵蒂冈",
-            "宗教虐待",
-            "天主教",
-            "宗教组织",
-            "管理问题"
-          ],
-          "category": "international",
-          "importance": 70,
-          "sources": [
+              "url": "https://www.dw.com/en/protests-clashes-in-lebanon-as-hezbollah-calls-day-of-rage/a-80144708?maca=en-rss-en-all-1573-rdf"
+            },
             {
-              "name": "NYT World",
-              "url": "https://www.nytimes.com/2026/12/03/world/europe/vatican-abuse-clerical-orders.html"
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles"
             }
           ],
           "rank": 18
         },
         {
-          "title": "纽约市禁用高速电动自行车，以应对致命事故",
-          "titleOrig": "New York City to ban fast e-bikes after fatal crashes",
-          "url": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&at_campaign=rss",
+          "title": "前母亲和婴儿之家发现更多婴儿遗骸",
+          "titleOrig": "Remains of another 21 infants found at former mother-and-baby home",
+          "url": "https://www.bbc.co.uk/news/articles/c6jrezve7yw5o?at_medium=RSS&at_campaign=rss",
           "source": "BBC World",
           "sourceId": "bbc",
           "tier": "s",
           "cat": "intl",
           "region": "英国",
           "lang": "en",
-          "publishedAt": "2026-12-04T00:19:25+00:00",
-          "desc": "New York City voted to ban the use of the fastest e-bikes on the market, after 19 people have died in the city so far this year in accidents involving electric bicycles.",
+          "publishedAt": "2026-12-04T13:37:02+00:00",
+          "desc": "A total of 130 children's bodies have now been found since the operation started in July 2025.",
           "hotLabel": "",
-          "summary": "纽约市投票决定禁止使用市场上最快的电动自行车，今年已有19人在电动自行车事故中丧生。",
-          "analysis": "纽约市禁止高速电动自行车的决定反映了城市对交通安全和公共健康的关注。这一政策可能有助于减少交通事故和环境污染。对国际格局而言，这可能会促使其他城市重新审视电动自行车的管理政策。未来，全球城市可能会采取类似措施，以应对电动自行车带来的挑战。",
+          "summary": "英国调查发现更多婴儿遗骸，总数达130具。",
+          "analysis": "这一发现揭示了英国历史上的儿童虐待问题，可能影响公众对历史和当代儿童保护措施的信任。对于英国社会而言，这是一个敏感话题，可能引发对儿童福利系统的全面审查。",
           "keywords": [
-            "纽约市",
-            "电动自行车",
-            "交通安全",
-            "公共健康",
-            "城市管理"
+            "英国",
+            "婴儿遗骸",
+            "儿童虐待",
+            "社会问题",
+            "儿童福利"
           ],
           "category": "international",
           "importance": 70,
           "sources": [
             {
               "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/news/articles/c6jrezve7yw5o?at_medium=RSS&at_campaign=rss"
             }
           ],
           "rank": 19
         },
         {
-          "title": "哈里和梅根再次被拒绝纳税人资助的安全保护",
-          "titleOrig": "Harry and Meghan Are Denied Taxpayer-Funded Security Once More",
-          "url": "https://www.nytimes.com/2026/12/03/world/europe/harry-meghan-security-royal-family-uk.html",
+          "title": "美国男子救下卧轨老友",
+          "titleOrig": "He Saved a Man Lying on the Train Tracks, Then Realized It Was an Old Friend",
+          "url": "https://www.nytimes.com/2026/12/04/world/asia/vietnam-motorcyclist-train-tracks-friends.html",
           "source": "NYT World",
           "sourceId": "nyt",
           "tier": "s",
           "cat": "intl",
           "region": "美国",
           "lang": "en",
-          "publishedAt": "2026-12-03T15:05:50+00:00",
-          "desc": "A committee overseeing high-profile security in Britain said the couple did not need more protection, a blow in a long-running battle over safety.",
+          "publishedAt": "2026-12-04T18:43:52+00:00",
+          "desc": "Than Nhon pulled a man from the tracks just before a train passed. Only after rescuing him did he realize it was his friend Nguyen Dinh Dinh.",
           "hotLabel": "",
-          "summary": "英国哈里和梅根夫妇再次被拒绝纳税人资助的安全保护。",
-          "analysis": "这对夫妇的安全问题引发了公众对王室财务和隐私的讨论。拒绝资助可能反映了英国政府和公众对王室生活方式的重新评估。",
+          "summary": "美国一男子在火车即将经过时救下卧轨老友。",
+          "analysis": "这则新闻反映了人与人之间的互助精神，同时也可能引发对公共安全的讨论。在现代社会，尽管科技发展迅速，但人与人之间的温情和互助仍然是社会的重要支柱。这一事件可能对提升社会道德观念和公共安全意识产生积极影响。后续可能不会有重大发展，但可以作为社会正能量的案例被广泛传播。",
           "keywords": [
-            "哈里和梅根",
-            "安全保护",
-            "纳税人资助",
-            "英国王室",
-            "隐私问题"
+            "美国",
+            "互助",
+            "公共安全",
+            "社会正能量"
           ],
-          "category": "international",
-          "importance": 60,
+          "category": "society",
+          "importance": 70,
           "sources": [
             {
               "name": "NYT World",
-              "url": "https://www.nytimes.com/2026/12/03/world/europe/harry-meghan-security-royal-family-uk.html"
+              "url": "https://www.nytimes.com/2026/12/04/world/asia/vietnam-motorcyclist-train-tracks-friends.html"
             }
           ],
           "rank": 20
@@ -745,143 +748,228 @@
     },
     "domestic": {
       "title": "国内热点 20",
-      "digest": "今日国内形势综述显示，政策与社会动向呈现出多方面的发展脉络。国家宪法日的庆祝活动凸显了法治建设的重视，教育部的均衡发展政策指向了教育公平的进步。中老铁路五周年的庆祝活动展现了国际合作的深化，波兰总理访华预示着双边关系的加强。经济领域，梁文锋的身价攀升反映了市场活力，高尔夫球场整治行动则体现了对环境与资源保护的重视。社会层面，公务员上班时间外出饮茶涉嫌欺诈的调查和杨兰兰的认罪案件体现了对违法行为的严肃处理。总体来看，今日新闻反映出我国在法治、教育、国际关系、经济和社会治理等多方面的积极进展，值得关注的是政策导向与社会发展的紧密结合。",
+      "digest": "今日国内形势综述显示，社会治安与经济监管成为关注焦点。蔡天凤案宣判、邝家父子被判终身监禁等社会案件引发公众对法治的期待。同时，AI微剧泛滥问题受到监管加强，宪法教育亦被重视。经济领域，九尾签对赌协议、特朗普对黄某证词的评论等事件，反映出市场与国际贸易的复杂性。社会事件如独居女生遇害引发关注，娱乐新闻则多聚焦于明星私生活。整体而言，国内政策与社会动向呈现法治、监管与市场多元交织的态势。",
       "totalSelected": 20,
       "items": [
         {
-          "title": "国家宪法日：重温宪法神圣时刻",
-          "titleOrig": "良法善治｜拾光纪·誓言铮铮！重温这神圣一刻 - 人民网",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBXZUlMSURFUFdrb1pVUlM0UE1QeXA0dFlrczJDWXJ3elVVdmtOal9EZ3ZRTms1TjNQZmRadzJQZ3VaZlgwZndXcWtzUWlyWlhsQllyZ2dESW95WkVCNVN6UmdIM2ptVWg3cExscmgwMHU4QQ?oc=5",
-          "source": "Google 新闻 · 中文",
-          "sourceId": "gn-cn",
-          "tier": "b",
+          "title": "蔡天凤案宣判",
+          "titleOrig": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%94%A1%E5%A4%A9%E5%87%A4%E6%A1%88%E5%AE%A3%E5%88%A4%23&t=31&band_rank=2&Refer=top",
+          "source": "微博热搜",
+          "sourceId": "weibo",
+          "tier": "c",
           "cat": "cn",
           "region": "中国",
           "lang": "zh",
-          "publishedAt": "2026-12-04T07:44:00+00:00",
-          "desc": "良法善治｜拾光纪·誓言铮铮！重温这神圣一刻 人民网12·4国家宪法日｜法律服务在身边_信息提示_首都之窗 北京市人民政府门户网站宪法宣传周｜藏在生活里的宪法权利 ThePaper.cn良法善治丨一生有 “宪” 守护 在浙里读懂宪法的温度 浙江新闻弘扬宪法精神 总书记这样说 中国日报网",
-          "hotLabel": "",
-          "summary": "国家宪法日，重温宪法精神。",
-          "analysis": "此新闻反映了我国对宪法精神的重视和弘扬。通过宪法宣传周活动，强化公民法治意识，体现了国家治理体系和治理能力现代化的追求。对国内民生而言，有利于提高公民法律素养，增强法治观念；对经济而言，有助于营造公平竞争的市场环境；对治理意味着，强化法治在国家治理中的核心地位。后续走向可能包括宪法教育普及和法治文化建设。",
+          "publishedAt": null,
+          "desc": "",
+          "hotLabel": "#2",
+          "summary": "蔡天凤案件终审宣判。",
+          "analysis": "蔡天凤案件作为一起社会关注度极高的案件，其宣判结果将影响社会对于司法公正和法治建设的信心。案件背后反映了当前社会矛盾和利益冲突的复杂性，对于社会治理和司法改革提出了新的挑战。后续可能引发对相关法律法规的修订和完善。",
           "keywords": [
-            "宪法日",
-            "法治",
-            "宪法精神",
-            "国家治理",
-            "法治教育"
+            "蔡天凤案",
+            "司法公正",
+            "社会矛盾",
+            "法治建设"
           ],
           "category": "society",
           "importance": 90,
           "sources": [
             {
-              "name": "Google 新闻 · 中文",
-              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBXZUlMSURFUFdrb1pVUlM0UE1QeXA0dFlrczJDWXJ3elVVdmtOal9EZ3ZRTms1TjNQZmRadzJQZ3VaZlgwZndXcWtzUWlyWlhsQllyZ2dESW95WkVCNVN6UmdIM2ptVWg3cExscmgwMHU4QQ?oc=5"
+              "name": "微博热搜",
+              "url": "https://s.weibo.com/weibo?q=%23%E8%94%A1%E5%A4%A9%E5%87%A4%E6%A1%88%E5%AE%A3%E5%88%A4%23&t=31&band_rank=2&Refer=top"
             }
           ],
           "rank": 1
         },
         {
-          "title": "华人团队协作尝试证明哥德巴赫猜想",
-          "titleOrig": "华人团队协作尝试证哥德巴赫猜想",
-          "url": "https://www.zhihu.com/search?q=%E5%8D%8E%E4%BA%BA%E5%9B%A2%E9%98%9F%E5%8D%8F%E4%BD%9C%E5%B0%9D%E8%AF%95%E8%AF%81%E5%93%A5%E5%BE%B7%E5%B7%B4%E8%B5%AB%E7%8C%9C%E6%83%B3",
-          "source": "知乎热榜",
-          "sourceId": "zhihu",
-          "tier": "c",
-          "cat": "cn",
-          "region": "中国",
-          "lang": "zh",
-          "publishedAt": null,
-          "desc": "",
+          "title": "德国加紧太空武器研发，备战太空战？",
+          "titleOrig": "Is Germany gearing up for a space war?",
+          "url": "https://www.dw.com/en/is-germany-gearing-up-for-a-space-war/a-80140290?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "tier": "a",
+          "cat": "intl",
+          "region": "德国",
+          "lang": "en",
+          "publishedAt": "2026-12-04T12:51:00+00:00",
+          "desc": "Germany is looking to spend nearly €7 billion on space weapons, following developments from Russia, China, and the US. Is this a step towards a new war frontier in space, and what would that mean here on Earth?",
           "hotLabel": "",
-          "summary": "华人团队尝试证明哥德巴赫猜想。",
-          "analysis": "这一事件展示了我国在数学领域的科研实力和国际竞争力。哥德巴赫猜想的尝试对于推动数学科学的发展具有重要意义，同时也提升了我国在国际科学界的地位。",
+          "summary": "德国计划投资近70亿欧元研发太空武器，响应俄中美动作。",
+          "analysis": "德国此举是对俄罗斯、中国和美国在太空武器领域的响应，体现了全球太空军事竞赛的加剧。这可能意味着太空将成为新的战略前沿，对地球上的国际关系和地缘政治产生深远影响。对于国内而言，这可能促使中国加强太空防御和探索能力，提升国家安全和科技实力。后续可能看到更多国家加入太空军事竞赛，太空资源争夺和太空安全协议将成为国际关注的焦点。",
           "keywords": [
-            "哥德巴赫猜想",
-            "华人团队",
-            "数学研究",
-            "科研实力",
-            "国际地位"
+            "德国",
+            "太空武器",
+            "太空军事竞赛",
+            "地缘政治",
+            "国家安全"
           ],
-          "category": "tech",
-          "importance": 90,
+          "category": "international",
+          "importance": 85,
           "sources": [
             {
-              "name": "知乎热榜",
-              "url": "https://www.zhihu.com/search?q=%E5%8D%8E%E4%BA%BA%E5%9B%A2%E9%98%9F%E5%8D%8F%E4%BD%9C%E5%B0%9D%E8%AF%95%E8%AF%81%E5%93%A5%E5%BE%B7%E5%B7%B4%E8%B5%AB%E7%8C%9C%E6%83%B3"
+              "name": "Deutsche Welle",
+              "url": "https://www.dw.com/en/is-germany-gearing-up-for-a-space-war/a-80140290?maca=en-rss-en-all-1573-rdf"
             }
           ],
           "rank": 2
         },
         {
-          "title": "教育部：学前教育、高中教育均衡发展",
-          "titleOrig": "教育部：学前教育、高中教育都要均衡发展 - 中国科技网",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBjUENzSDZwbzUtZlFrMWdVLWtrR0t0cHcycUdlWEdWZmxTSmcwaE1SdjRSWkpBY3pCUlpQUjlnc3l2cjg2LUFPa0ZwNFUzZHFjbjhOVmx3T3JGMGhqeXBzbU1QRy1EM1l1UFBEOEpxRDg?oc=5",
-          "source": "Google 新闻 · 中文",
-          "sourceId": "gn-cn",
-          "tier": "b",
-          "cat": "cn",
-          "region": "中国",
-          "lang": "zh",
-          "publishedAt": "2026-12-04T07:24:56+00:00",
-          "desc": "教育部：学前教育、高中教育都要均衡发展 中国科技网探索延长义务教育年限：“九年”之外往哪延？ 凤凰网数字联通山海 海南以教育数字化赋能基础教育 新华网教育部：推动均衡发展向学前和高中延伸 中国日报网教育部：我国基础教育总体达到世界高收入国家平均水平 新浪网",
+          "title": "中国提议为机器人伴侣安装“情感关闭开关”",
+          "titleOrig": "China proposes ‘emotions kill switch’ for robot companions",
+          "url": "https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions",
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "tier": "a",
+          "cat": "intl",
+          "region": "英国",
+          "lang": "en",
+          "publishedAt": "2026-12-03T15:37:09+00:00",
+          "desc": "Proposed new rules set boundaries around human-computer interactions, amid concerns about users becoming emotionally dependentChina has proposed new ethical standards for humanoid robots aimed at stopping users becoming emotionally dependent on the machines, including installing a kill switch for ro",
           "hotLabel": "",
-          "summary": "教育部提出学前教育、高中教育均衡发展。",
-          "analysis": "教育均衡发展是我国教育政策的重要方向。此次提出均衡发展，可能是为了缩小教育差距，提高教育质量。对国内民生意味着教育资源更加公平，对教育治理意味着推动教育改革。",
+          "summary": "中国提出针对类人机器人新伦理标准，旨在防止用户对机器产生情感依赖。",
+          "analysis": "这一提议反映了随着人工智能技术的发展，中国对于机器人伦理和用户心理健康的重视。背景是中国人工智能产业的快速发展，以及公众对机器人可能导致的情感依赖问题的担忧。这一政策意味着对机器人技术的监管加强，保护用户免受过度依赖机器人的负面影响，同时也可能推动国内机器人产业向更加人性化、伦理化的方向发展。后续可能出台更多相关法规，以规范人机交互。",
           "keywords": [
-            "教育部",
-            "教育均衡",
-            "学前教育",
-            "高中教育",
-            "教育改革"
-          ],
-          "category": "society",
-          "importance": 90,
-          "sources": [
-            {
-              "name": "Google 新闻 · 中文",
-              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBjUENzSDZwbzUtZlFrMWdVLWtrR0t0cHcycUdlWEdWZmxTSmcwaE1SdjRSWkpBY3pCUlpQUjlnc3l2cjg2LUFPa0ZwNFUzZHFjbjhOVmx3T3JGMGhqeXBzbU1QRy1EM1l1UFBEOEpxRDg?oc=5"
-            }
-          ],
-          "rank": 3
-        },
-        {
-          "title": "中老铁路五周年：缔结山海的友谊路",
-          "titleOrig": "中老铁路五周年｜缔结山海的友谊路 - 中国新闻网",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5oWXhnaVlOdkk3Nm1fZHpCQjRhbzZtb2YzLVJueW05S0xUSkNHUmxJX0RlSnNZSUhUWWVVdDZtajd4ZmU3MmlHUE5qTnltM2c2YmZZeXNtSmJMSndqOC1kVjZET01nWkdwY0JEZGZmQUpkUQ?oc=5",
-          "source": "Google 新闻 · 中文",
-          "sourceId": "gn-cn",
-          "tier": "b",
-          "cat": "cn",
-          "region": "中国",
-          "lang": "zh",
-          "publishedAt": "2026-12-04T03:18:16+00:00",
-          "desc": "中老铁路五周年｜缔结山海的友谊路 中国新闻网一带一路故事绘丨老挝青年李小明的火车司机梦 新华网写在中老铁路开通运营五周年之际 中国日报网云南 大道同行 山海相逢 人民日报新华全媒头条｜大道越山河 友谊联万家——写在中老铁路开通运营五周年之际 (9) 凤凰网",
-          "hotLabel": "",
-          "summary": "中老铁路开通五周年，展现中老两国友谊与合作成果。",
-          "analysis": "中老铁路作为一带一路倡议的重要项目，不仅加强了中老两国的经济联系，也促进了两国人民之间的友谊。这一项目的成功实施，体现了中国在国际合作中的积极角色，以及对区域互联互通的重视。对国内而言，这有助于提升中国在国际舞台上的形象，同时促进国内相关产业的发展。后续，中老铁路可能进一步扩大合作范围，带动区域经济发展。",
-          "keywords": [
-            "中老铁路",
-            "一带一路",
-            "国际合作",
-            "区域经济",
-            "互联互通"
+            "机器人伦理",
+            "情感依赖",
+            "人工智能",
+            "中国政策",
+            "人机交互"
           ],
           "category": "international",
           "importance": 85,
           "sources": [
             {
-              "name": "Google 新闻 · 中文",
-              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5oWXhnaVlOdkk3Nm1fZHpCQjRhbzZtb2YzLVJueW05S0xUSkNHUmxJX0RlSnNZSUhUWWVVdDZtajd4ZmU3MmlHUE5qTnltM2c2YmZZeXNtSmJMSndqOC1kVjZET01nWkdwY0JEZGZmQUpkUQ?oc=5"
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas"
+            },
+            {
+              "name": "NPR News",
+              "url": "https://www.npr.org/2026/12/04/nx-s1-6063602/nvidia-jensen-huang-van-hollen-trump-lutnick"
+            },
+            {
+              "name": "CNBC World",
+              "url": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "title": "中国加强监管遏制低俗同质化AI微剧泛滥",
+          "titleOrig": "China clamps down on flood of ‘vulgar’ and ‘homogeneous’ AI microdramas",
+          "url": "https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas",
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "tier": "a",
+          "cat": "intl",
+          "region": "英国",
+          "lang": "en",
+          "publishedAt": "2026-12-03T03:00:38+00:00",
+          "desc": "Regulator introduces measures to improve quality as artificial intelligence sees hundreds of thousands of microdramas launched in less than a yearThe days of “domineering CEOs”, “underdog comebacks”, time travellers and reincarnated heroes may be numbered on China’s microdrama platforms after the st",
+          "hotLabel": "",
+          "summary": "中国监管部门采取措施提升微剧质量，遏制AI微剧泛滥。",
+          "analysis": "近年来，随着人工智能技术的快速发展，中国微剧市场迅速扩张，但同时也出现了大量低俗、同质化严重的作品。此次监管加强旨在规范市场秩序，提升内容质量，符合国家文化产业发展方向。此举对国内民生意味着将提高网络文化环境，对经济影响在于可能促进微剧产业向高质量内容转型，对治理意味着加强文化内容监管，维护社会稳定。后续可能出台更多相关政策，推动微剧产业健康发展。",
+          "keywords": [
+            "AI微剧",
+            "内容监管",
+            "文化产业发展",
+            "市场规范",
+            "社会稳定"
+          ],
+          "category": "society",
+          "importance": 85,
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions"
+            },
+            {
+              "name": "NPR News",
+              "url": "https://www.npr.org/2026/12/04/nx-s1-6063602/nvidia-jensen-huang-van-hollen-trump-lutnick"
+            },
+            {
+              "name": "CNBC World",
+              "url": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html"
             }
           ],
           "rank": 4
         },
         {
-          "title": "颜宁Nature论文未造假",
-          "titleOrig": "颜宁否认Nature论文造假",
-          "url": "https://www.zhihu.com/search?q=%E9%A2%9C%E5%AE%81%E5%90%A6%E8%AE%A4Nature%E8%AE%BA%E6%96%87%E9%80%A0%E5%81%87",
-          "source": "知乎热榜",
-          "sourceId": "zhihu",
+          "title": "宪法是我们好好生活的底气",
+          "titleOrig": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%AE%AA%E6%B3%95%E6%98%AF%E6%88%91%E4%BB%AC%E5%A5%BD%E5%A5%BD%E7%94%9F%E6%B4%BB%E7%9A%84%E5%BA%95%E6%B0%94%23&t=31&band_rank=3&Refer=top",
+          "source": "微博热搜",
+          "sourceId": "weibo",
+          "tier": "c",
+          "cat": "cn",
+          "region": "中国",
+          "lang": "zh",
+          "publishedAt": null,
+          "desc": "",
+          "hotLabel": "#3",
+          "summary": "强调宪法的重要性。",
+          "analysis": "宪法作为国家的根本大法，其重要性的强调体现了国家对法治建设的重视。这有助于提升公民法治意识，增强社会稳定和法治环境。后续可能会推动宪法教育和法治文化的普及，促进法治社会的建设。",
+          "keywords": [
+            "宪法",
+            "法治建设",
+            "法治意识",
+            "宪法教育"
+          ],
+          "category": "society",
+          "importance": 85,
+          "sources": [
+            {
+              "name": "微博热搜",
+              "url": "https://s.weibo.com/weibo?q=%23%E5%AE%AA%E6%B3%95%E6%98%AF%E6%88%91%E4%BB%AC%E5%A5%BD%E5%A5%BD%E7%94%9F%E6%B4%BB%E7%9A%84%E5%BA%95%E6%B0%94%23&t=31&band_rank=3&Refer=top"
+            }
+          ],
+          "rank": 5
+        },
+        {
+          "title": "九尾签对赌协议",
+          "titleOrig": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B9%9D%E5%B0%BE%E7%AD%BE%E5%AF%B9%E8%B5%8C%E5%8D%8F%E8%AE%AE%23&t=31&band_rank=1&Refer=top",
+          "source": "微博热搜",
+          "sourceId": "weibo",
+          "tier": "c",
+          "cat": "cn",
+          "region": "中国",
+          "lang": "zh",
+          "publishedAt": null,
+          "desc": "",
+          "hotLabel": "#1",
+          "summary": "九尾科技签订对赌协议引发热议。",
+          "analysis": "九尾科技作为一家知名互联网公司，签订对赌协议反映了资本市场对于公司业绩的预期和压力。这背后体现了当前国内互联网行业竞争激烈，企业需要通过业绩承诺来吸引投资。对赌协议的签订对投资者和公司都存在风险，可能影响公司的长期稳定发展。后续可能引发行业对对赌协议的重新审视和规范。",
+          "keywords": [
+            "九尾科技",
+            "对赌协议",
+            "资本市场",
+            "互联网行业"
+          ],
+          "category": "economy",
+          "importance": 80,
+          "sources": [
+            {
+              "name": "微博热搜",
+              "url": "https://s.weibo.com/weibo?q=%23%E4%B9%9D%E5%B0%BE%E7%AD%BE%E5%AF%B9%E8%B5%8C%E5%8D%8F%E8%AE%AE%23&t=31&band_rank=1&Refer=top"
+            }
+          ],
+          "rank": 6
+        },
+        {
+          "title": "邝家父子三人被判终身监禁",
+          "titleOrig": "邝家父子3人听到终身监禁神情冷静",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%82%9D%E5%AE%B6%E7%88%B6%E5%AD%903%E4%BA%BA%E5%90%AC%E5%88%B0%E7%BB%88%E8%BA%AB%E7%9B%91%E7%A6%81%E7%A5%9E%E6%83%85%E5%86%B7%E9%9D%99%23&t=31&band_rank=5&Refer=top",
+          "source": "微博热搜",
+          "sourceId": "weibo",
           "tier": "c",
           "cat": "cn",
           "region": "中国",
@@ -889,56 +977,22 @@
           "publishedAt": null,
           "desc": "",
           "hotLabel": "",
-          "summary": "颜宁发表在Nature上的论文否认造假。",
-          "analysis": "颜宁作为知名科学家，其论文造假事件引发广泛关注。此次否认造假表明科研诚信的重要性。事件背后反映我国科研环境日益严格，对学术不端行为零容忍。对国内科研领域意味着加强科研诚信建设，对国际科研界展示我国科研实力。",
+          "summary": "邝家父子因犯罪被判终身监禁，现场表现冷静。",
+          "analysis": "此事件反映了我国对严重犯罪的高压态势，体现了法律的严肃性和公正性。终身监禁的判决对于维护社会稳定和法治权威具有重要意义。对国内民生而言，此类案件的发生提醒公众对法律尊严的尊重，对经济影响有限。后续可能引发公众对司法公正的讨论，对治理意味着司法系统需持续提高透明度和公信力。",
           "keywords": [
-            "颜宁",
-            "Nature",
-            "论文造假",
-            "科研诚信",
-            "科研环境"
+            "终身监禁",
+            "司法公正",
+            "社会稳定"
           ],
-          "category": "international",
-          "importance": 85,
-          "sources": [
-            {
-              "name": "知乎热榜",
-              "url": "https://www.zhihu.com/search?q=%E9%A2%9C%E5%AE%81%E5%90%A6%E8%AE%A4Nature%E8%AE%BA%E6%96%87%E9%80%A0%E5%81%87"
-            }
-          ],
-          "rank": 5
-        },
-        {
-          "title": "波兰总理图斯克将访华",
-          "titleOrig": "波兰总理图斯克将访华 - 新华网",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1UGNhZm1EbVBwWTRkWkkyV2V1TDJPQjJRWXFPWjQtQWdjOGtkSE9uRmJXWHprUjI3dDVJRUVvLXZ6RzNSYkkyX3FWZHFOVF8tS0lRbW1NS2F5TWRldmRoZHJDd2VTcWZ4RW1FUEg0UUxYUHBuZ3hEY0ktVHU3cmc?oc=5",
-          "source": "Google 新闻 · 中文",
-          "sourceId": "gn-cn",
-          "tier": "b",
-          "cat": "cn",
-          "region": "中国",
-          "lang": "zh",
-          "publishedAt": "2026-12-04T07:15:42+00:00",
-          "desc": "波兰总理图斯克将访华 新华网波兰总理将访华 外交部介绍有关情况 Sohu德国外长瓦德富尔将访华 中国新闻网波兰总理图斯克将访华，是否会讨论乌克兰问题？外交部回应 Sohu波兰总理图斯克下星期一起访华 联合早报",
-          "hotLabel": "",
-          "summary": "波兰总理图斯克将访问中国。",
-          "analysis": "波兰总理访华，是中波两国关系的重要事件。这体现了中国在国际事务中的积极参与和对外交往的开放态度。对国内民生而言，可能带来两国在经贸、文化等领域的合作机会；对经济而言，有助于推动双边贸易和投资；对治理意味着，展示中国在国际舞台上的责任和影响力。后续走向可能包括签署一系列合作协议。",
-          "keywords": [
-            "波兰总理",
-            "访华",
-            "中波关系",
-            "国际合作",
-            "经贸合作"
-          ],
-          "category": "international",
+          "category": "society",
           "importance": 80,
           "sources": [
             {
-              "name": "Google 新闻 · 中文",
-              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1UGNhZm1EbVBwWTRkWkkyV2V1TDJPQjJRWXFPWjQtQWdjOGtkSE9uRmJXWHprUjI3dDVJRUVvLXZ6RzNSYkkyX3FWZHFOVF8tS0lRbW1NS2F5TWRldmRoZHJDd2VTcWZ4RW1FUEg0UUxYUHBuZ3hEY0ktVHU3cmc?oc=5"
+              "name": "微博热搜",
+              "url": "https://s.weibo.com/weibo?q=%23%E9%82%9D%E5%AE%B6%E7%88%B6%E5%AD%903%E4%BA%BA%E5%90%AC%E5%88%B0%E7%BB%88%E8%BA%AB%E7%9B%91%E7%A6%81%E7%A5%9E%E6%83%85%E5%86%B7%E9%9D%99%23&t=31&band_rank=5&Refer=top"
             }
           ],
-          "rank": 6
+          "rank": 7
         },
         {
           "title": "梁文锋身价近1.1万亿",
@@ -953,14 +1007,13 @@
           "publishedAt": null,
           "desc": "",
           "hotLabel": "",
-          "summary": "梁文锋身价接近1.1万亿。",
-          "analysis": "此事件反映了我国经济实力的增长和资本市场的发展。梁文锋作为企业家，其个人财富的增长代表了我国经济结构调整和产业升级的成果。对国内经济而言，体现了企业家精神和社会创新的重要性；对治理意味着需要继续优化营商环境，激发市场活力；后续走向可能包括梁文锋在相关领域的进一步投资和扩张。",
+          "summary": "企业家梁文锋的身价达到近1.1万亿。",
+          "analysis": "此事件突显了企业家个人财富的快速增长，反映了当前经济环境下企业家的成功和财富积累。对国内经济而言，这表明了某些行业和企业的强大竞争力。后续可能看到更多企业家财富增长的事件，对经济结构和市场信心产生影响。",
           "keywords": [
-            "梁文锋",
-            "身价",
-            "经济",
             "企业家",
-            "资本市场"
+            "财富增长",
+            "经济竞争力",
+            "市场信心"
           ],
           "category": "economy",
           "importance": 80,
@@ -970,176 +1023,12 @@
               "url": "https://s.weibo.com/weibo?q=%E6%A2%81%E6%96%87%E9%94%8B%E8%BA%AB%E4%BB%B7%E8%BF%911.1%E4%B8%87%E4%BA%BF&t=31&band_rank=13&Refer=top"
             }
           ],
-          "rank": 7
-        },
-        {
-          "title": "贵州四川多地不雅地名改名",
-          "titleOrig": "",
-          "url": "https://www.zhihu.com/search?q=%E8%B4%B5%E5%B7%9E%E5%9B%9B%E5%B7%9D%E5%A4%9A%E5%9C%B0%E4%B8%8D%E9%9B%85%E5%9C%B0%E5%90%8D%E6%94%B9%E5%90%8D",
-          "source": "知乎热榜",
-          "sourceId": "zhihu",
-          "tier": "c",
-          "cat": "cn",
-          "region": "中国",
-          "lang": "zh",
-          "publishedAt": null,
-          "desc": "",
-          "hotLabel": "#2",
-          "summary": "贵州、四川等地对不雅地名进行改名。",
-          "analysis": "地名改名的背后是地名规范化和社会文明进步的需求。这一举措有助于提升地名文化内涵，消除不雅地名带来的负面影响，体现了地方政府的文明治理理念。",
-          "keywords": [
-            "地名改名",
-            "贵州",
-            "四川",
-            "地名规范化",
-            "文明治理"
-          ],
-          "category": "society",
-          "importance": 80,
-          "sources": [
-            {
-              "name": "知乎热榜",
-              "url": "https://www.zhihu.com/search?q=%E8%B4%B5%E5%B7%9E%E5%9B%9B%E5%B7%9D%E5%A4%9A%E5%9C%B0%E4%B8%8D%E9%9B%85%E5%9C%B0%E5%90%8D%E6%94%B9%E5%90%8D"
-            }
-          ],
           "rank": 8
         },
         {
-          "title": "中国最大规模高尔夫球场整顿突然关闭",
-          "titleOrig": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
-          "url": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html",
-          "source": "CNBC World",
-          "sourceId": "cnbc",
-          "tier": "a",
-          "cat": "economy",
-          "region": "美国",
-          "lang": "en",
-          "publishedAt": "2026-12-04T05:17:33+00:00",
-          "desc": "Golf has long had a tenuous relationship with Beijing, which has sought to build international champions while restricting golf course development.",
-          "hotLabel": "",
-          "summary": "中国高尔夫球场因政策整顿突然关闭。",
-          "analysis": "这一举措反映了北京在国际体育发展中的平衡策略，一方面寻求培养国际冠军，另一方面限制高尔夫球场的发展。这可能是为了集中资源发展其他体育项目，同时也体现了对土地资源利用的严格控制。此举可能对高尔夫产业和土地市场产生长远影响，并对国际投资者产生警示作用。后续可能继续加强对体育产业的监管。",
-          "keywords": [
-            "高尔夫球场",
-            "政策整顿",
-            "土地资源",
-            "国际体育",
-            "监管"
-          ],
-          "category": "international",
-          "importance": 85,
-          "sources": [
-            {
-              "name": "CNBC World",
-              "url": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html"
-            }
-          ],
-          "rank": 3
-        },
-        {
-          "title": "公务员上班时间外出饮茶涉嫌欺诈引发调查",
-          "titleOrig": "3名公务员上班时间外出饮茶 涉嫌欺诈引发调查 - 中华网",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9TVVRiZGRRMGxVZFZ3R1dHSFV4YXRkWllEZnNkMjlaWmpFeHhRVnh4Qkh0OFdqT1AzLXFFN3pUT21qeEFNYkZKWWtvRzBMdDhxZkgyNUNRYm9icHBITHhtaFVNc1VpV21XVTV5aTlsb08?oc=5",
-          "source": "Google 新闻 · 中文",
-          "sourceId": "gn-cn",
-          "tier": "b",
-          "cat": "cn",
-          "region": "中国",
-          "lang": "zh",
-          "publishedAt": "2026-12-04T04:09:37+00:00",
-          "desc": "3名公务员上班时间外出饮茶 涉嫌欺诈引发调查 中华网香港3名公职人员被曝偷懒，假借“开会”为名暂离工作岗位，实则外出饮茶及看电影，官方回应：该等行径极为恶劣，将严肃跟进，绝不姑息 ThePaper.cn港府再陷管治风波 食环署重金聘用前警队高层掌舵后仍有人员集体偷懒 RFI议员： 申请工会活动疑过频审批防君子难防小人｜即时新闻｜中港台｜on.cc东网 on.cc東網东张西望跟进｜食环阿蛇借工会开会名义蛇王 劳联澄清「与涉事工会为不同团体」 myTV SUPER",
-          "hotLabel": "",
-          "summary": "公务员上班时间外出饮茶，涉嫌欺诈被调查。",
-          "analysis": "此事件反映了公务员队伍中存在的不正之风和纪律问题。对国内民生而言，损害了公务员形象，影响了政府公信力；对经济而言，可能影响政府工作效率和公共服务质量；对治理意味着，警示公务员队伍加强纪律作风建设。后续走向可能包括公务员纪律教育的加强和纪律审查的深入。",
-          "keywords": [
-            "公务员",
-            "上班时间",
-            "涉嫌欺诈",
-            "纪律问题",
-            "政府公信力"
-          ],
-          "category": "society",
-          "importance": 75,
-          "sources": [
-            {
-              "name": "Google 新闻 · 中文",
-              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9TVVRiZGRRMGxVZFZ3R1dHSFV4YXRkWllEZnNkMjlaWmpFeHhRVnh4Qkh0OFdqT1AzLXFFN3pUT21qeEFNYkZKWWtvRzBMdDhxZkgyNUNRYm9icHBITHhtaFVNc1VpV21XVTV5aTlsb08?oc=5"
-            }
-          ],
-          "rank": 10
-        },
-        {
-          "title": "杨兰兰突然认罪",
-          "titleOrig": "媒体曝杨兰兰突然认罪",
-          "url": "https://www.zhihu.com/search?q=%E5%AA%92%E4%BD%93%E6%9B%9D%E6%9D%A8%E5%85%B0%E5%85%B0%E7%AA%81%E7%84%B6%E8%AE%A4%E7%BD%AA",
-          "source": "知乎热榜",
-          "sourceId": "zhihu",
-          "tier": "c",
-          "cat": "cn",
-          "region": "中国",
-          "lang": "zh",
-          "publishedAt": null,
-          "desc": "",
-          "hotLabel": "",
-          "summary": "杨兰兰突然承认犯罪。",
-          "analysis": "杨兰兰事件反映了我国法治建设的进步。突然认罪可能意味着案件进展迅速，或是在法律压力下做出的选择。对国内社会意味着法治观念深入人心，对个人意味着遵守法律的重要性。",
-          "keywords": [
-            "杨兰兰",
-            "认罪",
-            "法治建设",
-            "法律压力",
-            "社会影响"
-          ],
-          "category": "society",
-          "importance": 75,
-          "sources": [
-            {
-              "name": "知乎热榜",
-              "url": "https://www.zhihu.com/search?q=%E5%AA%92%E4%BD%93%E6%9B%9D%E6%9D%A8%E5%85%B0%E5%85%B0%E7%AA%81%E7%84%B6%E8%AE%A4%E7%BD%AA"
-            }
-          ],
-          "rank": 11
-        },
-        {
-          "title": "川渝职业院校共话文旅人才培养机制",
-          "titleOrig": "川渝职业院校在渝共话文旅人才培养机制 - 中国新闻网",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAtWkN5ZXBWQ2gtWV9yM09DSlBaOWQ1djRtS0JDcWpLY21jbFBIX204dUloem56UTQ1NGZHNGtfcjZyd29uczV6eEQwem5oZW1HOFRqemZ0ajJ2Wm8wQmNYdlVxRUVCNDhr?oc=5",
-          "source": "Google 新闻 · 中文",
-          "sourceId": "gn-cn",
-          "tier": "b",
-          "cat": "cn",
-          "region": "中国",
-          "lang": "zh",
-          "publishedAt": "2026-12-04T08:06:56+00:00",
-          "desc": "川渝职业院校在渝共话文旅人才培养机制 中国新闻网",
-          "hotLabel": "",
-          "summary": "川渝职业院校探讨文旅人才培养。",
-          "analysis": "川渝职业院校共话文旅人才培养机制，反映了我国对文化旅游产业人才需求的重视。对国内民生而言，有助于提升文化旅游服务质量，促进旅游产业发展；对经济而言，有利于推动区域经济发展和产业结构优化；对治理意味着，强化职业教育与产业需求对接。后续走向可能包括人才培养合作项目的实施。",
-          "keywords": [
-            "川渝职业院校",
-            "文旅人才培养",
-            "职业教育",
-            "旅游产业",
-            "区域经济发展"
-          ],
-          "category": "society",
-          "importance": 70,
-          "sources": [
-            {
-              "name": "Google 新闻 · 中文",
-              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAtWkN5ZXBWQ2gtWV9yM09DSlBaOWQ1djRtS0JDcWpLY21jbFBIX204dUloem56UTQ1NGZHNGtfcjZyd29uczV6eEQwem5oZW1HOFRqemZ0ajJ2Wm8wQmNYdlVxRUVCNDhr?oc=5"
-            },
-            {
-              "name": "Google 新闻 · 中文",
-              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4M1FpTWkxWWZIOG5sUVM2VUFYczN2bUxMSlBiS2xiUGtSOFNQdEJXN29DUXlCYnpfc2d6R05oVFdoMmNwT2c5WXZlMlZMMEtRd3UwN0RTOEZUSThQaG9hQ2VOMkJSTXlM?oc=5"
-            }
-          ],
-          "rank": 12
-        },
-        {
-          "title": "蔡天凤案宣判",
-          "titleOrig": "",
-          "url": "https://s.weibo.com/weibo?q=%23%E8%94%A1%E5%A4%A9%E5%87%A4%E6%A1%88%E5%AE%A3%E5%88%A4%23&t=31&band_rank=2&Refer=top",
+          "title": "24岁独居女生被杀害遗体已安葬",
+          "titleOrig": "24岁独居女生被入室杀害遗体已安葬",
+          "url": "https://s.weibo.com/weibo?q=%2324%E5%B2%81%E7%8B%AC%E5%B1%85%E5%A5%B3%E7%94%9F%E8%A2%AB%E5%85%A5%E5%AE%A4%E6%9D%80%E5%AE%B3%E9%81%97%E4%BD%93%E5%B7%B2%E5%AE%89%E8%91%AC%23&t=31&band_rank=7&Refer=top",
           "source": "微博热搜",
           "sourceId": "weibo",
           "tier": "c",
@@ -1148,36 +1037,118 @@
           "lang": "zh",
           "publishedAt": null,
           "desc": "",
-          "hotLabel": "#2",
-          "summary": "蔡天凤案件经过审理后宣判。",
-          "analysis": "蔡天凤案件是一起备受关注的刑事案件，其宣判将对案件当事人及其家庭产生深远影响。同时，该案件也反映了社会对法律公正的期待。后续，公众可能对案件的具体细节和判决结果进行讨论。",
+          "hotLabel": "",
+          "summary": "24岁独居女生被杀害，遗体已安葬。",
+          "analysis": "此事件揭示了独居女性面临的安全风险，对国内社会治安提出了警示。对民生影响较大，可能引发公众对女性安全的关注。对经济影响有限。后续可能推动相关安全教育和政策制定，以保障独居女性的安全。",
           "keywords": [
-            "蔡天凤案",
-            "宣判",
-            "刑事案件",
-            "法律公正",
-            "社会影响"
+            "独居女性",
+            "安全风险",
+            "社会治安"
+          ],
+          "category": "society",
+          "importance": 75,
+          "sources": [
+            {
+              "name": "微博热搜",
+              "url": "https://s.weibo.com/weibo?q=%2324%E5%B2%81%E7%8B%AC%E5%B1%85%E5%A5%B3%E7%94%9F%E8%A2%AB%E5%85%A5%E5%AE%A4%E6%9D%80%E5%AE%B3%E9%81%97%E4%BD%93%E5%B7%B2%E5%AE%89%E8%91%AC%23&t=31&band_rank=7&Refer=top"
+            }
+          ],
+          "rank": 9
+        },
+        {
+          "title": "白小纯女友采访",
+          "titleOrig": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E5%A5%B3%E5%8F%8B%E9%87%87%E8%AE%BF%23&t=31&band_rank=4&Refer=top",
+          "source": "微博热搜",
+          "sourceId": "weibo",
+          "tier": "c",
+          "cat": "cn",
+          "region": "中国",
+          "lang": "zh",
+          "publishedAt": null,
+          "desc": "",
+          "hotLabel": "",
+          "summary": "知名网络作家白小纯女友接受采访。",
+          "analysis": "白小纯女友的采访可能涉及网络文学作者的生活状态和创作背景，反映了网络文学行业的发展现状。这有助于公众了解网络文学作者的生活和创作环境，推动网络文学产业的健康发展。后续可能引发对网络文学作者权益保护和行业规范的讨论。",
+          "keywords": [
+            "白小纯",
+            "网络文学",
+            "作者生活",
+            "行业规范"
           ],
           "category": "society",
           "importance": 70,
           "sources": [
             {
               "name": "微博热搜",
-              "url": "https://s.weibo.com/weibo?q=%23%E8%94%A1%E5%A4%A9%E5%87%A4%E6%A1%88%E5%AE%A3%E5%88%A4%23&t=31&band_rank=2&Refer=top"
-            },
-            {
-              "name": "微博热搜",
-              "url": "https://s.weibo.com/weibo?q=%23%E5%AE%AA%E6%B3%95%E6%98%AF%E6%88%91%E4%BB%AC%E5%A5%BD%E5%A5%BD%E7%94%9F%E6%B4%BB%E7%9A%84%E5%BA%95%E6%B0%94%23&t=31&band_rank=3&Refer=top"
-            },
-            {
-              "name": "微博热搜",
               "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E5%A5%B3%E5%8F%8B%E9%87%87%E8%AE%BF%23&t=31&band_rank=4&Refer=top"
             }
           ],
-          "rank": 13
+          "rank": 10
         },
         {
-          "title": "地铁上斥责大爷偷拍两女子已道歉",
+          "title": "独居女生遇害事件引发关注",
+          "titleOrig": "独居遇害女生住1楼小区没围墙",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%8B%AC%E5%B1%85%E9%81%87%E5%AE%B3%E5%A5%B3%E7%94%9F%E4%BD%8F1%E6%A5%BC%E5%B0%8F%E5%8C%BA%E6%B2%A1%E5%9B%B4%E5%A2%99%23&t=31&band_rank=6&Refer=top",
+          "source": "微博热搜",
+          "sourceId": "weibo",
+          "tier": "c",
+          "cat": "cn",
+          "region": "中国",
+          "lang": "zh",
+          "publishedAt": null,
+          "desc": "",
+          "hotLabel": "",
+          "summary": "独居女生遇害，居住小区无围墙。",
+          "analysis": "此事件暴露了我国住宅小区安全管理的不足，反映了社会治安和居民安全感的缺失。对国内民生而言，此类事件引发了对居住环境安全的担忧，对经济影响较小。后续可能促使政府加强小区安全管理，提高居民安全感。",
+          "keywords": [
+            "住宅安全",
+            "社会治安",
+            "居民安全感"
+          ],
+          "category": "society",
+          "importance": 70,
+          "sources": [
+            {
+              "name": "微博热搜",
+              "url": "https://s.weibo.com/weibo?q=%23%E7%8B%AC%E5%B1%85%E9%81%87%E5%AE%B3%E5%A5%B3%E7%94%9F%E4%BD%8F1%E6%A5%BC%E5%B0%8F%E5%8C%BA%E6%B2%A1%E5%9B%B4%E5%A2%99%23&t=31&band_rank=6&Refer=top"
+            }
+          ],
+          "rank": 11
+        },
+        {
+          "title": "青稚与前女友新合照曝光",
+          "titleOrig": "曝青稚与前女友新合照",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E9%9D%92%E7%A8%9A%E4%B8%8E%E5%89%8D%E5%A5%B3%E5%8F%8B%E6%96%B0%E5%90%88%E7%85%A7%23&t=31&band_rank=11&Refer=top",
+          "source": "微博热搜",
+          "sourceId": "weibo",
+          "tier": "c",
+          "cat": "cn",
+          "region": "中国",
+          "lang": "zh",
+          "publishedAt": null,
+          "desc": "",
+          "hotLabel": "",
+          "summary": "艺人青稚与前女友的新合照在微博上被曝光。",
+          "analysis": "此事件揭示了娱乐圈中艺人私生活的曝光问题，反映了媒体和公众对明星私生活的关注。这背后是媒体竞争和公众好奇心驱动的结果。对国内社会而言，此类事件可能引发对明星隐私权保护的讨论。后续可能看到更多类似事件，但具体影响需进一步观察。",
+          "keywords": [
+            "娱乐圈",
+            "艺人私生活",
+            "媒体曝光",
+            "隐私权"
+          ],
+          "category": "society",
+          "importance": 70,
+          "sources": [
+            {
+              "name": "微博热搜",
+              "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E9%9D%92%E7%A8%9A%E4%B8%8E%E5%89%8D%E5%A5%B3%E5%8F%8B%E6%96%B0%E5%90%88%E7%85%A7%23&t=31&band_rank=11&Refer=top"
+            }
+          ],
+          "rank": 12
+        },
+        {
+          "title": "地铁上斥责大爷偷拍女子已道歉",
           "titleOrig": "地铁上斥责大爷偷拍2女子已道歉",
           "url": "https://s.weibo.com/weibo?q=%23%E5%9C%B0%E9%93%81%E4%B8%8A%E6%96%A5%E8%B4%A3%E5%A4%A7%E7%88%B7%E5%81%B7%E6%8B%8D2%E5%A5%B3%E5%AD%90%E5%B7%B2%E9%81%93%E6%AD%89%23&t=31&band_rank=8&Refer=top",
           "source": "微博热搜",
@@ -1189,27 +1160,175 @@
           "publishedAt": null,
           "desc": "",
           "hotLabel": "",
-          "summary": "网友在地铁上斥责大爷偷拍两女子，大爷已道歉。",
-          "analysis": "此事件反映了公众对于个人隐私和公共秩序的关注。随着社会的发展，人们对个人隐私的保护意识日益增强，对于侵犯隐私的行为零容忍。此类事件的发生，也提醒相关部门加强公共场所的监管，提升公众的文明素养。对国内民生而言，体现了社会对个人权益的重视；对社会治理意味着需要加强法治教育和公共秩序维护；后续走向可能包括公共场所监控设施的完善和公众隐私保护法规的进一步制定。",
+          "summary": "地铁上斥责大爷偷拍，双方已和解。",
+          "analysis": "此事件反映了公共场所隐私保护意识的提高，对国内社会风气有一定影响。对民生影响较小，对经济影响有限。后续可能加强公共场所的隐私教育，提高公众对个人隐私的尊重。",
           "keywords": [
-            "地铁",
-            "偷拍",
-            "隐私",
-            "道歉",
-            "公共秩序"
+            "公共场所",
+            "隐私保护",
+            "社会风气"
           ],
           "category": "society",
-          "importance": 70,
+          "importance": 65,
           "sources": [
             {
               "name": "微博热搜",
               "url": "https://s.weibo.com/weibo?q=%23%E5%9C%B0%E9%93%81%E4%B8%8A%E6%96%A5%E8%B4%A3%E5%A4%A7%E7%88%B7%E5%81%B7%E6%8B%8D2%E5%A5%B3%E5%AD%90%E5%B7%B2%E9%81%93%E6%AD%89%23&t=31&band_rank=8&Refer=top"
             }
           ],
+          "rank": 13
+        },
+        {
+          "title": "初代跑男成员杨颖无综艺和拍戏",
+          "titleOrig": "初代跑男只有杨颖没有综艺和拍戏了",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%88%9D%E4%BB%A3%E8%B7%91%E7%94%B7%E5%8F%AA%E6%9C%89%E6%9D%A8%E9%A2%96%E6%B2%A1%E6%9C%89%E7%BB%BC%E8%89%BA%E5%92%8C%E6%8B%8D%E6%88%8F%E4%BA%86%23&t=31&band_rank=12&Refer=top",
+          "source": "微博热搜",
+          "sourceId": "weibo",
+          "tier": "c",
+          "cat": "cn",
+          "region": "中国",
+          "lang": "zh",
+          "publishedAt": null,
+          "desc": "",
+          "hotLabel": "",
+          "summary": "《跑男》初代成员杨颖近期无综艺和影视作品拍摄。",
+          "analysis": "此事件反映了娱乐圈中艺人职业发展的不确定性，以及艺人个人选择对职业生涯的影响。对国内娱乐产业而言，这表明艺人个人品牌和市场需求的变化。后续可能看到更多艺人职业规划的变化，对娱乐产业的结构和内容产生一定影响。",
+          "keywords": [
+            "娱乐圈",
+            "艺人发展",
+            "职业规划",
+            "娱乐产业"
+          ],
+          "category": "society",
+          "importance": 65,
+          "sources": [
+            {
+              "name": "微博热搜",
+              "url": "https://s.weibo.com/weibo?q=%23%E5%88%9D%E4%BB%A3%E8%B7%91%E7%94%B7%E5%8F%AA%E6%9C%89%E6%9D%A8%E9%A2%96%E6%B2%A1%E6%9C%89%E7%BB%BC%E8%89%BA%E5%92%8C%E6%8B%8D%E6%88%8F%E4%BA%86%23&t=31&band_rank=12&Refer=top"
+            }
+          ],
           "rank": 14
         },
         {
-          "title": "Angelababy出席田嘉瑞生日会",
+          "title": "特朗普称黄某证词中“未见犯罪”，希望国会结束听证会",
+          "titleOrig": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
+          "url": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
+          "source": "CNBC World",
+          "sourceId": "cnbc",
+          "tier": "a",
+          "cat": "economy",
+          "region": "美国",
+          "lang": "en",
+          "publishedAt": "2026-12-04T16:50:00+00:00",
+          "desc": "Nvidia CEO Jensen Huang was grilled by senators about his affair with a suspected Chinese spy whose company is under investigation for possible chip diversion.",
+          "hotLabel": "",
+          "summary": "Nvidia CEO Jensen Huang was gr…",
+          "analysis": "（LLM 解读生成失败，以下为原始摘要）\nNvidia CEO Jensen Huang was grilled by senators about his affair with a suspected Chinese spy whose company is under investigation for possible chip diversion.",
+          "keywords": [],
+          "category": "economy",
+          "importance": 60,
+          "sources": [
+            {
+              "name": "CNBC World",
+              "url": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html"
+            }
+          ],
+          "rank": 15
+        },
+        {
+          "title": "马天宇与张萌父亲互动",
+          "titleOrig": "马天宇跟张萌爸爸聊起来了",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%A9%AC%E5%A4%A9%E5%AE%87%E8%B7%9F%E5%BC%A0%E8%90%8C%E7%88%B8%E7%88%B8%E8%81%8A%E8%B5%B7%E6%9D%A5%E4%BA%86%23&t=31&band_rank=9&Refer=top",
+          "source": "微博热搜",
+          "sourceId": "weibo",
+          "tier": "c",
+          "cat": "cn",
+          "region": "中国",
+          "lang": "zh",
+          "publishedAt": null,
+          "desc": "",
+          "hotLabel": "",
+          "summary": "演员马天宇与张萌父亲在微博上互动。",
+          "analysis": "此事件反映了娱乐圈中明星与粉丝之间的互动日益频繁，体现了社交媒体在娱乐圈中的重要作用。这背后也体现了娱乐产业对公众人物私生活的关注和娱乐化趋势。对国内民生而言，这种互动可能增加公众对明星私生活的兴趣，但对明星个人隐私保护提出了挑战。后续可能继续看到类似事件，但具体影响还需观察。",
+          "keywords": [
+            "娱乐圈",
+            "社交媒体",
+            "明星互动",
+            "隐私保护"
+          ],
+          "category": "society",
+          "importance": 60,
+          "sources": [
+            {
+              "name": "微博热搜",
+              "url": "https://s.weibo.com/weibo?q=%23%E9%A9%AC%E5%A4%A9%E5%AE%87%E8%B7%9F%E5%BC%A0%E8%90%8C%E7%88%B8%E7%88%B8%E8%81%8A%E8%B5%B7%E6%9D%A5%E4%BA%86%23&t=31&band_rank=9&Refer=top"
+            }
+          ],
+          "rank": 16
+        },
+        {
+          "title": "后会友期 蒙太奇",
+          "titleOrig": "",
+          "url": "https://s.weibo.com/weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%20%E8%92%99%E5%A4%AA%E5%A5%87&t=31&band_rank=16&Refer=top",
+          "source": "微博热搜",
+          "sourceId": "weibo",
+          "tier": "c",
+          "cat": "cn",
+          "region": "中国",
+          "lang": "zh",
+          "publishedAt": null,
+          "desc": "",
+          "hotLabel": "",
+          "summary": "微博热搜中出现“后会友期 蒙太奇”话题。",
+          "analysis": "这个话题可能涉及电影、电视剧或网络剧的预告或讨论，反映了娱乐产业的动态。在社会层面，它可能引发观众对相关作品的期待和讨论。后续可能带动相关作品的收视率或票房。",
+          "keywords": [
+            "微博热搜",
+            "蒙太奇",
+            "娱乐",
+            "话题"
+          ],
+          "category": "society",
+          "importance": 60,
+          "sources": [
+            {
+              "name": "微博热搜",
+              "url": "https://s.weibo.com/weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%20%E8%92%99%E5%A4%AA%E5%A5%87&t=31&band_rank=16&Refer=top"
+            }
+          ],
+          "rank": 17
+        },
+        {
+          "title": "张萌文吉儿去波密前发生争执",
+          "titleOrig": "曝张萌文吉儿去波密前吵过架",
+          "url": "https://s.weibo.com/weibo?q=%E6%9B%9D%E5%BC%A0%E8%90%8C%E6%96%87%E5%90%89%E5%84%BF%E5%8E%BB%E6%B3%A2%E5%AF%86%E5%89%8D%E5%90%B5%E8%BF%87%E6%9E%B6&t=31&band_rank=14&Refer=top",
+          "source": "微博热搜",
+          "sourceId": "weibo",
+          "tier": "c",
+          "cat": "cn",
+          "region": "中国",
+          "lang": "zh",
+          "publishedAt": null,
+          "desc": "",
+          "hotLabel": "",
+          "summary": "张萌与文吉儿在前往波密前发生争执。",
+          "analysis": "这起事件反映了娱乐圈内部人际关系紧张，可能涉及个人矛盾或工作压力。在社会层面，它可能引发公众对明星私生活的关注和讨论，对娱乐圈形象产生一定影响。后续可能引发粉丝对两位明星的支持或批评，影响其个人品牌和商业活动。",
+          "keywords": [
+            "娱乐圈",
+            "明星",
+            "争执",
+            "波密"
+          ],
+          "category": "society",
+          "importance": 50,
+          "sources": [
+            {
+              "name": "微博热搜",
+              "url": "https://s.weibo.com/weibo?q=%E6%9B%9D%E5%BC%A0%E8%90%8C%E6%96%87%E5%90%89%E5%84%BF%E5%8E%BB%E6%B3%A2%E5%AF%86%E5%89%8D%E5%90%B5%E8%BF%87%E6%9E%B6&t=31&band_rank=14&Refer=top"
+            }
+          ],
+          "rank": 18
+        },
+        {
+          "title": "Angelababy参加田嘉瑞生日会",
           "titleOrig": "angelababy去田嘉瑞生日会了",
           "url": "https://s.weibo.com/weibo?q=%23angelababy%E5%8E%BB%E7%94%B0%E5%98%89%E7%91%9E%E7%94%9F%E6%97%A5%E4%BC%9A%E4%BA%86%23&t=31&band_rank=17&Refer=top",
           "source": "微博热搜",
@@ -1221,100 +1340,27 @@
           "publishedAt": null,
           "desc": "",
           "hotLabel": "",
-          "summary": "Angelababy参加田嘉瑞生日派对，引发关注。",
-          "analysis": "此事件反映了娱乐圈的热度和明星的影响力。Angelababy作为当红明星，出席此类活动有助于提升其个人品牌，同时也为活动增加了曝光度。在社会层面，这体现了娱乐圈与公众生活的紧密联系，以及粉丝文化的影响力。",
+          "summary": "Angelababy出席了田嘉瑞的生日会。",
+          "analysis": "这属于娱乐圈的社交活动，反映了明星之间的互动。在社会层面，它可能被粉丝和媒体关注，对明星的社交形象和粉丝关系产生影响。后续可能引发粉丝对明星私生活的兴趣。",
           "keywords": [
             "Angelababy",
             "田嘉瑞",
             "生日会",
-            "娱乐圈",
-            "明星影响力"
+            "娱乐圈"
           ],
           "category": "society",
-          "importance": 70,
+          "importance": 45,
           "sources": [
             {
               "name": "微博热搜",
               "url": "https://s.weibo.com/weibo?q=%23angelababy%E5%8E%BB%E7%94%B0%E5%98%89%E7%91%9E%E7%94%9F%E6%97%A5%E4%BC%9A%E4%BA%86%23&t=31&band_rank=17&Refer=top"
             }
           ],
-          "rank": 15
+          "rank": 19
         },
         {
-          "title": "邝家父子3人听到终身监禁神情冷静",
-          "titleOrig": "",
-          "url": "https://s.weibo.com/weibo?q=%23%E9%82%9D%E5%AE%B6%E7%88%B6%E5%AD%903%E4%BA%BA%E5%90%AC%E5%88%B0%E7%BB%88%E8%BA%AB%E7%9B%91%E7%A6%81%E7%A5%9E%E6%83%85%E5%86%B7%E9%9D%99%23&t=31&band_rank=5&Refer=top",
-          "source": "微博热搜",
-          "sourceId": "weibo",
-          "tier": "c",
-          "cat": "cn",
-          "region": "中国",
-          "lang": "zh",
-          "publishedAt": null,
-          "desc": "",
-          "hotLabel": "",
-          "summary": "邝家父子在听到终身监禁判决时表现冷静。",
-          "analysis": "邝家父子案件是一起引起社会广泛关注的案件，其判决结果对法律和司法公正提出了考验。父子三人的冷静态度可能反映了他们对判决的接受程度。此事件可能引发公众对司法公正和刑事司法系统的讨论。",
-          "keywords": [
-            "邝家父子",
-            "终身监禁",
-            "司法公正",
-            "刑事司法",
-            "社会影响"
-          ],
-          "category": "society",
-          "importance": 65,
-          "sources": [
-            {
-              "name": "微博热搜",
-              "url": "https://s.weibo.com/weibo?q=%23%E9%82%9D%E5%AE%B6%E7%88%B6%E5%AD%903%E4%BA%BA%E5%90%AC%E5%88%B0%E7%BB%88%E8%BA%AB%E7%9B%91%E7%A6%81%E7%A5%9E%E6%83%85%E5%86%B7%E9%9D%99%23&t=31&band_rank=5&Refer=top"
-            },
-            {
-              "name": "微博热搜",
-              "url": "https://s.weibo.com/weibo?q=%23%E7%8B%AC%E5%B1%85%E9%81%87%E5%AE%B3%E5%A5%B3%E7%94%9F%E4%BD%8F1%E6%A5%BC%E5%B0%8F%E5%8C%BA%E6%B2%A1%E5%9B%B4%E5%A2%99%23&t=31&band_rank=6&Refer=top"
-            },
-            {
-              "name": "微博热搜",
-              "url": "https://s.weibo.com/weibo?q=%2324%E5%B2%81%E7%8B%AC%E5%B1%85%E5%A5%B3%E7%94%9F%E8%A2%AB%E5%85%A5%E5%AE%A4%E6%9D%80%E5%AE%B3%E9%81%97%E4%BD%93%E5%B7%B2%E5%AE%89%E8%91%AC%23&t=31&band_rank=7&Refer=top"
-            }
-          ],
-          "rank": 16
-        },
-        {
-          "title": "黎姿改冠夫姓",
-          "titleOrig": "黎姿 冠夫姓",
-          "url": "https://s.weibo.com/weibo?q=%E9%BB%8E%E5%A7%BF%20%E5%86%A0%E5%A4%AB%E5%A7%93&t=31&band_rank=19&Refer=top",
-          "source": "微博热搜",
-          "sourceId": "weibo",
-          "tier": "c",
-          "cat": "cn",
-          "region": "中国",
-          "lang": "zh",
-          "publishedAt": null,
-          "desc": "",
-          "hotLabel": "",
-          "summary": "黎姿宣布改冠夫姓。",
-          "analysis": "黎姿改冠夫姓是个人的家庭选择，体现了个人隐私权的尊重。在社会层面，这反映了社会对个人选择的包容性增强，以及传统婚姻观念的逐渐变化。",
-          "keywords": [
-            "黎姿",
-            "冠夫姓",
-            "个人选择",
-            "婚姻观念",
-            "社会包容"
-          ],
-          "category": "society",
-          "importance": 65,
-          "sources": [
-            {
-              "name": "微博热搜",
-              "url": "https://s.weibo.com/weibo?q=%E9%BB%8E%E5%A7%BF%20%E5%86%A0%E5%A4%AB%E5%A7%93&t=31&band_rank=19&Refer=top"
-            }
-          ],
-          "rank": 17
-        },
-        {
-          "title": "张云龙提醒虞书欣讲话注意",
-          "titleOrig": "",
+          "title": "张云龙提醒虞书欣注意言辞",
+          "titleOrig": "张云龙提醒虞书欣讲话注意",
           "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E4%BA%91%E9%BE%99%E6%8F%90%E9%86%92%E8%99%9E%E4%B9%A6%E6%AC%A3%E8%AE%B2%E8%AF%9D%E6%B3%A8%E6%84%8F%23&t=31&band_rank=15&Refer=top",
           "source": "微博热搜",
           "sourceId": "weibo",
@@ -1325,89 +1371,20 @@
           "publishedAt": null,
           "desc": "",
           "hotLabel": "",
-          "summary": "张云龙提醒虞书欣讲话注意。",
-          "analysis": "此事件属于娱乐圈的日常互动，反映了明星之间的友谊和娱乐圈的职场文化。明星之间的互动往往受到粉丝和媒体的广泛关注。对国内社会而言，体现了娱乐圈的职场生态；对经济而言，可能带动相关娱乐产品的消费；后续走向可能包括媒体和粉丝对此事件的持续关注。",
+          "summary": "张云龙在微博上提醒虞书欣注意言辞。",
+          "analysis": "这可能是娱乐圈内部的一次沟通事件，反映了艺人之间的互动和指导。在社会层面，它可能被解读为对艺人言行的规范和引导。后续可能引发公众对艺人言行的关注，对娱乐圈的公众形象产生影响。",
           "keywords": [
-            "张云龙",
-            "虞书欣",
             "娱乐圈",
-            "职场文化",
-            "明星互动"
+            "艺人",
+            "言辞",
+            "提醒"
           ],
           "category": "society",
-          "importance": 60,
+          "importance": 40,
           "sources": [
             {
               "name": "微博热搜",
               "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E4%BA%91%E9%BE%99%E6%8F%90%E9%86%92%E8%99%9E%E4%B9%A6%E6%AC%A3%E8%AE%B2%E8%AF%9D%E6%B3%A8%E6%84%8F%23&t=31&band_rank=15&Refer=top"
-            }
-          ],
-          "rank": 18
-        },
-        {
-          "title": "主持人、演员那威去世",
-          "titleOrig": "主持人、演员那威去世 中国广电联合会演员委员会发文致哀 - 新京报",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5obGY5ZGJDbDF0Mkt3cnUxMFBmanJzZ1dPV1loaFBRX3RRR25IaE9TZWRaekJQWE9Mc050N3NKM2RVX2JOeVNZVXRac0FFZmtWa21WNVplUkpIR25iM0lkMVlXb0M?oc=5",
-          "source": "Google 新闻 · 中文",
-          "sourceId": "gn-cn",
-          "tier": "b",
-          "cat": "cn",
-          "region": "中国",
-          "lang": "zh",
-          "publishedAt": "2026-12-03T23:26:00+00:00",
-          "desc": "主持人、演员那威去世 中国广电联合会演员委员会发文致哀 新京报一代怪才，突然去世 新浪新闻_手机新浪网知名主持人那威因心血管疾病去世，享年58岁 观察者网那威因摔倒住院已经半个月，朋友：离世很突然，有家属没见到最后一面 凤凰网演员、主持人那威去世 ThePaper.cn",
-          "hotLabel": "",
-          "summary": "知名主持人、演员那威因心血管疾病去世。",
-          "analysis": "那威的去世是娱乐圈的一大损失，他的离世提醒人们关注健康问题。对于那威的粉丝和同行来说，这是一个悲伤的时刻。这一事件对娱乐圈的影响有限，但可能引发对艺人健康问题的关注。",
-          "keywords": [
-            "那威",
-            "去世",
-            "健康问题",
-            "娱乐圈",
-            "心血管疾病"
-          ],
-          "category": "society",
-          "importance": 50,
-          "sources": [
-            {
-              "name": "Google 新闻 · 中文",
-              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5obGY5ZGJDbDF0Mkt3cnUxMFBmanJzZ1dPV1loaFBRX3RRR25IaE9TZWRaekJQWE9Mc050N3NKM2RVX2JOeVNZVXRac0FFZmtWa21WNVplUkpIR25iM0lkMVlXb0M?oc=5"
-            },
-            {
-              "name": "微博热搜",
-              "url": "https://s.weibo.com/weibo?q=%23%E4%B9%9D%E5%B0%BE%E7%AD%BE%E5%AF%B9%E8%B5%8C%E5%8D%8F%E8%AE%AE%23&t=31&band_rank=1&Refer=top"
-            }
-          ],
-          "rank": 19
-        },
-        {
-          "title": "曝青稚与前女友新合照",
-          "titleOrig": "",
-          "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E9%9D%92%E7%A8%9A%E4%B8%8E%E5%89%8D%E5%A5%B3%E5%8F%8B%E6%96%B0%E5%90%88%E7%85%A7%23&t=31&band_rank=11&Refer=top",
-          "source": "微博热搜",
-          "sourceId": "weibo",
-          "tier": "c",
-          "cat": "cn",
-          "region": "中国",
-          "lang": "zh",
-          "publishedAt": null,
-          "desc": "",
-          "hotLabel": "",
-          "summary": "青稚与前女友发布新合照。",
-          "analysis": "此事件属于娱乐圈的私事，反映了公众对于明星私生活的关注。明星私生活的曝光往往与粉丝文化、媒体炒作等因素有关。对国内社会而言，体现了粉丝文化对明星私生活的影响；对经济而言，可能带动相关娱乐产品的消费；后续走向可能包括媒体和粉丝对此事件的持续关注。",
-          "keywords": [
-            "青稚",
-            "前女友",
-            "合照",
-            "娱乐圈",
-            "粉丝文化"
-          ],
-          "category": "society",
-          "importance": 50,
-          "sources": [
-            {
-              "name": "微博热搜",
-              "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E9%9D%92%E7%A8%9A%E4%B8%8E%E5%89%8D%E5%A5%B3%E5%8F%8B%E6%96%B0%E5%90%88%E7%85%A7%23&t=31&band_rank=11&Refer=top"
             }
           ],
           "rank": 20
