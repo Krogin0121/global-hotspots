@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T12:05:34.158182+00:00",
+  "generatedAt": "2026-12-17T21:39:21.826087+00:00",
   "model": "glm-4-flash",
   "sourceStats": [
     {
@@ -41,7 +41,7 @@
     {
       "id": "hackernews",
       "name": "Hacker News",
-      "count": 30,
+      "count": 29,
       "ok": true
     },
     {
@@ -59,7 +59,7 @@
     {
       "id": "zhihu",
       "name": "知乎热榜",
-      "count": 20,
+      "count": 12,
       "ok": true
     },
     {
@@ -90,141 +90,535 @@
   "sections": {
     "international": {
       "title": "国际热点 20",
-      "digest": "今日国际局势呈现多极化发展趋势。菲律宾政治风波持续发酵，英国就阿联酋在苏丹内战中的作用提出质疑，特朗普否决埃普斯坦文件法案引发关注。美国在移民和贸易政策上动作频繁，通过法案限制中国汽车制造商进入美国市场，同时遣返孤身移民儿童数量创新高。古巴释放囚犯，以色列总理谴责反政府抗议中的暴力行为，乌克兰和法国等地的政治局势亦值得关注。经济领域，Moderna股票因临床试验积极迹象而上涨，但中国AI热潮出现裂痕。此外，加拿大通过C-22法案引发隐私争议，澳大利亚净移民人数降至四年最低点。总体而言，国际局势复杂多变，各国在政治、经济、社会等领域面临诸多挑战。",
+      "digest": "今日国际局势呈现多极化发展趋势，中东地区油轮攻击事件引发油价上涨，凸显地缘政治风险。乌克兰总统泽连斯基与特朗普会谈，俄罗斯支持问题备受关注。国际刑事法院对委内瑞拉官员发布逮捕令，人权问题引发国际关注。TikTok被罚款，全球数据隐私监管加强。美国国内人口增长放缓，经济政策调整引发讨论。此外，国际社会对气候变化损失和损害基金的关注提升，全球合作应对挑战。综合来看，国际局势复杂多变，各方需加强沟通与合作，共同应对挑战。",
       "totalSelected": 20,
       "items": [
         {
-          "title": "菲律宾参议院宣判萨拉·杜特尔特有罪，结束其2028年总统竞选",
-          "titleOrig": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
-          "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
-          "source": "The Guardian",
-          "sourceId": "guardian",
+          "title": "伊朗加剧对中东油轮攻击，油价上涨4%",
+          "titleOrig": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
+          "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
+          "source": "CNBC World",
+          "sourceId": "cnbc",
           "tier": "a",
-          "cat": "intl",
-          "region": "英国",
+          "cat": "economy",
+          "region": "美国",
           "lang": "en",
-          "publishedAt": "2026-12-17T10:38:15+00:00",
-          "desc": "Thousands of riot police deployed as opposing groups gather for verdict against vice-president and daughter of Rodrigo DutertePhilippine senators have found the country’s vice-president, Sara Duterte, guilty of accumulating unexplained wealth, in a move that will remove her from office and disqualif",
+          "publishedAt": "2026-12-17T19:47:04+00:00",
+          "desc": "At least five tankers have come under attack in the Persian Gulf and Strait of Hormuz over the past day, according to maritime security agencies.",
           "hotLabel": "",
-          "summary": "菲律宾副总统萨拉·杜特尔特因累积不明财产被定罪，结束其2028年总统竞选。",
-          "analysis": "这一宣判标志着菲律宾政治的一次重大变动，萨拉·杜特尔特因累积不明财产被定罪，将导致其政治生涯的终结。这一事件可能引发菲律宾国内政治的动荡，影响2028年的总统选举。同时，它也反映了国际社会对于反腐败和民主原则的关注。后续走向将取决于菲律宾政治力量的重新分配以及民众的反应。",
+          "summary": "伊朗在中东地区对油轮发起攻击，导致油价上涨。",
+          "analysis": "伊朗对油轮的攻击加剧了中东地区的紧张局势，这直接影响了全球石油供应，导致油价上涨。这一事件对全球能源市场产生了重大影响，可能加剧全球经济的通胀压力。后续可能引发国际社会的强烈反应，包括制裁和军事行动，进一步影响中东地区的稳定和全球能源安全。",
           "keywords": [
-            "菲律宾",
-            "政治腐败",
-            "选举",
-            "国际关系"
+            "伊朗",
+            "油轮攻击",
+            "中东",
+            "油价上涨",
+            "能源安全"
           ],
           "category": "international",
           "importance": 90,
           "sources": [
             {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid"
-            },
-            {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/environment/2026/dec/17/great-barrier-reef-faces-severe-coral-bleaching-amid-fifth-global-heat-stress-event"
+              "name": "CNBC World",
+              "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html"
             }
           ],
           "rank": 1
         },
         {
-          "title": "英国呼吁发布联合国关于阿联酋在苏丹内战中的作用的报告",
-          "titleOrig": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
-          "url": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
+          "title": "中国地震致至少62人死亡，救援人员在零下温度中争分夺秒寻找幸存者",
+          "titleOrig": "China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures",
+          "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
           "source": "The Guardian",
           "sourceId": "guardian",
           "tier": "a",
           "cat": "intl",
           "region": "英国",
           "lang": "en",
-          "publishedAt": "2026-12-16T16:31:39+00:00",
-          "desc": "Delayed report claims United Arab Emirates armed factions and mercenaries in defiance of UN arms embargoThe UK mission at the United Nations in New York is pressing for the urgent publication of a report prepared by UN weapons experts asserting that the United Arab Emirates has been arming factions ",
+          "publishedAt": "2026-12-14T12:09:25+00:00",
+          "desc": "Dozens trapped under rubble after 5.4-magnitude quake in Gansu provinceA strong earthquake struck a rural area of north-west China early on Monday, toppling houses, killing at least 62 people and trapping dozens more under rubble in freezing temperatures.Footage from the state broadcaster CCTV showe",
           "hotLabel": "",
-          "summary": "英国在联合国呼吁发布关于阿联酋在苏丹内战中的作用的报告，报告称阿联酋违反了联合国武器禁运。",
-          "analysis": "英国此举可能旨在推动国际社会对阿联酋在苏丹内战中的角色进行审查。这一事件可能影响阿联酋与西方国家的关系，并对苏丹内战产生潜在影响。后续可能引发国际社会的进一步调查和制裁。",
+          "summary": "甘肃发生5.4级地震，造成至少62人死亡，多人被困。",
+          "analysis": "中国地震频发，这起地震再次提醒人们关注地震灾害的预防和应对。对于中国政府来说，这起地震是对其应急响应能力的考验。未来，加强地震预警系统和应急管理体系建设将成为重要任务。同时，这也提醒国际社会关注中国西部地区的基础设施建设和灾害风险管理。",
           "keywords": [
-            "英国",
-            "联合国",
-            "阿联酋",
-            "苏丹内战",
-            "武器禁运"
+            "中国",
+            "地震",
+            "甘肃",
+            "救援",
+            "灾害管理"
           ],
           "category": "international",
           "importance": 90,
           "sources": [
             {
               "name": "The Guardian",
-              "url": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war"
+              "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures"
             }
           ],
           "rank": 2
         },
         {
-          "title": "特朗普否决埃普斯坦文件法案",
-          "titleOrig": "Trump vetoes Epstein files bill minutes before deadline",
-          "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+          "title": "以色列新政府因推进3000套定居点计划遭谴责",
+          "titleOrig": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+          "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
           "source": "BBC World",
           "sourceId": "bbc",
           "tier": "s",
           "cat": "intl",
           "region": "英国",
           "lang": "en",
-          "publishedAt": "2026-12-17T09:31:08+00:00",
-          "desc": "The bill, which mandates the release of more documents, could still become law if Congress votes to override the veto.",
+          "publishedAt": "2026-12-17T15:55:52+00:00",
+          "desc": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
           "hotLabel": "",
-          "summary": "特朗普否决要求释放更多文件的法案，国会可能推翻否决。",
-          "analysis": "特朗普否决该法案反映了其对于透明度的态度，同时也体现了美国政治内部的权力斗争。若国会推翻否决，将可能增加公众对政府透明度的期望，并对政府公信力产生影响。后续走向取决于国会行动及公众反应。",
+          "summary": "以色列新防长称政府致力于加强定居点建设，引发巴勒斯坦和以色列和平团体批评。",
+          "analysis": "以色列新政府的定居点计划反映了其内政与外交政策的连续性，这一举措可能加剧巴以冲突，对中东地区的和平进程构成挑战。同时，这也可能引起国际社会的关注和谴责，对以色列的国际形象造成负面影响。后续可能引发更多国际制裁和外交孤立，同时巴勒斯坦和阿拉伯国家的反应也将是关键。",
           "keywords": [
-            "特朗普",
-            "法案",
-            "否决",
-            "透明度",
-            "美国政治"
+            "以色列",
+            "定居点",
+            "巴以冲突",
+            "国际谴责",
+            "中东和平"
           ],
           "category": "international",
           "importance": 85,
           "sources": [
             {
               "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Deutsche Welle",
+              "url": "https://www.dw.com/en/israel-syria-security-deal-in-high-demand-but-details-still-unclear/a-80256898?maca=en-rss-en-all-1573-rdf"
+            },
+            {
+              "name": "Deutsche Welle",
+              "url": "https://www.dw.com/en/us-congress-overrides-trump-s-veto-of-epstein-files-bill/a-80257955?maca=en-rss-en-all-1573-rdf"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss"
             }
           ],
           "rank": 3
         },
         {
-          "title": "安迪·伯纳姆阐述英国十年计划",
-          "titleOrig": "Andy Burnham Lays Out 10 Year Plan for UK",
-          "url": "https://www.nytimes.com/2026/12/17/world/europe/burnham-10-year-plan-uk.html",
+          "title": "2000年代“中国冲击”导致大规模裁员，美国如何为AI时代做好准备？",
+          "titleOrig": "The 'China Shock' led to mass layoffs in the 2000s. How can the U.S. better prepare for AI?",
+          "url": "https://www.npr.org/2026/12/17/nx-s1-6003539/china-shock-layoffs-lessons-for-ai",
+          "source": "NPR News",
+          "sourceId": "npr",
+          "tier": "a",
+          "cat": "intl",
+          "region": "美国",
+          "lang": "en",
+          "publishedAt": "2026-12-17T10:00:00+00:00",
+          "desc": "Offshoring jobs to China led to mass layoffs in the 2000s and helped trigger a decade of political upheaval. How can the U.S. better prepare today's workforce for potential AI job shocks?",
+          "hotLabel": "",
+          "summary": "美国回顾2000年代因外包至中国导致失业潮，探讨如何应对AI时代可能带来的就业冲击。",
+          "analysis": "事件背景：2000年代，美国因将制造业外包至中国，导致国内大量工人失业，引发政治动荡。政策意图在于通过分析历史，为当前AI技术发展可能带来的就业问题提供应对策略。关键影响：对国内民生，可能导致新的失业问题，影响社会稳定；对经济，可能加剧经济结构调整的挑战；对治理，要求政府和企业共同应对技术变革带来的挑战。后续走向：美国可能出台相关政策，如教育改革、技能培训等，以减轻AI对就业市场的冲击。关键词：美国，失业，AI，外包，政策应对。分类：international。重要性：85。",
+          "keywords": [
+            "美国",
+            "失业",
+            "AI",
+            "外包",
+            "政策应对"
+          ],
+          "category": "international",
+          "importance": 85,
+          "sources": [
+            {
+              "name": "NPR News",
+              "url": "https://www.npr.org/2026/12/17/nx-s1-6003539/china-shock-layoffs-lessons-for-ai"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cqlykk99401eo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/17/beijing-distorting-us-position-on-taiwan-after-trump-xi-meeting-taipei-claims"
+            }
+          ],
+          "rank": 6
+        },
+        {
+          "title": "加勒比海地区的驱魔师：恶魔活动依然猖獗",
+          "titleOrig": "‘Demonic activity is alive and well’: the exorcists of the Caribbean",
+          "url": "https://www.theguardian.com/world/2026/dec/17/exorcists-caribbean-christianity-demonic-activity-possession",
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "tier": "a",
+          "cat": "intl",
+          "region": "英国",
+          "lang": "en",
+          "publishedAt": "2026-12-17T11:00:40+00:00",
+          "desc": "Traditional beliefs sit alongside Christianity and other faiths, with widespread idea of deliverance from spiritual oppression and possessionPerched above Castries, St Lucia’s capital, and wrapped in lush green foliage, Fr Lambert St Rose’s rectory could easily be mistaken for a tranquil holiday ret",
+          "hotLabel": "",
+          "summary": "圣卢西亚首都卡斯特里斯，传统信仰与基督教并行，驱魔活动依然活跃。",
+          "analysis": "该报道揭示了加勒比海地区宗教信仰的多样性，传统信仰与基督教共存，驱魔活动反映了当地人对精神压迫和附身的普遍担忧。这反映了宗教在现代社会中的影响力，以及宗教信仰如何影响人们的日常生活。对国际格局而言，这表明宗教在文化和社会层面上的重要性，以及宗教冲突可能带来的社会不稳定。后续可能的发展趋势包括宗教冲突的加剧和宗教在政治中的作用增强。",
+          "keywords": [
+            "加勒比海",
+            "驱魔",
+            "宗教信仰",
+            "精神压迫",
+            "社会不稳定"
+          ],
+          "category": "international",
+          "importance": 85,
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/17/exorcists-caribbean-christianity-demonic-activity-possession"
+            },
+            {
+              "name": "Deutsche Welle",
+              "url": "https://www.dw.com/en/peruvians-target-german-energy-giant-in-new-climate-lawsuit/a-80255430?maca=en-rss-en-all-1573-rdf"
+            },
+            {
+              "name": "Deutsche Welle",
+              "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-all-1573-rdf"
+            }
+          ],
+          "rank": 5
+        },
+        {
+          "title": "乌克兰：泽连斯基在布鲁塞尔会谈，特朗普支持俄罗斯",
+          "titleOrig": "Ukraine: Zelenskyy in Brussels as Trump takes 'Russia's side'",
+          "url": "https://www.dw.com/en/ukraine-zelenskyy-in-brussels-as-trump-takes-russia-s-side/live-80254829?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "tier": "a",
+          "cat": "intl",
+          "region": "德国",
+          "lang": "en",
+          "publishedAt": "2026-12-17T14:00:00+00:00",
+          "desc": "Ukraine's Volodymyr Zelenskyy is in Brussels for talks with EU and NATO partners as support from the US fades and Donald Trump makes clear he is uninterested in helping Kyiv fend off Russian aggression.",
+          "hotLabel": "",
+          "summary": "乌克兰总统泽连斯基访问布鲁塞尔，寻求欧盟和北约支持，同时美国总统特朗普表明不介入俄乌冲突。",
+          "analysis": "背景：乌克兰危机持续，美国对乌克兰的支持减弱，特朗普政府表现出对俄罗斯更为友好的态度。关键影响：此举可能加剧北约与俄罗斯之间的紧张关系，影响乌克兰局势的发展。后续走向：泽连斯基的欧洲之行可能寻求更多支持，但美国的态度可能限制其效果。关键词：乌克兰，泽连斯基，特朗普，北约，俄罗斯。分类：international。重要性：85。",
+          "keywords": [
+            "乌克兰",
+            "泽连斯基",
+            "特朗普",
+            "北约",
+            "俄罗斯"
+          ],
+          "category": "international",
+          "importance": 85,
+          "sources": [
+            {
+              "name": "Deutsche Welle",
+              "url": "https://www.dw.com/en/ukraine-zelenskyy-in-brussels-as-trump-takes-russia-s-side/live-80254829?maca=en-rss-en-all-1573-rdf"
+            }
+          ],
+          "rank": 6
+        },
+        {
+          "title": "国际刑事法院对两名委内瑞拉高级安全官员发布逮捕令",
+          "titleOrig": "ICC Unseals Arrest Warrants for Two Top Venezuelan Security Officials",
+          "url": "https://www.nytimes.com/2026/12/17/world/americas/icc-arrest-warrants-venezuela.html",
           "source": "NYT World",
           "sourceId": "nyt",
           "tier": "s",
           "cat": "intl",
           "region": "美国",
           "lang": "en",
-          "publishedAt": "2026-12-17T11:26:31+00:00",
-          "desc": "Prime Minister Andy Burnham is outlining a long-term policy agenda that could reshape the country if voters give him the time in office.",
+          "publishedAt": "2026-12-17T17:34:05+00:00",
+          "desc": "The International Criminal Court’s first public charges in Venezuela accuse two men of overseeing torture, rape and persecution. Both remain in government roles.",
           "hotLabel": "",
-          "summary": "英国首相安迪·伯纳姆提出长期政策议程，若当选将重塑国家。",
-          "analysis": "安迪·伯纳姆的长期政策议程反映了英国国内政治的分化，以及对于国家未来方向的探索。这一计划的提出旨在巩固其政治立场，并可能对英国的未来产生深远影响。如果成功实施，可能会加强英国在国际舞台上的地位，但同时也可能加剧国内的政治对立。后续走向将取决于选民的投票结果以及政策实施的具体情况。",
+          "summary": "国际刑事法院首次公开指控委内瑞拉两名官员涉嫌酷刑、强奸和迫害。",
+          "analysis": "这一事件表明国际刑事法院对委内瑞拉局势的关注，可能对委内瑞拉的政治稳定和人权状况产生深远影响。逮捕令的发布可能会加剧委内瑞拉国内的政治对立，并对马杜罗政府的合法性构成挑战。后续可能引发国际社会的更多干预和制裁。",
           "keywords": [
-            "英国",
-            "政治议程",
-            "选举",
-            "国际地位"
+            "国际刑事法院",
+            "委内瑞拉",
+            "逮捕令",
+            "人权",
+            "政治对立"
+          ],
+          "category": "international",
+          "importance": 80,
+          "sources": [
+            {
+              "name": "NYT World",
+              "url": "https://www.nytimes.com/2026/12/17/world/americas/icc-arrest-warrants-venezuela.html"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela"
+            }
+          ],
+          "rank": 7
+        },
+        {
+          "title": "TikTok被罚款19亿欧元并被要求停止‘成瘾性功能’",
+          "titleOrig": "TikTok fined €1.9bn and told to stop 'addictive features'",
+          "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "sourceId": "bbc",
+          "tier": "s",
+          "cat": "intl",
+          "region": "英国",
+          "lang": "en",
+          "publishedAt": "2026-12-17T14:03:48+00:00",
+          "desc": "The social media platform said it strongly disagreed with the decision and would be appealing.",
+          "hotLabel": "",
+          "summary": "TikTok因涉嫌滥用用户数据被欧盟重罚，并面临功能调整。",
+          "analysis": "此事件反映了欧盟对数据隐私保护的高度重视，以及对社交媒体平台监管的加强。对国内而言，这表明国际社会对数据安全和用户隐私的关注日益增加，对国内互联网企业的合规运营提出了更高要求。长期来看，可能促使国内加强数据保护法规，并推动互联网企业向更健康、可持续的方向发展。后续走向可能包括欧盟对TikTok的进一步监管，以及TikTok在全球范围内的合规调整。",
+          "keywords": [
+            "TikTok",
+            "欧盟",
+            "数据隐私",
+            "罚款",
+            "监管"
           ],
           "category": "international",
           "importance": 85,
           "sources": [
             {
-              "name": "NYT World",
-              "url": "https://www.nytimes.com/2026/12/17/world/europe/burnham-10-year-plan-uk.html"
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
             }
           ],
-          "rank": 4
+          "rank": 5
         },
         {
-          "title": "菲律宾参议院宣判萨拉·杜特尔特拥有不明财产有罪",
+          "title": "日本判处远程指挥黑帮头目死刑",
+          "titleOrig": "Japan sentences remote ringleader of tokuryū crime gang to death",
+          "url": "https://www.theguardian.com/world/2026/dec/14/japan-ringleader-of-tokuryu-gang-yuki-watanabe-sentenced-to-death",
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "tier": "a",
+          "cat": "intl",
+          "region": "英国",
+          "lang": "en",
+          "publishedAt": "2026-12-14T13:45:09+00:00",
+          "desc": "Yuki Watanabe hired ‘pawns’ on social media to carry out a series of violent robberies in which one person was killedA Japanese court has sentenced the ringleader of a criminal gang to death for remotely orchestrating a series of violent robberies in which one person was killed, calling his crimes “",
+          "hotLabel": "",
+          "summary": "日本法院判处远程指挥一系列暴力抢劫的黑帮头目死刑。",
+          "analysis": "这起案件凸显了网络犯罪对社会的威胁，以及日本法律对严重犯罪的严厉打击。随着网络技术的发展，跨国犯罪活动日益猖獗，各国需要加强合作，共同应对这一挑战。对于日本而言，这起案件可能促使政府加强对网络犯罪的监管，以维护社会稳定。",
+          "keywords": [
+            "日本",
+            "黑帮",
+            "网络犯罪",
+            "死刑",
+            "法律"
+          ],
+          "category": "international",
+          "importance": 80,
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/14/japan-ringleader-of-tokuryu-gang-yuki-watanabe-sentenced-to-death"
+            }
+          ],
+          "rank": 9
+        },
+        {
+          "title": "五个国家首次从联合国损失和损害气候基金获得资金",
+          "titleOrig": "Five countries first to receive cash from UN loss and damage climate fund",
+          "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "sourceId": "bbc",
+          "tier": "s",
+          "cat": "intl",
+          "region": "英国",
+          "lang": "en",
+          "publishedAt": "2026-12-17T16:38:34+00:00",
+          "desc": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
+          "hotLabel": "",
+          "summary": "五个发展中国家获得联合国气候基金首批资金。",
+          "analysis": "这五个国家获得资金反映了联合国气候基金对发展中国家应对气候变化的重视。这一举措有助于缓解这些国家因气候变化带来的损失和损害，同时也可能推动全球气候治理进程。后续可能关注资金分配和使用效率，以及更多国家获得资金的可能性。",
+          "keywords": [
+            "联合国",
+            "气候基金",
+            "损失和损害",
+            "发展中国家",
+            "气候变化"
+          ],
+          "category": "international",
+          "importance": 80,
+          "sources": [
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss"
+            }
+          ],
+          "rank": 10
+        },
+        {
+          "title": "尼泊尔要求以色列解释空袭导致4名和平人员死亡事件",
+          "titleOrig": "Nepal Seeks Answers After Israeli Strike Killed 4 Peacekeepers",
+          "url": "https://www.nytimes.com/2026/12/17/world/asia/nepal-peacekeepers-killed-israel-syria.html",
+          "source": "NYT World",
+          "sourceId": "nyt",
+          "tier": "s",
+          "cat": "intl",
+          "region": "美国",
+          "lang": "en",
+          "publishedAt": "2026-12-17T20:35:57+00:00",
+          "desc": "Nepal’s foreign minister was planning a trip to Israel and then to Syria, where the Nepalis killed had been part of a United Nations peacekeeping force.",
+          "hotLabel": "",
+          "summary": "尼泊尔外长计划访问以色列和叙利亚，此前在叙利亚被以色列空袭杀害的尼泊尔和平人员。",
+          "analysis": "这一事件反映了尼泊尔在国际事务中的地位和影响力有限，同时也揭示了以色列在中东地区军事行动的敏感性。尼泊尔要求解释可能引发两国关系的紧张，并对联合国和平行动的安全构成担忧。后续可能影响尼泊尔与以色列及中东地区国家的外交关系。",
+          "keywords": [
+            "尼泊尔",
+            "以色列",
+            "和平人员",
+            "空袭",
+            "外交关系"
+          ],
+          "category": "international",
+          "importance": 75,
+          "sources": [
+            {
+              "name": "NYT World",
+              "url": "https://www.nytimes.com/2026/12/17/world/asia/nepal-peacekeepers-killed-israel-syria.html"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss"
+            }
+          ],
+          "rank": 11
+        },
+        {
+          "title": "耐克业绩不及预期，全球销售下滑",
+          "titleOrig": "Nike misses earnings and revenue estimates as sales drop in all key markets",
+          "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
+          "source": "CNBC World",
+          "sourceId": "cnbc",
+          "tier": "a",
+          "cat": "economy",
+          "region": "美国",
+          "lang": "en",
+          "publishedAt": "2026-12-17T21:23:56+00:00",
+          "desc": "Nike's second-quarter earnings and revenue misses come as the company carries out a turnaround under CEO Elliott Hill.",
+          "hotLabel": "",
+          "summary": "耐克第二季度业绩不及预期，全球主要市场销售下降。",
+          "analysis": "耐克业绩下滑反映了全球消费市场的疲软，特别是在关键市场的销售下降，这可能与全球经济增速放缓和消费者信心下降有关。耐克的转型计划在CEO艾略特·希尔领导下进行，但短期内业绩可能难以改善。这一事件对全球体育用品行业和零售业可能产生连锁反应，影响相关公司的股价和战略调整。后续可能需要关注耐克转型计划的进展和全球消费市场的动态。",
+          "keywords": [
+            "耐克",
+            "业绩下滑",
+            "全球市场",
+            "消费疲软",
+            "转型"
+          ],
+          "category": "international",
+          "importance": 75,
+          "sources": [
+            {
+              "name": "CNBC World",
+              "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html"
+            }
+          ],
+          "rank": 12
+        },
+        {
+          "title": "MLS决赛：穆勒的温哥华白帽队为更多而战",
+          "titleOrig": "MLS Final: Müller's Whitecaps fight for more than a title",
+          "url": "https://www.dw.com/en/mls-final-müller-s-whitecaps-fight-for-more-than-a-title/a-80241141?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "tier": "a",
+          "cat": "intl",
+          "region": "德国",
+          "lang": "en",
+          "publishedAt": "2026-12-17T09:55:00+00:00",
+          "desc": "A year after Vancouver lost the MLS Cup Final to Lionel Messi's Inter Miami, Thomas Müller promised the Whitecaps would be back in 2026. But winning the title would do little to ease the pain their fans may soon feel.",
+          "hotLabel": "",
+          "summary": "温哥华白帽队队长穆勒承诺2026年重返MLS决赛，但夺冠难以抚慰球迷之痛。",
+          "analysis": "温哥华白帽队队长穆勒的承诺反映了北美足球联赛（MLS）的竞争激烈和俱乐部对长期成功的追求。这背后是北美足球市场的持续发展和对国际足球人才的争夺。对于温哥华白帽队来说，赢得冠军将提升其在国内外的声誉，但对于整个MLS联赛而言，这标志着其在全球足球版图中的地位逐渐上升。未来，北美足球市场可能吸引更多国际球星，推动联赛进一步发展。",
+          "keywords": [
+            "MLS",
+            "温哥华白帽队",
+            "足球",
+            "穆勒",
+            "联赛"
+          ],
+          "category": "international",
+          "importance": 75,
+          "sources": [
+            {
+              "name": "Deutsche Welle",
+              "url": "https://www.dw.com/en/mls-final-müller-s-whitecaps-fight-for-more-than-a-title/a-80241141?maca=en-rss-en-all-1573-rdf"
+            }
+          ],
+          "rank": 13
+        },
+        {
+          "title": "美国人口增长大幅放缓，17个州和华盛顿特区人口减少",
+          "titleOrig": "U.S. population growth slows sharply as 17 states and Washington, D.C. see declines",
+          "url": "https://www.npr.org/2026/12/17/nx-s1-6078621/census-us-population-growth-slows",
+          "source": "NPR News",
+          "sourceId": "npr",
+          "tier": "a",
+          "cat": "intl",
+          "region": "美国",
+          "lang": "en",
+          "publishedAt": "2026-12-17T16:34:58+00:00",
+          "desc": "A new Census report found the U.S. population grew slightly through the middle of 2026, but the nation also saw the largest number of states losing ground in a single year since World War II.",
+          "hotLabel": "",
+          "summary": "美国人口增长放缓，多个州和首都地区人口减少。",
+          "analysis": "美国人口增长放缓可能与经济、社会和政策因素有关。这一趋势可能对美国的政治格局、资源分配和社会发展产生影响。后续可能关注人口减少对相关地区经济和社会的影响，以及政府可能采取的应对措施。",
+          "keywords": [
+            "美国",
+            "人口增长",
+            "人口减少",
+            "政治格局",
+            "资源分配"
+          ],
+          "category": "domestic",
+          "importance": 75,
+          "sources": [
+            {
+              "name": "NPR News",
+              "url": "https://www.npr.org/2026/12/17/nx-s1-6078621/census-us-population-growth-slows"
+            }
+          ],
+          "rank": 14
+        },
+        {
+          "title": "国会压倒性通过特朗普否决的埃普斯坦法案",
+          "titleOrig": "Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law",
+          "url": "https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency",
+          "source": "NPR News",
+          "sourceId": "npr",
+          "tier": "a",
+          "cat": "intl",
+          "region": "美国",
+          "lang": "en",
+          "publishedAt": "2026-12-17T19:04:18+00:00",
+          "desc": "After the president's late night veto on Wednesday, lawmakers vowed to override his decision. They easily reached a two-thirds majority in both chambers.",
+          "hotLabel": "",
+          "summary": "国会两院轻松达到三分之二多数，推翻特朗普总统的否决，将法案成为法律。",
+          "analysis": "这一事件体现了美国国会对总统权力的制衡，以及对特定议题的坚定立场。法案的通过可能对司法系统、性犯罪预防和公众信任产生重要影响。后续可能引发对相关法律和政策的进一步讨论和改革。",
+          "keywords": [
+            "美国国会",
+            "特朗普",
+            "否决",
+            "埃普斯坦法案",
+            "司法改革"
+          ],
+          "category": "domestic",
+          "importance": 70,
+          "sources": [
+            {
+              "name": "NPR News",
+              "url": "https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency"
+            },
+            {
+              "name": "NPR News",
+              "url": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick"
+            }
+          ],
+          "rank": 15
+        },
+        {
+          "title": "菲律宾副总统萨拉·杜特尔特因不明财产被定罪",
           "titleOrig": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
           "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
           "source": "NPR News",
@@ -236,798 +630,212 @@
           "publishedAt": "2026-12-17T10:22:33+00:00",
           "desc": "Philippine senators, acting as impeachment judges, on Thursday found Vice President Sara Duterte guilty of amassing unexplained wealth in a verdict punishable by her expulsion from her post and permanent ban from public office.",
           "hotLabel": "",
-          "summary": "菲律宾参议院宣判副总统萨拉·杜特尔特拥有不明财产有罪。",
-          "analysis": "这一宣判是对菲律宾副总统萨拉·杜特尔特的又一次打击，可能进一步削弱其政治影响力。菲律宾政治的腐败问题再次成为国际关注的焦点，对菲律宾的民主进程和经济发展产生负面影响。后续走向将取决于菲律宾政治力量的反应以及民众对腐败问题的态度。",
+          "summary": "菲律宾副总统萨拉·杜特尔特因不明财产被定罪。",
+          "analysis": "萨拉·杜特尔特的定罪反映了菲律宾政府对反腐的坚定立场。这一事件可能对菲律宾的政治稳定和反腐斗争产生重要影响，同时也可能影响菲律宾在国际社会中的形象。后续可能引发政治和社会的进一步动荡，需要关注菲律宾的政治走向和反腐斗争的进展。",
           "keywords": [
             "菲律宾",
-            "政治腐败",
-            "选举",
-            "国际关系"
+            "萨拉·杜特尔特",
+            "不明财产",
+            "反腐",
+            "政治稳定"
           ],
           "category": "international",
-          "importance": 85,
+          "importance": 70,
           "sources": [
             {
               "name": "NPR News",
               "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial"
             }
           ],
-          "rank": 5
-        },
-        {
-          "title": "2026年美国遣返孤身移民儿童数量创新高",
-          "titleOrig": "Kids who migrate alone are entitled to protection. The U.S. deported 30,000 in 2026",
-          "url": "https://www.npr.org/2026/12/17/nx-s1-6012813/kids-who-migrate-alone-are-entitled-to-protection-the-u-s-deported-30-000-in-2026",
-          "source": "NPR News",
-          "sourceId": "npr",
-          "tier": "a",
-          "cat": "intl",
-          "region": "美国",
-          "lang": "en",
-          "publishedAt": "2026-12-17T10:00:00+00:00",
-          "desc": "The system to protect children who enter the U.S. alone crumbled this summer. Since then, children have been deported at unprecedented rates, lawyers say.",
-          "hotLabel": "",
-          "summary": "美国孤身儿童移民保护体系崩溃，遣返人数激增。",
-          "analysis": "美国孤身儿童移民保护体系崩溃反映了其移民政策的困境。这可能导致人权问题和国际关系紧张。未来，美国可能面临更多类似的移民危机，对国际社会产生深远影响。",
-          "keywords": [
-            "美国",
-            "移民政策",
-            "孤身儿童",
-            "遣返",
-            "人权"
-          ],
-          "category": "international",
-          "importance": 85,
-          "sources": [
-            {
-              "name": "NPR News",
-              "url": "https://www.npr.org/2026/12/17/nx-s1-6012813/kids-who-migrate-alone-are-entitled-to-protection-the-u-s-deported-30-000-in-2026"
-            }
-          ],
-          "rank": 6
-        },
-        {
-          "title": "古巴圣诞节前释放700多名囚犯",
-          "titleOrig": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
-          "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC World",
-          "sourceId": "bbc",
-          "tier": "s",
-          "cat": "intl",
-          "region": "英国",
-          "lang": "en",
-          "publishedAt": "2026-12-16T17:45:34+00:00",
-          "desc": "Only a handful are reported by opposition media to have so far been released, including some political prisoners.",
-          "hotLabel": "",
-          "summary": "古巴宣布在圣诞节前释放700多名囚犯，其中部分为政治犯。",
-          "analysis": "古巴此举可能旨在缓和国内紧张局势，同时释放政治犯可能是对国际社会的妥协。此举可能对古巴国内政治生态产生影响，同时在国际舞台上可能被视为改善人权记录的信号。后续可能继续有政治犯被释放，古巴与西方国家的紧张关系可能有所缓和。",
-          "keywords": [
-            "古巴",
-            "囚犯释放",
-            "政治犯",
-            "圣诞节",
-            "国际关系"
-          ],
-          "category": "international",
-          "importance": 85,
-          "sources": [
-            {
-              "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss"
-            }
-          ],
-          "rank": 7
-        },
-        {
-          "title": "美国参议院通过法案禁止中国汽车制造商至少至2042年进入美国",
-          "titleOrig": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
-          "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
-          "source": "CNBC World",
-          "sourceId": "cnbc",
-          "tier": "a",
-          "cat": "economy",
-          "region": "美国",
-          "lang": "en",
-          "publishedAt": "2026-12-17T00:52:38+00:00",
-          "desc": "The Senate passed a bill restricting connected vehicles and technology tied to China and other foreign adversaries.",
-          "hotLabel": "",
-          "summary": "美国参议院通过限制与中国及其他外国对手相关联的联网车辆和技术的法案。",
-          "analysis": "该法案的通过反映了美国对与中国在技术领域的竞争加剧的担忧。这可能是美国试图保护其国家安全和科技领导地位的一部分。此举可能对中美两国在汽车行业的合作产生负面影响，并可能加剧全球供应链的不确定性。后续可能引发更多贸易摩擦和地缘政治紧张。",
-          "keywords": [
-            "美国",
-            "中国",
-            "汽车行业",
-            "技术竞争",
-            "地缘政治"
-          ],
-          "category": "international",
-          "importance": 85,
-          "sources": [
-            {
-              "name": "CNBC World",
-              "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html"
-            }
-          ],
-          "rank": 8
-        },
-        {
-          "title": "迪波蒂海岸油轮火灾七人失踪",
-          "titleOrig": "Seven missing after fire breaks out on tanker off Djibouti's coast",
-          "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC World",
-          "sourceId": "bbc",
-          "tier": "s",
-          "cat": "intl",
-          "region": "英国",
-          "lang": "en",
-          "publishedAt": "2026-12-17T11:22:57+00:00",
-          "desc": "Djibouti says the cause of the fire on the tanker Lilac is unknown, but a British maritime agency reports that it was hit by a projectile.",
-          "hotLabel": "",
-          "summary": "迪波蒂海岸的油轮Lilac发生火灾，原因不明，疑似被击中。",
-          "analysis": "此次火灾可能涉及恐怖主义或意外事故，对迪波蒂的海上安全构成威胁。事件背后可能涉及地区安全角势的紧张，后续可能引发国际关注和调查。",
-          "keywords": [
-            "火灾",
-            "失踪",
-            "迪波蒂",
-            "油轮",
-            "安全"
-          ],
-          "category": "international",
-          "importance": 80,
-          "sources": [
-            {
-              "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/cqlykk99401eo?at_medium=RSS&at_campaign=rss"
-            }
-          ],
-          "rank": 9
-        },
-        {
-          "title": "Moderna股票因与默克公司合作研发的个性化癌症疫苗临床试验显示积极迹象而上涨40%",
-          "titleOrig": "Moderna stock jumps 40% after individualized cancer vaccine with Merck shows promising signs in bladder cancer trial",
-          "url": "https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html",
-          "source": "CNBC World",
-          "sourceId": "cnbc",
-          "tier": "a",
-          "cat": "economy",
-          "region": "美国",
-          "lang": "en",
-          "publishedAt": "2026-12-17T11:58:29+00:00",
-          "desc": "The trial on the Merck and Moderna vaccine will continue as planned until more data mature for a final readout of the treatment regimen's efficacy.",
-          "hotLabel": "",
-          "summary": "Moderna与默克公司合作研发的个性化癌症疫苗在临床试验中显示积极迹象，Moderna股价上涨40%。",
-          "analysis": "Moderna与默克公司的合作标志着个性化癌症治疗领域的重要进展。这一疫苗的积极试验结果可能为癌症治疗带来新的希望，并可能推动相关领域的投资增长。对Moderna而言，这一成果将增强其市场地位，对整个生物技术行业也有积极影响。后续走向将取决于临床试验的最终结果以及监管机构的审批。",
-          "keywords": [
-            "Moderna",
-            "癌症疫苗",
-            "临床试验",
-            "生物技术"
-          ],
-          "category": "economy",
-          "importance": 80,
-          "sources": [
-            {
-              "name": "CNBC World",
-              "url": "https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html"
-            }
-          ],
-          "rank": 10
-        },
-        {
-          "title": "中国AI热潮开始出现裂痕？",
-          "titleOrig": "Is China's AI boom starting to show cracks?",
-          "url": "https://www.dw.com/en/is-china-s-ai-boom-starting-to-show-cracks/a-80218710?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "sourceId": "dw",
-          "tier": "a",
-          "cat": "intl",
-          "region": "德国",
-          "lang": "en",
-          "publishedAt": "2026-12-17T11:07:00+00:00",
-          "desc": "China is pouring billions into an AI build-out that isn't paying off, while bracing for a possible US bust. Can Beijing's low-cost AI strategy survive both?",
-          "hotLabel": "",
-          "summary": "中国巨额投资AI建设未获回报，同时面临美国市场风险。",
-          "analysis": "中国AI投资面临市场风险和成本压力，可能影响其全球竞争力。美国市场的变化可能加速这一趋势，对全球AI产业格局产生重要影响。",
-          "keywords": [
-            "中国",
-            "AI",
-            "投资",
-            "市场风险",
-            "全球竞争力"
-          ],
-          "category": "international",
-          "importance": 80,
-          "sources": [
-            {
-              "name": "Deutsche Welle",
-              "url": "https://www.dw.com/en/is-china-s-ai-boom-starting-to-show-cracks/a-80218710?maca=en-rss-en-all-1573-rdf"
-            }
-          ],
-          "rank": 11
-        },
-        {
-          "title": "以色列总理谴责反政府抗议中对阿拉伯人的攻击",
-          "titleOrig": "Eisenkot Condemns Attacks on Arabs in Anti-Government Protests in Israel",
-          "url": "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html",
-          "source": "NYT World",
-          "sourceId": "nyt",
-          "tier": "s",
-          "cat": "intl",
-          "region": "美国",
-          "lang": "en",
-          "publishedAt": "2026-12-17T03:24:27+00:00",
-          "desc": "Prime Minister Gadi Eisenkot blamed the Tuesday violence in Jerusalem on “poisonous incitement.” His predecessor, Benjamin Netanyahu, has spent weeks demonizing Arab-led parties.",
-          "hotLabel": "",
-          "summary": "以色列总理Gadi Eisenkot谴责了在反政府抗议中对阿拉伯人的攻击，归咎于“有毒煽动”。",
-          "analysis": "以色列总理的表态可能旨在平息国内紧张局势，同时指责前总理内塔尼亚胡的言论激化了矛盾。这一事件反映了以色列国内政治的复杂性和民族矛盾，可能进一步加剧社会分裂。后续可能面临更多的抗议和冲突。",
-          "keywords": [
-            "以色列",
-            "抗议",
-            "阿拉伯人",
-            "Gadi Eisenkot",
-            "政治冲突"
-          ],
-          "category": "international",
-          "importance": 80,
-          "sources": [
-            {
-              "name": "NYT World",
-              "url": "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html"
-            }
-          ],
-          "rank": 12
-        },
-        {
-          "title": "乌克兰尽管战争疲劳，仍想加强动员",
-          "titleOrig": "Ukraine wants to boost mobilization despite war fatigue",
-          "url": "https://www.dw.com/en/ukraine-wants-to-boost-mobilization-despite-war-fatigue/a-80245135?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "sourceId": "dw",
-          "tier": "a",
-          "cat": "intl",
-          "region": "德国",
-          "lang": "en",
-          "publishedAt": "2026-12-16T20:36:00+00:00",
-          "desc": "So far, many employed Ukrainians have been able to obtain military deferments, but the government is now tightening the criteria. Tens of thousands of men are likely to be affected.",
-          "hotLabel": "",
-          "summary": "乌克兰政府正在收紧征兵标准，可能影响数万名男子。",
-          "analysis": "乌克兰此举可能是为了应对持续的安全威胁和可能的军事冲突。这反映出乌克兰在战争压力下的社会动员能力，同时也可能加剧乌克兰国内的社会紧张。对于国际社会而言，这可能意味着乌克兰局势的进一步紧张和地区不稳定性的增加。",
-          "keywords": [
-            "乌克兰",
-            "战争",
-            "动员",
-            "社会紧张",
-            "地区不稳定"
-          ],
-          "category": "international",
-          "importance": 80,
-          "sources": [
-            {
-              "name": "Deutsche Welle",
-              "url": "https://www.dw.com/en/ukraine-wants-to-boost-mobilization-despite-war-fatigue/a-80245135?maca=en-rss-en-all-1573-rdf"
-            }
-          ],
-          "rank": 13
-        },
-        {
-          "title": "法国极右翼政党参加大屠杀幸存者纪念活动引发争议",
-          "titleOrig": "France’s Far Right Joins Memorial to Holocaust Survivor, Spurring Furor",
-          "url": "https://www.nytimes.com/2026/12/17/world/europe/france-holocaust-kolinka-far-right.html",
-          "source": "NYT World",
-          "sourceId": "nyt",
-          "tier": "s",
-          "cat": "intl",
-          "region": "美国",
-          "lang": "en",
-          "publishedAt": "2026-12-17T11:37:14+00:00",
-          "desc": "The family of Ginette Kolinka, who died last week, asked the far-right National Rally not to attend. But the party refused, igniting a painful debate over antisemitism.",
-          "hotLabel": "",
-          "summary": "法国极右翼政党参加大屠杀幸存者纪念活动，引发争议。",
-          "analysis": "此事件揭示了极右翼势力在法国的崛起，以及社会对反犹太主义问题的敏感。事件可能加剧社会分裂，对法国的政治环境产生长远影响。",
-          "keywords": [
-            "法国",
-            "极右翼",
-            "大屠杀",
-            "争议",
-            "反犹太主义"
-          ],
-          "category": "international",
-          "importance": 75,
-          "sources": [
-            {
-              "name": "NYT World",
-              "url": "https://www.nytimes.com/2026/12/17/world/europe/france-holocaust-kolinka-far-right.html"
-            }
-          ],
-          "rank": 14
-        },
-        {
-          "title": "希望与遗憾：南非难民在美国",
-          "titleOrig": "Between hope and regret: South African refugees in the US",
-          "url": "https://www.dw.com/en/between-hope-and-regret-south-african-refugees-in-the-us/a-80247126?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "sourceId": "dw",
-          "tier": "a",
-          "cat": "intl",
-          "region": "德国",
-          "lang": "en",
-          "publishedAt": "2026-12-17T07:28:00+00:00",
-          "desc": "The US Refugee Admissions Program has drawn great controversy over the admission of white Afrikaners from South Africa. While some have chosen to return home, others are happy to press on with their new lives in the US.",
-          "hotLabel": "",
-          "summary": "美国难民接纳计划引发争议，部分南非白人选择回国。",
-          "analysis": "美国难民政策受到争议，反映了种族和移民问题的复杂性。未来，类似问题可能在全球范围内引发更多讨论。",
-          "keywords": [
-            "美国",
-            "难民政策",
-            "南非",
-            "种族问题",
-            "移民问题"
-          ],
-          "category": "international",
-          "importance": 75,
-          "sources": [
-            {
-              "name": "Deutsche Welle",
-              "url": "https://www.dw.com/en/between-hope-and-regret-south-african-refugees-in-the-us/a-80247126?maca=en-rss-en-all-1573-rdf"
-            }
-          ],
-          "rank": 15
-        },
-        {
-          "title": "爱斯基摩鹬成为100年来加拿大第一种宣布灭绝的鸟类",
-          "titleOrig": "Eskimo curlew becomes first Canadian bird to be declared extinct in 100 years",
-          "url": "https://www.theguardian.com/world/2026/dec/15/eskimo-curlew-extinct-bird",
-          "source": "The Guardian",
-          "sourceId": "guardian",
-          "tier": "a",
-          "cat": "intl",
-          "region": "英国",
-          "lang": "en",
-          "publishedAt": "2026-12-15T17:31:49+00:00",
-          "desc": "Species once numbered in the hundreds of thousands and found in western Canada and Alaska is now globally extinctThe Eskimo curlew has been declared globally extinct by authorities in Canada, the first such confirmation of an extinction of a Canadian bird in more than a century.The species, which wa",
-          "hotLabel": "",
-          "summary": "加拿大宣布爱斯基摩鹬全球灭绝，这是100多年来加拿大鸟类灭绝的首例。",
-          "analysis": "爱斯基摩鹬的灭绝是生物多样性丧失的又一例证，反映出全球气候变化和人类活动对自然环境的巨大影响。这一事件可能促使各国政府更加重视环境保护和生物多样性保护措施。",
-          "keywords": [
-            "加拿大",
-            "生物多样性",
-            "灭绝",
-            "气候变化",
-            "环境保护"
-          ],
-          "category": "international",
-          "importance": 75,
-          "sources": [
-            {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/world/2026/dec/15/eskimo-curlew-extinct-bird"
-            }
-          ],
           "rank": 16
         },
         {
-          "title": "新西兰市长因威胁记者接受冲突解决培训",
-          "titleOrig": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
-          "url": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_medium=RSS&at_campaign=rss",
+          "title": "西西里岛推出每月500欧元补贴阻止年轻人外流",
+          "titleOrig": "Sicily to offer €500 a month to stop young people leaving",
+          "url": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
           "source": "BBC World",
           "sourceId": "bbc",
           "tier": "s",
           "cat": "intl",
           "region": "英国",
           "lang": "en",
-          "publishedAt": "2026-12-17T07:58:48+00:00",
-          "desc": "Wayne Brown launched expletives and a death threat against a journalist who questioned him about his views on China.",
+          "publishedAt": "2026-12-17T15:54:00+00:00",
+          "desc": "The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions.",
           "hotLabel": "",
-          "summary": "新西兰市长Wayne Brown因威胁记者接受冲突解决培训。",
-          "analysis": "此事件反映了媒体自由和言论自由的问题。市长威胁记者可能引发公众对言论自由的关注，对新西兰的政治环境和社会稳定产生影响。后续可能涉及对市长行为的调查和公众舆论的压力。",
+          "summary": "意大利西西里岛推出补贴政策以阻止年轻人外流。",
+          "analysis": "西西里岛作为意大利最贫困地区之一，长期面临人口外流问题。此次补贴政策旨在通过经济激励留住年轻人，反映了地区经济发展不平衡和青年就业困难的问题。该措施可能对意大利国内就业市场和社会稳定产生一定影响，同时也可能引发其他地区效仿。后续可能需要关注政策效果和可持续性。",
           "keywords": [
-            "新西兰",
-            "市长",
-            "威胁",
-            "记者",
-            "言论自由"
+            "意大利",
+            "西西里岛",
+            "人口外流",
+            "经济补贴",
+            "青年就业"
           ],
           "category": "international",
           "importance": 70,
           "sources": [
             {
               "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss"
             }
           ],
           "rank": 17
         },
         {
-          "title": "德国城市为何要让司机为停车支付更多费用？",
-          "titleOrig": "Why German cities want drivers to pay more for parking",
-          "url": "https://www.dw.com/en/why-german-cities-want-drivers-to-pay-more-for-parking/a-80242520?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "sourceId": "dw",
-          "tier": "a",
+          "title": "数百万迁徙的帝王蝶抵达墨西哥，带来喜悦",
+          "titleOrig": "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
+          "url": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "sourceId": "bbc",
+          "tier": "s",
           "cat": "intl",
-          "region": "德国",
+          "region": "英国",
           "lang": "en",
-          "publishedAt": "2026-12-17T08:25:00+00:00",
-          "desc": "Car owners in German cities can essentially \"rent\" a patch of public space for pennies a day. But mobility experts say that space could be put to better use.",
+          "publishedAt": "2026-12-16T21:19:43+00:00",
+          "desc": "The butterflies began their trip in Canada between late August and September to make the two-month journey ahead of winter.",
           "hotLabel": "",
-          "summary": "德国城市鼓励减少私家车使用，提高公共空间利用率。",
-          "analysis": "德国城市通过提高停车费用来鼓励绿色出行，反映了其对可持续发展和城市交通的重视。这可能成为全球城市交通管理的新趋势。",
+          "summary": "数百万帝王蝶从加拿大迁徙至墨西哥，为即将到来的冬季做准备。",
+          "analysis": "帝王蝶的迁徙是北美自然生态的一个重要现象，每年吸引着大量游客前往墨西哥观看。这一事件反映了北美自然生态的多样性和稳定性。同时，它也提醒人们关注气候变化对生态系统的影响。未来，保护帝王蝶的迁徙路线可能成为国际社会关注的焦点。",
           "keywords": [
-            "德国",
-            "停车费用",
-            "城市交通",
-            "可持续发展",
-            "绿色出行"
+            "帝王蝶",
+            "迁徙",
+            "生态",
+            "气候变化",
+            "墨西哥"
           ],
           "category": "international",
-          "importance": 70,
+          "importance": 65,
           "sources": [
             {
-              "name": "Deutsche Welle",
-              "url": "https://www.dw.com/en/why-german-cities-want-drivers-to-pay-more-for-parking/a-80242520?maca=en-rss-en-all-1573-rdf"
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss"
             }
           ],
           "rank": 18
         },
         {
-          "title": "澳大利亚净移民人数降至四年最低点",
-          "titleOrig": "Australian net migration figures fall to lowest point in four years",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/17/australian-net-migration-falls-lowest-in-four-years",
+          "title": "摇滚乐五十年：摇滚乐在全球的传播",
+          "titleOrig": "Half a Century of Punk",
+          "url": "https://www.nytimes.com/2026/12/17/world/punk-music-global-epstein-files.html",
+          "source": "NYT World",
+          "sourceId": "nyt",
+          "tier": "s",
+          "cat": "intl",
+          "region": "美国",
+          "lang": "en",
+          "publishedAt": "2026-12-17T20:44:59+00:00",
+          "desc": "Here’s a glimpse of how the genre spread worldwide, sometimes decades after the original acts emerged.",
+          "hotLabel": "",
+          "summary": "纽约时报回顾摇滚乐在全球的传播历程。",
+          "analysis": "摇滚乐作为一种文化现象，其全球传播反映了文化交流的深度和广度。该报道可能揭示了不同文化背景下摇滚乐的演变和影响，对理解全球文化多样性具有重要意义。后续可能关注摇滚乐在不同地区的文化影响和当代发展。",
+          "keywords": [
+            "摇滚乐",
+            "文化传播",
+            "全球文化",
+            "纽约时报",
+            "文化多样性"
+          ],
+          "category": "society",
+          "importance": 65,
+          "sources": [
+            {
+              "name": "NYT World",
+              "url": "https://www.nytimes.com/2026/12/17/world/punk-music-global-epstein-files.html"
+            }
+          ],
+          "rank": 19
+        },
+        {
+          "title": "北京在特朗普与习近平会晤后扭曲美国对台立场，台北方面指控",
+          "titleOrig": "Beijing ‘distorting’ US position on Taiwan after Trump-Xi meeting, Taipei claims",
+          "url": "https://www.theguardian.com/world/2026/dec/17/beijing-distorting-us-position-on-taiwan-after-trump-xi-meeting-taipei-claims",
           "source": "The Guardian",
           "sourceId": "guardian",
           "tier": "a",
           "cat": "intl",
           "region": "英国",
           "lang": "en",
-          "publishedAt": "2026-12-17T05:18:05+00:00",
-          "desc": "Net overseas migration could fall ‘even lower’ than Labor’s target of 245,000 this financial year, economists sayGet our daily political email, free app or daily news podcastNet migration to Australia has fallen to its lowest level in four years, putting the Albanese government on track to deliver a",
+          "publishedAt": "2026-12-17T04:40:14+00:00",
+          "desc": "Comments come after China claimed the US ‘does not support the views and actions of the leader of the Taiwan region’Taiwan has accused Beijing of “deliberately distorting the facts” regarding US policy on the self-governing island, saying that China had misrepresented Donald Trump’s position after h",
           "hotLabel": "",
-          "summary": "澳大利亚净移民人数降至四年最低点，可能低于政府设定的245,000人目标。",
-          "analysis": "澳大利亚移民政策的调整可能反映了政府对经济和社会压力的应对。这一变化可能影响澳大利亚的劳动力市场和国际形象。后续可能继续调整移民政策，以适应国内需求。",
+          "summary": "台北方面指控北京在特朗普与习近平会晤后故意歪曲美国对台政策。",
+          "analysis": "此次事件背景是美国与中国在台海问题上的政策分歧。特朗普时期，美国对台政策相对强硬，但拜登政府上台后，政策可能有所调整。台北方面指控北京扭曲事实，反映了两岸关系的紧张和复杂。这一事件可能对两岸关系产生负面影响，增加地区不稳定因素。后续走向可能包括美国对台政策的进一步调整，以及两岸关系的进一步紧张。",
           "keywords": [
-            "澳大利亚",
-            "移民政策",
-            "净移民人数",
-            "劳动力市场",
-            "经济"
+            "台海问题",
+            "中美关系",
+            "两岸关系",
+            "政策扭曲",
+            "特朗普"
           ],
           "category": "international",
-          "importance": 70,
+          "importance": 85,
           "sources": [
             {
               "name": "The Guardian",
-              "url": "https://www.theguardian.com/australia-news/2026/dec/17/australian-net-migration-falls-lowest-in-four-years"
+              "url": "https://www.theguardian.com/world/2026/dec/17/beijing-distorting-us-position-on-taiwan-after-trump-xi-meeting-taipei-claims"
             }
           ],
-          "rank": 19
-        },
-        {
-          "title": "加拿大通过破坏隐私的C-22法案，公司纷纷离开",
-          "titleOrig": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
-          "url": "https://news.ycombinator.com/item?id=50927980",
-          "source": "Hacker News",
-          "sourceId": "hackernews",
-          "tier": "b",
-          "cat": "tech",
-          "region": "全球",
-          "lang": "en",
-          "publishedAt": null,
-          "desc": "According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to build surveillance tools into their products without judicial authorization, and companies could be forced to track ever",
-          "hotLabel": "♥1732",
-          "discussUrl": "https://news.ycombinator.com/item?id=50927980",
-          "summary": "加拿大通过C-22法案，允许政府命令任何数字服务在其产品中建立监控工具，引发公司外流。",
-          "analysis": "C-22法案可能对加拿大数字产业产生重大影响，损害了国家的数字竞争力。这反映出隐私保护与政府监控之间的紧张关系，并可能导致外国投资者对加拿大市场的信心下降。后续可能引发对隐私保护和数据安全的国际讨论。",
-          "keywords": [
-            "加拿大",
-            "隐私保护",
-            "数字产业",
-            "监控",
-            "数据安全"
-          ],
-          "category": "international",
-          "importance": 70,
-          "sources": [
-            {
-              "name": "Hacker News",
-              "url": "https://news.ycombinator.com/item?id=50927980"
-            }
-          ],
-          "rank": 20
+          "rank": 7
         }
       ]
     },
     "domestic": {
       "title": "国内热点 20",
-      "digest": "今日国内形势综述显示，我国在多领域取得显著进展。经济方面，海南自贸港高水平开放成果显著，中美元首会晤及经贸磋商联合安排延期，显示我国在国际经济合作中的积极态度。科技领域，新一代超节点发布，算力网建设迈上新台阶。社会方面，家长群驱逐骨折学生事件引发关注，反映出社会道德与教育问题。国际形势复杂多变，我国在维护国家主权和地区稳定方面立场坚定，同时积极参与国际事务，推动构建人类命运共同体。总体而言，我国在内外政策上保持稳定，致力于实现高质量发展。",
+      "digest": "今日国内形势综述显示，我国政策与社会动向呈现出以下脉络：一方面，经济领域持续释放高水平开放的新动能，如海南自贸港封关运作一周年，零关税政策综合受惠面近八成；另一方面，社会领域关注抗震救灾、两岸交流等议题，共青团中央拨付130万元支援抗震救灾，第十三届“大江论坛”聚焦两岸交流。在国际层面，我国主张对全球经济增长的重要性得到非洲专家的强调，同时，我国外交部新闻发言人华春莹再度出任，显示我国在国际事务中的积极参与。值得关注的是，国际形势中，TikTok被罚款19亿欧元并被要求停止‘成瘾性功能’，以及欧盟对TikTok的创纪录罚款，反映了国际社会对数据安全和隐私保护的重视。",
       "totalSelected": 20,
       "items": [
         {
-          "title": "封关一年成果亮眼 海南自贸港高水平开放红利持续释放",
-          "titleOrig": "封关一年成果亮眼 海南自贸港高水平开放红利持续释放 - 中国一带一路网",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5MM19PaG4ybTZUQnhGWWs2WnhZTkdma2QwWVlKZzFvLXN6bnpxeTdxOWRJN0xSTUZpMUxTc0haV3ZQdlhZZWFNSkpQblpEQjJ3MkRPVUlBaw?oc=5",
+          "title": "2026中国新媒体大会聚焦变革创新",
+          "titleOrig": "立时代潮头 谋变革创新——2026中国新媒体大会一线观察 - 新华网",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTlhpbXdiMVR2a09adHhlamxMZ0F4SDh1SkZwTUtLUHVILWZZNXp5RV9JbjRKejRLWkxib3hPbkQxUGU3NlAxS3FKOUxfRFNPVGxYaTYxQnlFVWY5WHRrbVVOOXZvLUQ4WnRIelhoS0NVaXRKa1MxWnprVHJ4QTQtWjJVbw?oc=5",
           "source": "Google 新闻 · 中文",
           "sourceId": "gn-cn",
           "tier": "b",
           "cat": "cn",
           "region": "中国",
           "lang": "zh",
-          "publishedAt": "2026-12-17T08:52:10+00:00",
-          "desc": "封关一年成果亮眼 海南自贸港高水平开放红利持续释放 中国一带一路网权威数读丨封关一年，海南自贸港交出“数字答卷” 新华网海南：EF账户上线以来累计业务量折合人民币突破1万亿元_7x24快讯_新浪财经 手机新浪网（经济观察）封关一年，越来越多外国人深度游海南 光明网自贸潮头看三亚：开放链世界创新向未来 ThePaper.cn",
+          "publishedAt": "2026-12-17T16:33:35+00:00",
+          "desc": "立时代潮头 谋变革创新——2026中国新媒体大会一线观察 新华网新趋势、新变化，这场大会事关你我！刷手机更放心 办事更方便 光明网中国新媒体大会圆满落幕 发布系列前沿技术与行业标准 凤凰网中国记协发布关于主流媒体优质IP培养十项举措 新浪财经AI如何成为媒体进化动能？这场论坛输出可复制实践路径 Sohu",
           "hotLabel": "",
-          "summary": "海南自贸港封关一年，取得显著成果。",
-          "analysis": "海南自贸港的封关运营标志着中国对外开放的新阶段，其取得的成绩体现了中国深化改革开放的决心。对国内而言，这有助于推动区域经济发展，提升国际竞争力。后续可能进一步扩大自贸港的开放范围和影响力。",
+          "summary": "2026中国新媒体大会探讨新趋势，发布前沿技术与行业标准。",
+          "analysis": "此次大会反映了我国政府对新媒体发展的重视，旨在推动媒体融合与创新。新技术的应用和行业标准的制定将对媒体行业产生深远影响，提升用户体验，促进信息传播效率。未来，新媒体将继续作为信息传播的重要渠道，对经济、社会和治理产生积极影响。",
           "keywords": [
-            "海南自贸港",
-            "封关",
-            "开放",
-            "区域经济",
-            "国际竞争力"
+            "新媒体",
+            "变革创新",
+            "行业标准",
+            "媒体融合",
+            "信息传播"
           ],
-          "category": "economy",
+          "category": "tech",
           "importance": 90,
           "sources": [
             {
               "name": "Google 新闻 · 中文",
-              "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5MM19PaG4ybTZUQnhGWWs2WnhZTkdma2QwWVlKZzFvLXN6bnpxeTdxOWRJN0xSTUZpMUxTc0haV3ZQdlhZZWFNSkpQblpEQjJ3MkRPVUlBaw?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTlhpbXdiMVR2a09adHhlamxMZ0F4SDh1SkZwTUtLUHVILWZZNXp5RV9JbjRKejRLWkxib3hPbkQxUGU3NlAxS3FKOUxfRFNPVGxYaTYxQnlFVWY5WHRrbVVOOXZvLUQ4WnRIelhoS0NVaXRKa1MxWnprVHJ4QTQtWjJVbw?oc=5"
+            },
+            {
+              "name": "Google 新闻 · 中文",
+              "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQVmxISE82T2g3bzBhNWdrckE4WlZfZktvZHVRRzJtbW1VaVN0aWZCYkM0UGxfMmx0LVRRLU93LUZ4b3RWSWVZbGhKb29aRG1WcnVRbGtWd0hOWGZLaF9hcmMxTi1QZVJkZVFRMDJoTldSYU1UeFFVQnVKakJZdFFiSFQzYU9xNDdpZEhrQVBXZnZQTTRJTDRDc21IT2FwZ2VKYWJDWldVdGNDVmJ1OTExb1hSVERFNUU5RGZLRHVzLWFRQVRnaENPUnFjRXAwWDVVbG5XUG5mLWowMWhhVEJrYVR4Z0tkSnFQRzZuTWg2b0IzbWsyM2N4LUlRYzJGWHRjZDk3UjItd1ZXT3NndFN3clhtZDZHS3BpUnlQd21WNDB5d2VQM0NPaF9uN2JXNHA5c3fSAbICQVVfeXFMTUJTN1BPaVNtYjhDLWdhTElacDVYYlg0aDg3VV80VkN5U0d0ekFlaGdzdXhtUDFObEFqeUlxT0c2WHJwMWQtV0hmNU9wNXh5bzBRRFJTXzBmUEdReXRSNUFrcDdaYXRBTmFaM2RIa1M4OE9qM0hEcmZjVVg0Z0pHd2l6T1hTYmlHMU0wWFRoNEE4SC00S0pHbjJsUzQtaG9RYVdoWVVWZk9tRU4zODBtY1BsVkZrNkZITDg5cEFDOTliVU5HV2g0bUFJeHM2T0NVcGZFRjJfdl9TazdyaW1RMWVJV1IzVjRGcDNvbDQ1RUNVVEtLYlVVZ3NGNmluN29IVk1zZ0dyR3VmYkFtcXp5aHpnV1EtOWVVX1FJczdHNmpjVFFmS3MtVjZLZkw4cU5FT2FR?oc=5"
+            },
+            {
+              "name": "Google 新闻 · 中文",
+              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGZUtMckFLbDVaR0MycDNHbXEwWVZYNkNVaTBPYm5wcEFwVnpHa0JsZ2thaU5kTDlJY29qX3NNcUhvdVdPMjdPMkpuLUl6SGFOenpibnVldmxHcExwZTE5a3NRaC0tRUhfUWxYXzRsTQ?oc=5"
+            },
+            {
+              "name": "微博热搜",
+              "url": "https://s.weibo.com/weibo?q=%23%E5%AE%98%E6%96%B9%E9%80%9A%E6%8A%A5%E5%93%88%E5%B0%94%E6%BB%A8%E7%8C%AA%E8%82%89%E4%BA%8B%E4%BB%B6%23&t=31&band_rank=5&Refer=top"
+            },
+            {
+              "name": "微博热搜",
+              "url": "https://s.weibo.com/weibo?q=%23%E6%AD%BB%E4%BA%A1%E6%95%B0%E6%9C%88%E7%95%99%E5%AD%A6%E7%94%9F%E6%9B%BE%E5%90%91%E6%A0%A1%E6%96%B9%E5%8F%91%E6%80%A7%E5%86%85%E5%AE%B9%E9%82%AE%E4%BB%B6%23&t=31&band_rank=7&Refer=top"
             }
           ],
           "rank": 1
         },
         {
-          "title": "中美元首迈阿密会晤",
+          "title": "中国高水平开放释放澎湃新动能",
           "titleOrig": "",
-          "url": "https://www.zhihu.com/search?q=%E4%B8%AD%E7%BE%8E%E5%85%83%E9%A6%96%E8%BF%88%E9%98%BF%E5%AF%86%E4%BC%9A%E6%99%A4",
-          "source": "知乎热榜",
-          "sourceId": "zhihu",
-          "tier": "c",
-          "cat": "cn",
-          "region": "中国",
-          "lang": "zh",
-          "publishedAt": null,
-          "desc": "",
-          "hotLabel": "",
-          "summary": "中美元首在迈阿密举行会晤。",
-          "analysis": "中美元首会晤是国际政治中的重要事件，反映了中美关系的重要性。会晤的背景和成果将对两国关系乃至全球政治经济格局产生深远影响。对国内而言，这表明中国在国际舞台上的地位日益重要，对国际治理意味着需要关注中美关系的动态。",
-          "keywords": [
-            "中美关系",
-            "迈阿密会晤",
-            "国际政治",
-            "全球治理",
-            "中国外交"
-          ],
-          "category": "international",
-          "importance": 90,
-          "sources": [
-            {
-              "name": "知乎热榜",
-              "url": "https://www.zhihu.com/search?q=%E4%B8%AD%E7%BE%8E%E5%85%83%E9%A6%96%E8%BF%88%E9%98%BF%E5%AF%86%E4%BC%9A%E6%99%A4"
-            }
-          ],
-          "rank": 2
-        },
-        {
-          "title": "习近平结束出席二十国集团领导人第二十一次峰会回到北京",
-          "titleOrig": "习近平结束出席二十国集团领导人第二十一次峰会回到北京 - 新华网",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUVBUdVZMX1lzUnpxMEhaeS1sVjJLTk1BSzJ6Y2VKenZkNU1KYTU1VkhnODFJdWRwdkxkb0I3ckpkczQ4Um1jcHFNdTNIVWtEZHhvWEhLLWdwQl9wd0pVM2F4Q2Z0ZnNjRGhyTlBkSm0tLUhUWlZ0UlZrQnd2SUFYbWU2ak1sbVc5ZmlDdVJ3?oc=5",
-          "source": "Google 新闻 · 中文",
-          "sourceId": "gn-cn",
-          "tier": "b",
-          "cat": "cn",
-          "region": "中国",
-          "lang": "zh",
-          "publishedAt": "2026-12-17T06:27:18+00:00",
-          "desc": "习近平结束出席二十国集团领导人第二十一次峰会回到北京 新华网2026年12月16日外交部发言人郭嘉昆主持例行记者会_中华人民共和国外交部 中华人民共和国外交部为世界经济开辟更广阔的发展空间（和音） 新浪财经记者手记｜从三个关键词读懂完善全球治理的中国主张- 中国日报网 China Daily【Bilingual】习近平在二十国集团领导人迈阿密峰会第二阶段会议关于“能源富足”议题的讲话（全文）_重要语汇 北京市人民政府外事办公室",
-          "hotLabel": "",
-          "summary": "国家主席习近平结束出席二十国集团领导人峰会并回到北京。",
-          "analysis": "习近平主席出席二十国集团领导人峰会，体现了中国在国际事务中的积极参与和负责任大国形象。此次峰会聚焦全球经济治理和可持续发展，中国提出了一系列倡议，如完善全球治理、推动能源富足等，展现了中国对全球治理的积极贡献。这一事件对国内意味着中国在国际舞台上的影响力增强，对经济和民生可能带来积极影响。后续可能继续推动相关国际合作和国内政策调整。",
-          "keywords": [
-            "二十国集团",
-            "习近平",
-            "全球治理",
-            "能源富足",
-            "国际合作"
-          ],
-          "category": "international",
-          "importance": 85,
-          "sources": [
-            {
-              "name": "Google 新闻 · 中文",
-              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUVBUdVZMX1lzUnpxMEhaeS1sVjJLTk1BSzJ6Y2VKenZkNU1KYTU1VkhnODFJdWRwdkxkb0I3ckpkczQ4Um1jcHFNdTNIVWtEZHhvWEhLLWdwQl9wd0pVM2F4Q2Z0ZnNjRGhyTlBkSm0tLUhUWlZ0UlZrQnd2SUFYbWU2ak1sbVc5ZmlDdVJ3?oc=5"
-            },
-            {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/world/2026/dec/17/beijing-distorting-us-position-on-taiwan-after-trump-xi-meeting-taipei-claims"
-            },
-            {
-              "name": "Deutsche Welle",
-              "url": "https://www.dw.com/en/is-china-s-ai-boom-starting-to-show-cracks/a-80218710?maca=en-rss-en-all-1573-rdf"
-            }
-          ],
-          "rank": 3
-        },
-        {
-          "title": "商务部：中美将落实吉隆坡经贸磋商联合安排进一步延期",
-          "titleOrig": "新闻加油站｜商务部：中美将落实吉隆坡经贸磋商联合安排进一步延期 - 京报网",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE93TkNCV1ljWWdxTTJfUEtHaFJxVjNOSEhQdXBNazVzSWNtQXkwSXpQS2diR3U5dlczamFXVVdhUDhpd1hCVkFzV2NYSl9CV3YzLWJSNU84ekNESW1Ja1E?oc=5",
-          "source": "Google 新闻 · 中文",
-          "sourceId": "gn-cn",
-          "tier": "b",
-          "cat": "cn",
-          "region": "中国",
-          "lang": "zh",
-          "publishedAt": "2026-12-17T09:03:07+00:00",
-          "desc": "新闻加油站｜商务部：中美将落实吉隆坡经贸磋商联合安排进一步延期 京报网中美是否就关税、稀土等问题的休战延长达成协议？外交部回应 财联社中国发布丨商务部：中美将落实吉隆坡经贸磋商联合安排进一步延期 中国网新闻中心经济学者：美国关税常态化重塑供应链，G20美中休战延长难解结构摩擦 美国之音外交部：中美应维护双方经贸关系稳定发展态势 手机新浪网",
-          "hotLabel": "",
-          "summary": "中美经贸磋商联合安排延期，关税问题休战可能延长。",
-          "analysis": "背景：中美经贸关系紧张，双方在吉隆坡达成初步协议以避免关税升级。影响：若关税休战延长，将有利于缓解市场不确定性，但长期来看，结构性摩擦仍需解决。后续走向：双方可能继续就关税、稀土等问题进行谈判，供应链重塑或成新常态。",
-          "keywords": [
-            "中美经贸",
-            "关税休战",
-            "供应链",
-            "经贸磋商"
-          ],
-          "category": "international",
-          "importance": 85,
-          "sources": [
-            {
-              "name": "Google 新闻 · 中文",
-              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE93TkNCV1ljWWdxTTJfUEtHaFJxVjNOSEhQdXBNazVzSWNtQXkwSXpQS2diR3U5dlczamFXVVdhUDhpd1hCVkFzV2NYSl9CV3YzLWJSNU84ekNESW1Ja1E?oc=5"
-            }
-          ],
-          "rank": 4
-        },
-        {
-          "title": "国产新一代超节点发布，算力网建设再上新台阶",
-          "titleOrig": "国产新一代超节点发布 算力网建设再上新台阶 - Sohu",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeTRFaF9KUWpfa1BnMGJzMTRGVzdjYVhLV0JOX0dYbU9KT0tfLUdpVHBxd0I5alpibDFDbTN3YkxTcFB4ZXB1eEJ4NjJyZ3lmODZMeC1pZGpWZEMydDZHLUZJZzVuc2E1QlM0dVZZZVpRMkd0c1NpMElyZXJMMVJzcVFfcTBmZDRr?oc=5",
-          "source": "Google 新闻 · 中文",
-          "sourceId": "gn-cn",
-          "tier": "b",
-          "cat": "cn",
-          "region": "中国",
-          "lang": "zh",
-          "publishedAt": "2026-12-17T08:24:00+00:00",
-          "desc": "国产新一代超节点发布 算力网建设再上新台阶 Sohu以自主创新筑牢根基，以开放协同赢得未来——从HAIC 2026看中国人工智能产业发展新趋势 新华网差两代：华为和曙光，把国产算力的底牌翻开了 凤凰网HAIC 2026｜我们相信，中国AI算力还有另一种可能 新浪财经_金融信息服务商单柜能装192颗海光DCU-4G，建十万卡集群为何偏选96卡？ 雷峰网",
-          "hotLabel": "",
-          "summary": "我国发布新一代超节点，标志着算力网建设迈入新阶段。",
-          "analysis": "这一事件背景是我国在人工智能和云计算领域的快速发展，政府推动自主创新，提高算力水平。新超节点的发布将提升我国在AI领域的竞争力，对国内民生改善、经济增长和治理现代化具有重要意义。未来，我国将继续加大在算力网建设方面的投入，推动相关产业发展，并在全球竞争中占据有利地位。",
-          "keywords": [
-            "国产超节点",
-            "算力网",
-            "AI算力",
-            "政策支持",
-            "技术创新"
-          ],
-          "category": "tech",
-          "importance": 85,
-          "sources": [
-            {
-              "name": "Google 新闻 · 中文",
-              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeTRFaF9KUWpfa1BnMGJzMTRGVzdjYVhLV0JOX0dYbU9KT0tfLUdpVHBxd0I5alpibDFDbTN3YkxTcFB4ZXB1eEJ4NjJyZ3lmODZMeC1pZGpWZEMydDZHLUZJZzVuc2E1QlM0dVZZZVpRMkd0c1NpMElyZXJMMVJzcVFfcTBmZDRr?oc=5"
-            }
-          ],
-          "rank": 5
-        },
-        {
-          "title": "商务部回应对三家欧盟企业在华实体开展外国补贴影响初步调查进展",
-          "titleOrig": "商务部回应“对3家欧盟企业在华实体开展外国补贴影响初步调查”进展 - 中国新闻网",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1VE5kOU1EN05yRS1vRVZ0UzRwM2hDdzRxRXpHQWFNbDdtQUU5SXBkX0xBUmMwUEZoeXpyR2ZTRzhna2UwWmdnZ3VzWVRwTkJLektzMDJEOF9kYlJ6bnZQT2h5QUtqU2Na?oc=5",
-          "source": "Google 新闻 · 中文",
-          "sourceId": "gn-cn",
-          "tier": "b",
-          "cat": "cn",
-          "region": "中国",
-          "lang": "zh",
-          "publishedAt": "2026-12-17T08:49:03+00:00",
-          "desc": "商务部回应“对3家欧盟企业在华实体开展外国补贴影响初步调查”进展 中国新闻网商务部：中国是可以帮助欧洲解决问题的同路人_7x24快讯_新浪财经 手机新浪网商务部回应“对三家欧盟企业在华实体开展外国补贴影响初步调查”进展 ThePaper.cn报告称在欧中资企业面临的风险挑战增加，商务部：希望欧方提供公平营商环境 Jiemian.com商业组织称中国企业对欧盟的信心下降 华尔街日报中文网",
-          "hotLabel": "",
-          "summary": "商务部就欧盟企业在华补贴调查进展回应，强调中国支持欧洲解决问题。",
-          "analysis": "此次调查反映了中欧经贸关系中的敏感问题。背景是中欧双方在补贴政策上的分歧，体现了中国维护公平竞争环境的决心。对国内民生影响有限，但对经济和治理意味着中国在国际贸易中更加注重规则和透明度。后续走向可能涉及中欧双方在经贸领域的进一步对话和协商。",
-          "keywords": [
-            "商务部",
-            "欧盟企业",
-            "补贴调查",
-            "中欧关系",
-            "公平竞争"
-          ],
-          "category": "international",
-          "importance": 85,
-          "sources": [
-            {
-              "name": "Google 新闻 · 中文",
-              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1VE5kOU1EN05yRS1vRVZ0UzRwM2hDdzRxRXpHQWFNbDdtQUU5SXBkX0xBUmMwUEZoeXpyR2ZTRzhna2UwWmdnZ3VzWVRwTkJLektzMDJEOF9kYlJ6bnZQT2h5QUtqU2Na?oc=5"
-            }
-          ],
-          "rank": 6
-        },
-        {
-          "title": "博柏利大中华区总裁表示对中国市场信心满满，上半财年销售额增长7%",
-          "titleOrig": "博柏利大中华区总裁：上半财年大中华区可比零售销售额实现7%增长，对中国市场始终充满信心 - 手机新浪网",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE85LUhPRUE0c18xdHozQzAtalhNTG1CcTBXNUFaU25LeDlXZ0VBOXViQTNYc3hIdVV0ZWQzQXdka29FRXlnc2ZKX0hzcw?oc=5",
-          "source": "Google 新闻 · 中文",
-          "sourceId": "gn-cn",
-          "tier": "b",
-          "cat": "cn",
-          "region": "中国",
-          "lang": "zh",
-          "publishedAt": "2026-12-17T09:18:27+00:00",
-          "desc": "博柏利大中华区总裁：上半财年大中华区可比零售销售额实现7%增长，对中国市场始终充满信心 手机新浪网经典风衣不必硬挺，看他们如何穿进柔软的日常里|Burberry|汤唯|陈坤|吴磊|风衣_新浪新闻 手机新浪网汤唯二胎产子后首次公开亮相 ThePaper.cnBurberry 品牌史上最大规模典藏展览即将登陆上海 Hypebeast CN汤唯二胎产子后首亮相！风衣配短靴不失酷飒 凤凰网",
-          "hotLabel": "",
-          "summary": "博柏利大中华区销售额实现增长，总裁对中国市场持乐观态度。",
-          "analysis": "博柏利作为国际奢侈品牌，其在中国市场的表现反映了我国奢侈品消费市场的稳定增长。这背后可能与我国消费升级、中产阶级扩大以及政策对高端消费的支持有关。销售额的增长对国内民生意味着奢侈品消费成为一部分人群的消费选择，对经济则意味着高端消费市场的潜力巨大。后续可能继续看到更多国际品牌对中国市场的关注和投资。",
-          "keywords": [
-            "博柏利",
-            "奢侈品",
-            "中国市场",
-            "销售额",
-            "消费升级"
-          ],
-          "category": "economy",
-          "importance": 85,
-          "sources": [
-            {
-              "name": "Google 新闻 · 中文",
-              "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE85LUhPRUE0c18xdHozQzAtalhNTG1CcTBXNUFaU25LeDlXZ0VBOXViQTNYc3hIdVV0ZWQzQXdka29FRXlnc2ZKX0hzcw?oc=5"
-            },
-            {
-              "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/cqlykk99401eo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china"
-            }
-          ],
-          "rank": 7
-        },
-        {
-          "title": "台独遭当头暴击",
-          "titleOrig": "",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%8F%B0%E7%8B%AC%E9%81%AD%E5%BD%93%E5%A4%B4%E6%9A%B4%E5%87%BB%23&t=31&band_rank=2&Refer=top",
-          "source": "微博热搜",
-          "sourceId": "weibo",
-          "tier": "c",
-          "cat": "cn",
-          "region": "中国",
-          "lang": "zh",
-          "publishedAt": null,
-          "desc": "",
-          "hotLabel": "#2",
-          "summary": "台湾地区台独势力受到重挫。",
-          "analysis": "这一事件反映了台湾地区政治形势的复杂性，以及中国对于维护国家主权和领土完整的坚定立场。对国内治理意味着需要继续强化国家统一意识，对国际影响则表明中国在国际事务中的立场和影响力。",
-          "keywords": [
-            "台独",
-            "政治斗争",
-            "国家统一",
-            "国际影响",
-            "中国立场"
-          ],
-          "category": "international",
-          "importance": 85,
-          "sources": [
-            {
-              "name": "微博热搜",
-              "url": "https://s.weibo.com/weibo?q=%23%E5%8F%B0%E7%8B%AC%E9%81%AD%E5%BD%93%E5%A4%B4%E6%9A%B4%E5%87%BB%23&t=31&band_rank=2&Refer=top"
-            }
-          ],
-          "rank": 8
-        },
-        {
-          "title": "两场峰会中国主张一致",
-          "titleOrig": "两场峰会中国主张如一",
-          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%A4%E5%9C%BA%E5%B3%B0%E4%BC%9A%E4%B8%AD%E5%9B%BD%E4%B8%BB%E5%BC%A0%E5%A6%82%E4%B8%80%23&t=31&band_rank=3&Refer=top",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E9%AB%98%E6%B0%B4%E5%B9%B3%E5%BC%80%E6%94%BE%E9%87%8A%E6%94%BE%E6%BE%8E%E6%B9%83%E6%96%B0%E5%8A%A8%E8%83%BD%23&t=31&band_rank=3&Refer=top",
           "source": "微博热搜",
           "sourceId": "weibo",
           "tier": "c",
@@ -1037,19 +845,161 @@
           "publishedAt": null,
           "desc": "",
           "hotLabel": "#3",
-          "summary": "两场国际峰会，中国提出相同立场。",
-          "analysis": "这表明中国在国际事务中坚持一贯的外交政策，强调多边主义和合作共赢。这可能是为了在国际舞台上展示中国的负责任大国形象，同时也反映了当前国际形势下，中国对于维护地区和世界和平稳定的决心。对国内而言，这有助于提升国家形象，增强国际话语权。后续可能继续参与多边合作，推动全球治理体系改革。",
+          "summary": "中国推进高水平开放，释放新的发展动力。",
+          "analysis": "高水平开放是中国深化改革开放的重要举措，旨在通过扩大市场准入、优化营商环境等手段，推动经济高质量发展。这一政策将促进国内消费、吸引外资、推动产业升级，对经济长期增长具有积极意义。后续可能看到更多开放措施的实施和对外开放程度的提升。",
           "keywords": [
-            "国际峰会",
-            "外交政策",
-            "多边主义"
+            "高水平开放",
+            "改革开放",
+            "经济发展",
+            "市场准入",
+            "产业升级"
+          ],
+          "category": "economy",
+          "importance": 90,
+          "sources": [
+            {
+              "name": "微博热搜",
+              "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E9%AB%98%E6%B0%B4%E5%B9%B3%E5%BC%80%E6%94%BE%E9%87%8A%E6%94%BE%E6%BE%8E%E6%B9%83%E6%96%B0%E5%8A%A8%E8%83%BD%23&t=31&band_rank=3&Refer=top"
+            },
+            {
+              "name": "NPR News",
+              "url": "https://www.npr.org/2026/12/17/nx-s1-6003539/china-shock-layoffs-lessons-for-ai"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cqlykk99401eo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_medium=RSS&at_campaign=rss"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "title": "普京回应北约遏制，部署兵力",
+          "titleOrig": "普京表示将回应北约遏制 在受威胁方向部署兵力 - 中国新闻网",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAwVnI0MnZlSjJna2loZ1pxb1haejBVV0cwR3l5Qndka1k2NTQwZEQ5SjQ3YVZNTlM0T05tUnNZN2p0ZzVhalJzeFpTcEJoZHRSTG1QYjN0WkkyNU5mSWg5MVZ4b0ZVZllQ?oc=5",
+          "source": "Google 新闻 · 中文",
+          "sourceId": "gn-cn",
+          "tier": "b",
+          "cat": "cn",
+          "region": "中国",
+          "lang": "zh",
+          "publishedAt": "2026-12-17T19:01:41+00:00",
+          "desc": "普京表示将回应北约遏制 在受威胁方向部署兵力 中国新闻网普京称欧洲渲染俄罗斯威胁论是为掩盖自身发展问题 香港電台",
+          "hotLabel": "",
+          "summary": "普京表示将回应北约遏制，将在受威胁方向部署兵力。",
+          "analysis": "普京的表态反映了当前国际政治形势的紧张，俄罗斯此举是对北约军事部署的直接回应。这一事件可能加剧地区紧张局势，对国际关系产生重大影响。我国需密切关注局势发展，维护地区和平稳定。",
+          "keywords": [
+            "普京",
+            "北约",
+            "军事部署",
+            "国际关系",
+            "地区紧张"
           ],
           "category": "international",
           "importance": 85,
           "sources": [
             {
-              "name": "微博热搜",
-              "url": "https://s.weibo.com/weibo?q=%23%E4%B8%A4%E5%9C%BA%E5%B3%B0%E4%BC%9A%E4%B8%AD%E5%9B%BD%E4%B8%BB%E5%BC%A0%E5%A6%82%E4%B8%80%23&t=31&band_rank=3&Refer=top"
+              "name": "Google 新闻 · 中文",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAwVnI0MnZlSjJna2loZ1pxb1haejBVV0cwR3l5Qndka1k2NTQwZEQ5SjQ3YVZNTlM0T05tUnNZN2p0ZzVhalJzeFpTcEJoZHRSTG1QYjN0WkkyNU5mSWg5MVZ4b0ZVZllQ?oc=5"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "title": "泽连斯基怒批美国对乌克兰不公平",
+          "titleOrig": "泽连斯基要和特朗普撕破脸？怒批美站在了俄一方，对乌克兰不公平 - 凤凰网",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5rNVZvT1luSjhiM09GYV8tSDBkRVJ5MTRIc3pDYlYxU0JZbjhTdlp4bFNYdU5KMkpVTTVDejRRRG5RZFRZYnl5bTBuMmk?oc=5",
+          "source": "Google 新闻 · 中文",
+          "sourceId": "gn-cn",
+          "tier": "b",
+          "cat": "cn",
+          "region": "中国",
+          "lang": "zh",
+          "publishedAt": "2026-12-17T15:16:14+00:00",
+          "desc": "泽连斯基要和特朗普撕破脸？怒批美站在了俄一方，对乌克兰不公平 凤凰网泽连斯基驳斥特朗普：无稽之谈 观察者网泽连斯基：特朗普声称“乌克兰不想结束战争”是无稽之谈 ThePaper.cn泽连斯基：若能结束冲突，愿辞职并不再参选 中国青年网新浪网· 手机新浪网",
+          "hotLabel": "",
+          "summary": "乌克兰总统泽连斯基批评美国在乌克兰问题上偏向俄罗斯。",
+          "analysis": "此事件反映了乌克兰与俄罗斯之间的紧张关系，以及美国在国际事务中的角色。泽连斯基的批评可能源于对美俄关系的担忧，以及对美国支持的不满。这将对乌克兰国内政治稳定和地区安全产生重要影响。后续可能引发乌克兰与俄罗斯之间的进一步冲突，以及国际社会对此的反应。",
+          "keywords": [
+            "乌克兰",
+            "泽连斯基",
+            "美国",
+            "俄罗斯",
+            "国际关系"
+          ],
+          "category": "international",
+          "importance": 85,
+          "sources": [
+            {
+              "name": "Google 新闻 · 中文",
+              "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5rNVZvT1luSjhiM09GYV8tSDBkRVJ5MTRIc3pDYlYxU0JZbjhTdlp4bFNYdU5KMkpVTTVDejRRRG5RZFRZYnl5bTBuMmk?oc=5"
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "title": "TikTok被罚款19亿欧元并被要求停止‘成瘾性功能’",
+          "titleOrig": "TikTok fined €1.9bn and told to stop 'addictive features'",
+          "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "sourceId": "bbc",
+          "tier": "s",
+          "cat": "intl",
+          "region": "英国",
+          "lang": "en",
+          "publishedAt": "2026-12-17T14:03:48+00:00",
+          "desc": "The social media platform said it strongly disagreed with the decision and would be appealing.",
+          "hotLabel": "",
+          "summary": "TikTok因涉嫌滥用用户数据被欧盟重罚，并面临功能调整。",
+          "analysis": "此事件反映了欧盟对数据隐私保护的高度重视，以及对社交媒体平台监管的加强。对国内而言，这表明国际社会对数据安全和用户隐私的关注日益增加，对国内互联网企业的合规运营提出了更高要求。长期来看，可能促使国内加强数据保护法规，并推动互联网企业向更健康、可持续的方向发展。后续走向可能包括欧盟对TikTok的进一步监管，以及TikTok在全球范围内的合规调整。",
+          "keywords": [
+            "TikTok",
+            "欧盟",
+            "数据隐私",
+            "罚款",
+            "监管"
+          ],
+          "category": "international",
+          "importance": 85,
+          "sources": [
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
+            }
+          ],
+          "rank": 5
+        },
+        {
+          "title": "2000年代“中国冲击”导致大规模裁员，美国如何为AI时代做好准备？",
+          "titleOrig": "The 'China Shock' led to mass layoffs in the 2000s. How can the U.S. better prepare for AI?",
+          "url": "https://www.npr.org/2026/12/17/nx-s1-6003539/china-shock-layoffs-lessons-for-ai",
+          "source": "NPR News",
+          "sourceId": "npr",
+          "tier": "a",
+          "cat": "intl",
+          "region": "美国",
+          "lang": "en",
+          "publishedAt": "2026-12-17T10:00:00+00:00",
+          "desc": "Offshoring jobs to China led to mass layoffs in the 2000s and helped trigger a decade of political upheaval. How can the U.S. better prepare today's workforce for potential AI job shocks?",
+          "hotLabel": "",
+          "summary": "美国回顾2000年代因外包至中国导致失业潮，探讨如何应对AI时代可能带来的就业冲击。",
+          "analysis": "事件背景：2000年代，美国因将制造业外包至中国，导致国内大量工人失业，引发政治动荡。政策意图在于通过分析历史，为当前AI技术发展可能带来的就业问题提供应对策略。关键影响：对国内民生，可能导致新的失业问题，影响社会稳定；对经济，可能加剧经济结构调整的挑战；对治理，要求政府和企业共同应对技术变革带来的挑战。后续走向：美国可能出台相关政策，如教育改革、技能培训等，以减轻AI对就业市场的冲击。关键词：美国，失业，AI，外包，政策应对。分类：international。重要性：85。",
+          "keywords": [
+            "美国",
+            "失业",
+            "AI",
+            "外包",
+            "政策应对"
+          ],
+          "category": "international",
+          "importance": 85,
+          "sources": [
+            {
+              "name": "NPR News",
+              "url": "https://www.npr.org/2026/12/17/nx-s1-6003539/china-shock-layoffs-lessons-for-ai"
             },
             {
               "name": "BBC World",
@@ -1061,51 +1011,219 @@
             },
             {
               "name": "The Guardian",
-              "url": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china"
+              "url": "https://www.theguardian.com/world/2026/dec/17/beijing-distorting-us-position-on-taiwan-after-trump-xi-meeting-taipei-claims"
             }
           ],
-          "rank": 9
+          "rank": 6
         },
         {
-          "title": "外交部敦促日方停止在台湾问题上挑衅越线",
-          "titleOrig": "外交部：敦促日方停止在台湾问题上挑衅越线 - 新蓝网",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vckVDUkRidFlxQ0RVeFBLNkREa0NtYmZZdUs3QUlSRWIyV2c5eVpnaDRJZFhlejF5ZmVteExhTG9KVWI3M1pkcW1hREg2Nm8?oc=5",
+          "title": "北京在特朗普与习近平会晤后扭曲美国对台立场，台北方面指控",
+          "titleOrig": "Beijing ‘distorting’ US position on Taiwan after Trump-Xi meeting, Taipei claims",
+          "url": "https://www.theguardian.com/world/2026/dec/17/beijing-distorting-us-position-on-taiwan-after-trump-xi-meeting-taipei-claims",
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "tier": "a",
+          "cat": "intl",
+          "region": "英国",
+          "lang": "en",
+          "publishedAt": "2026-12-17T04:40:14+00:00",
+          "desc": "Comments come after China claimed the US ‘does not support the views and actions of the leader of the Taiwan region’Taiwan has accused Beijing of “deliberately distorting the facts” regarding US policy on the self-governing island, saying that China had misrepresented Donald Trump’s position after h",
+          "hotLabel": "",
+          "summary": "台北方面指控北京在特朗普与习近平会晤后故意歪曲美国对台政策。",
+          "analysis": "此次事件背景是美国与中国在台海问题上的政策分歧。特朗普时期，美国对台政策相对强硬，但拜登政府上台后，政策可能有所调整。台北方面指控北京扭曲事实，反映了两岸关系的紧张和复杂。这一事件可能对两岸关系产生负面影响，增加地区不稳定因素。后续走向可能包括美国对台政策的进一步调整，以及两岸关系的进一步紧张。",
+          "keywords": [
+            "台海问题",
+            "中美关系",
+            "两岸关系",
+            "政策扭曲",
+            "特朗普"
+          ],
+          "category": "international",
+          "importance": 85,
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/17/beijing-distorting-us-position-on-taiwan-after-trump-xi-meeting-taipei-claims"
+            }
+          ],
+          "rank": 7
+        },
+        {
+          "title": "欧盟因TikTok成瘾性设计开出创纪录罚款",
+          "titleOrig": "EU hits TikTok with record fine over addictive design",
+          "url": "https://www.dw.com/en/eu-hits-tiktok-with-record-fine-over-addictive-design/a-80254730?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "tier": "a",
+          "cat": "intl",
+          "region": "德国",
+          "lang": "en",
+          "publishedAt": "2026-12-17T13:38:00+00:00",
+          "desc": "The EU has imposed a record €1.91 billion fine on TikTok over its addictive design. Regulators want the video-sharing platform to disable features that encourage compulsive use and disrupt children's sleep.",
+          "hotLabel": "",
+          "summary": "欧盟对TikTok开出19.1亿欧元罚款，因其设计导致成瘾，影响儿童睡眠。",
+          "analysis": "此次罚款反映了欧盟对互联网平台成瘾性设计的关注，旨在保护儿童权益。这背后反映了欧盟对数字健康和青少年保护的重视，同时也可能引发全球对互联网平台监管的讨论。对国内而言，此事件可能促使国内加强互联网平台监管，保护用户尤其是未成年人的合法权益。后续可能看到更多类似监管措施出台，对互联网行业产生深远影响。",
+          "keywords": [
+            "欧盟",
+            "TikTok",
+            "罚款",
+            "成瘾性设计",
+            "儿童保护"
+          ],
+          "category": "international",
+          "importance": 85,
+          "sources": [
+            {
+              "name": "Deutsche Welle",
+              "url": "https://www.dw.com/en/eu-hits-tiktok-with-record-fine-over-addictive-design/a-80254730?maca=en-rss-en-all-1573-rdf"
+            }
+          ],
+          "rank": 8
+        },
+        {
+          "title": "非洲专家强调中国主张对全球经济增长的重要性",
+          "titleOrig": "全球洞察 | 非洲专家：中方主张对全球经济增长至关重要 - 中国新闻网",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzcXVzQUpncTJfZjRFN0dhV2RDNkV5ZVBpSnVsM1FndndQRGc2bW00WHN1Wm5CeW12N3lxZUJRWHBVMDdPbkJHTnd3UUYyNGxXVGY0eE1DNUNiRTNZcU5aT0VwUGZOMEg5?oc=5",
           "source": "Google 新闻 · 中文",
           "sourceId": "gn-cn",
           "tier": "b",
           "cat": "cn",
           "region": "中国",
           "lang": "zh",
-          "publishedAt": "2026-12-17T07:37:00+00:00",
-          "desc": "外交部：敦促日方停止在台湾问题上挑衅越线 新蓝网外交部：敦促日方停止在台湾问题上挑衅越线- 中国日报网 China Daily中方已向日方提出严正交涉 腾讯新闻日本与台湾地区签署所谓经济框架协议，外交部回应 ThePaper.cn新浪网· 手机新浪网",
+          "publishedAt": "2026-12-17T09:19:47+00:00",
+          "desc": "全球洞察 | 非洲专家：中方主张对全球经济增长至关重要 中国新闻网2026年12月16日外交部发言人郭嘉昆主持例行记者会_中华人民共和国外交部 中华人民共和国外交部为世界经济开辟更广阔的发展空间（和音） 新浪财经记者手记｜从三个关键词读懂完善全球治理的中国主张- 中国日报网 China Daily（经济观察）G20峰会突出能源“关键作用” 中国主张引关注 光明网",
           "hotLabel": "",
-          "summary": "外交部敦促日本停止在台湾问题上挑衅行为。",
-          "analysis": "此事件反映了当前台海局势的紧张和复杂。中国外交部敦促日方停止挑衅，体现了中国对维护国家主权和领土完整的坚定立场。这一事件对国内意味着维护国家利益的重要性，对国际关系可能产生一定影响。后续可能涉及中日关系及地区安全局势的变化。",
+          "summary": "非洲专家认为中国在全球经济增长中扮演关键角色。",
+          "analysis": "该新闻反映了国际社会对中国经济政策的认可。中国一直倡导构建开放型世界经济，通过“一带一路”倡议等国际合作项目，推动全球贸易和投资自由化。这一立场有助于提升中国在国际经济治理中的话语权，同时也体现了中国作为负责任大国的形象。对国内而言，这有助于增强国际市场对中国经济的信心，促进对外贸易和投资，对经济稳定增长有积极意义。后续，中国可能继续在国际舞台上发挥更大作用，推动全球治理体系改革。",
           "keywords": [
-            "外交部",
-            "台湾问题",
-            "中日关系",
-            "国家主权",
-            "地区安全"
+            "中国政策",
+            "全球经济增长",
+            "非洲专家",
+            "国际经济治理",
+            "一带一路"
           ],
           "category": "international",
-          "importance": 80,
+          "importance": 85,
           "sources": [
             {
               "name": "Google 新闻 · 中文",
-              "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vckVDUkRidFlxQ0RVeFBLNkREa0NtYmZZdUs3QUlSRWIyV2c5eVpnaDRJZFhlejF5ZmVteExhTG9KVWI3M1pkcW1hREg2Nm8?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzcXVzQUpncTJfZjRFN0dhV2RDNkV5ZVBpSnVsM1FndndQRGc2bW00WHN1Wm5CeW12N3lxZUJRWHBVMDdPbkJHTnd3UUYyNGxXVGY0eE1DNUNiRTNZcU5aT0VwUGZOMEg5?oc=5"
             },
             {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/world/2026/dec/17/beijing-distorting-us-position-on-taiwan-after-trump-xi-meeting-taipei-claims"
+              "name": "NPR News",
+              "url": "https://www.npr.org/2026/12/17/nx-s1-6003539/china-shock-layoffs-lessons-for-ai"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cqlykk99401eo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_medium=RSS&at_campaign=rss"
+            }
+          ],
+          "rank": 9
+        },
+        {
+          "title": "G20特别峰会：元首外交未取得突破，美中维持表面和平",
+          "titleOrig": "G20特习会：元首外交未带来突破 美中继续维持表面和平 - DW.com",
+          "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQVmxISE82T2g3bzBhNWdrckE4WlZfZktvZHVRRzJtbW1VaVN0aWZCYkM0UGxfMmx0LVRRLU93LUZ4b3RWSWVZbGhKb29aRG1WcnVRbGtWd0hOWGZLaF9hcmMxTi1QZVJkZVFRMDJoTldSYU1UeFFVQnVKakJZdFFiSFQzYU9xNDdpZEhrQVBXZnZQTTRJTDRDc21IT2FwZ2VKYWJDWldVdGNDVmJ1OTExb1hSVERFNUU5RGZLRHVzLWFRQVRnaENPUnFjRXAwWDVVbG5XUG5mLWowMWhhVEJrYVR4Z0tkSnFQRzZuTWg2b0IzbWsyM2N4LUlRYzJGWHRjZDk3UjItd1ZXT3NndFN3clhtZDZHS3BpUnlQd21WNDB5d2VQM0NPaF9uN2JXNHA5c3fSAbICQVVfeXFMTUJTN1BPaVNtYjhDLWdhTElacDVYYlg0aDg3VV80VkN5U0d0ekFlaGdzdXhtUDFObEFqeUlxT0c2WHJwMWQtV0hmNU9wNXh5bzBRRFJTXzBmUEdReXRSNUFrcDdaYXRBTmFaM2RIa1M4OE9qM0hEcmZjVVg0Z0pHd2l6T1hTYmlHMU0wWFRoNEE4SC00S0pHbjJsUzQtaG9RYVdoWVVWZk9tRU4zODBtY1BsVkZrNkZITDg5cEFDOTliVU5HV2g0bUFJeHM2T0NVcGZFRjJfdl9TazdyaW1RMWVJV1IzVjRGcDNvbDQ1RUNVVEtLYlVVZ3NGNmluN29IVk1zZ0dyR3VmYkFtcXp5aHpnV1EtOWVVX1FJczdHNmpjVFFmS3MtVjZLZkw4cU5FT2FR?oc=5",
+          "source": "Google 新闻 · 中文",
+          "sourceId": "gn-cn",
+          "tier": "b",
+          "cat": "cn",
+          "region": "中国",
+          "lang": "zh",
+          "publishedAt": "2026-12-17T06:23:18+00:00",
+          "desc": "G20特习会：元首外交未带来突破 美中继续维持表面和平 DW.com战略引领，2026年中美元首互动的重要时刻 新华网中美双方在G20期间商定推进的芯片合作将涉及哪些芯片，是否已签署或起草协议，外交部回应 凤凰网一见·2026中美元首外交的四城印记 新浪新闻时政新闻眼丨G20峰会闭幕，中美元首年内第四次会晤- 中国日报网 China Daily",
+          "hotLabel": "",
+          "summary": "G20期间中美元首会晤，双方未达成实质性协议。",
+          "analysis": "此次G20特别峰会背景是中美关系紧张，双方在芯片等领域的合作存在分歧。元首外交未能取得突破，表明双方在关键利益上存在较大分歧。这对国内民生和经济发展可能带来不确定性，影响国内外投资者信心。后续可能继续通过外交途径寻求共识，但短期内难以根本解决分歧。",
+          "keywords": [
+            "G20",
+            "中美关系",
+            "元首外交",
+            "芯片合作",
+            "国际关系"
+          ],
+          "category": "international",
+          "importance": 85,
+          "sources": [
+            {
+              "name": "Google 新闻 · 中文",
+              "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQVmxISE82T2g3bzBhNWdrckE4WlZfZktvZHVRRzJtbW1VaVN0aWZCYkM0UGxfMmx0LVRRLU93LUZ4b3RWSWVZbGhKb29aRG1WcnVRbGtWd0hOWGZLaF9hcmMxTi1QZVJkZVFRMDJoTldSYU1UeFFVQnVKakJZdFFiSFQzYU9xNDdpZEhrQVBXZnZQTTRJTDRDc21IT2FwZ2VKYWJDWldVdGNDVmJ1OTExb1hSVERFNUU5RGZLRHVzLWFRQVRnaENPUnFjRXAwWDVVbG5XUG5mLWowMWhhVEJrYVR4Z0tkSnFQRzZuTWg2b0IzbWsyM2N4LUlRYzJGWHRjZDk3UjItd1ZXT3NndFN3clhtZDZHS3BpUnlQd21WNDB5d2VQM0NPaF9uN2JXNHA5c3fSAbICQVVfeXFMTUJTN1BPaVNtYjhDLWdhTElacDVYYlg0aDg3VV80VkN5U0d0ekFlaGdzdXhtUDFObEFqeUlxT0c2WHJwMWQtV0hmNU9wNXh5bzBRRFJTXzBmUEdReXRSNUFrcDdaYXRBTmFaM2RIa1M4OE9qM0hEcmZjVVg0Z0pHd2l6T1hTYmlHMU0wWFRoNEE4SC00S0pHbjJsUzQtaG9RYVdoWVVWZk9tRU4zODBtY1BsVkZrNkZITDg5cEFDOTliVU5HV2g0bUFJeHM2T0NVcGZFRjJfdl9TazdyaW1RMWVJV1IzVjRGcDNvbDQ1RUNVVEtLYlVVZ3NGNmluN29IVk1zZ0dyR3VmYkFtcXp5aHpnV1EtOWVVX1FJczdHNmpjVFFmS3MtVjZLZkw4cU5FT2FR?oc=5"
             }
           ],
           "rank": 10
         },
         {
-          "title": "家长群接龙驱逐9岁骨折学生",
+          "title": "海南自贸港封关运作一周年 “零关税” 综合受惠面近八成",
+          "titleOrig": "海南自贸港封关运作一周年 “零关税” 综合受惠面近八成 - 联合早报",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGZUtMckFLbDVaR0MycDNHbXEwWVZYNkNVaTBPYm5wcEFwVnpHa0JsZ2thaU5kTDlJY29qX3NNcUhvdVdPMjdPMkpuLUl6SGFOenpibnVldmxHcExwZTE5a3NRaC0tRUhfUWxYXzRsTQ?oc=5",
+          "source": "Google 新闻 · 中文",
+          "sourceId": "gn-cn",
+          "tier": "b",
+          "cat": "cn",
+          "region": "中国",
+          "lang": "zh",
+          "publishedAt": "2026-12-17T14:34:15+00:00",
+          "desc": "海南自贸港封关运作一周年 “零关税” 综合受惠面近八成 联合早报封关运作一年来——海南自贸港开放水平稳步提升 光明网聚力开放合作共筑自贸新机2026年自由贸易园区发展论坛在海口启幕- 中国日报网 China Daily通俗理论读物《海南自由贸易港产业解读》出版发行 新华网制度创新再造优势 中国经济网",
+          "hotLabel": "",
+          "summary": "海南自贸港一周年，零关税政策受惠面达八成。",
+          "analysis": "海南自贸港自封关运作以来，通过实施零关税政策，有效提升了开放水平，吸引了大量国内外投资。这一政策体现了中国进一步扩大对外开放，推动经济全球化的决心。对国内民生而言，自贸港的建设有助于提升居民消费水平，增加就业机会。经济上，自贸港的运作促进了区域经济发展，优化了产业结构。治理层面，海南自贸港的实践为全国自贸区建设提供了有益经验。未来，海南自贸港有望成为全球贸易和投资的新高地。",
+          "keywords": [
+            "海南自贸港",
+            "零关税",
+            "对外开放",
+            "经济全球化",
+            "区域发展"
+          ],
+          "category": "economy",
+          "importance": 85,
+          "sources": [
+            {
+              "name": "Google 新闻 · 中文",
+              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGZUtMckFLbDVaR0MycDNHbXEwWVZYNkNVaTBPYm5wcEFwVnpHa0JsZ2thaU5kTDlJY29qX3NNcUhvdVdPMjdPMkpuLUl6SGFOenpibnVldmxHcExwZTE5a3NRaC0tRUhfUWxYXzRsTQ?oc=5"
+            }
+          ],
+          "rank": 11
+        },
+        {
+          "title": "共青团中央拨付130万元支援抗震救灾",
+          "titleOrig": "共青团中央拨付130万元特殊团费支援抗震救灾 - 新华网",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxaE1sWkk2NEY5ZElrOHF5X3JMeTJ1NFE3ZWhnMWQxbjgzc2U2MmxNeEk3cGc0Wk03cUFiNG11Vk1sdjhqbGdZWW9VRUl2emlFNHZLdFBpU29qVFp4WGRmOEZLQW5sbkpLZ05wRG1jT2F6MFMwR0p5c214UGdHaWs?oc=5",
+          "source": "Google 新闻 · 中文",
+          "sourceId": "gn-cn",
+          "tier": "b",
+          "cat": "cn",
+          "region": "中国",
+          "lang": "zh",
+          "publishedAt": "2026-12-17T13:02:35+00:00",
+          "desc": "共青团中央拨付130万元特殊团费支援抗震救灾 新华网会宁5.8级地震后板房加紧建设 保障群众生活 光明网一个点赞背后的震区温度 中国日报网风雪中守护“宝宝口粮”，澳优驰援会宁地震灾区 ThePaper.cn会宁地震灾区受灾群众陆续搬入安置房 中国经济网",
+          "hotLabel": "",
+          "summary": "共青团中央拨付130万元特殊团费支援抗震救灾。",
+          "analysis": "共青团中央的这一举措体现了我国社会组织的责任与担当，对于受灾地区来说，及时的资金支持有助于抗震救灾工作的开展。这体现了我国在灾害应对方面的社会动员能力，对提高防灾减灾能力具有重要意义。",
+          "keywords": [
+            "共青团中央",
+            "抗震救灾",
+            "社会动员",
+            "灾害应对",
+            "资金支持"
+          ],
+          "category": "society",
+          "importance": 80,
+          "sources": [
+            {
+              "name": "Google 新闻 · 中文",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxaE1sWkk2NEY5ZElrOHF5X3JMeTJ1NFE3ZWhnMWQxbjgzc2U2MmxNeEk3cGc0Wk03cUFiNG11Vk1sdjhqbGdZWW9VRUl2emlFNHZLdFBpU29qVFp4WGRmOEZLQW5sbkpLZ05wRG1jT2F6MFMwR0p5c214UGdHaWs?oc=5"
+            }
+          ],
+          "rank": 12
+        },
+        {
+          "title": "华春莹再度出任外交部新闻发言人",
           "titleOrig": "",
-          "url": "https://www.zhihu.com/search?q=%E5%AE%B6%E9%95%BF%E7%BE%A4%E6%8E%A5%E9%BE%99%E9%A9%B1%E9%80%909%E5%B2%81%E9%AA%A8%E6%8A%98%E5%AD%A6%E7%94%9F",
+          "url": "https://www.zhihu.com/search?q=%E5%8D%8E%E6%98%A5%E8%8E%B9%E5%86%8D%E5%BA%A6%E5%87%BA%E4%BB%BB%E5%A4%96%E4%BA%A4%E9%83%A8%E6%96%B0%E9%97%BB%E5%8F%91%E8%A8%80%E4%BA%BA",
           "source": "知乎热榜",
           "sourceId": "zhihu",
           "tier": "c",
@@ -1114,25 +1232,89 @@
           "lang": "zh",
           "publishedAt": null,
           "desc": "",
-          "hotLabel": "#1",
-          "summary": "家长群内出现驱逐骨折9岁学生的现象。",
-          "analysis": "这一事件揭示了社会对于弱势群体关注不足的问题。家长群内的驱逐行为可能源于对责任和成本的担忧，但同时也反映出社会道德和公共责任的缺失。对社会的治理意味着需要加强对于弱势群体的保护，以及提高公众的道德意识。后续可能需要通过法律和政策的完善来引导社会行为。",
+          "hotLabel": "",
+          "summary": "华春莹再次担任外交部新闻发言人。",
+          "analysis": "华春莹的再次任命体现了中国外交部对外交政策的连续性和稳定性。她的外交经验和沟通能力对于维护中国在国际舞台上的形象和利益具有重要意义。后续华春莹将如何应对国际舆论和外交挑战值得关注。",
           "keywords": [
-            "家长群",
-            "骨折学生",
-            "社会道德",
-            "弱势群体",
-            "社会治理"
+            "华春莹",
+            "外交部",
+            "新闻发言人",
+            "外交政策",
+            "国际形象"
+          ],
+          "category": "international",
+          "importance": 80,
+          "sources": [
+            {
+              "name": "知乎热榜",
+              "url": "https://www.zhihu.com/search?q=%E5%8D%8E%E6%98%A5%E8%8E%B9%E5%86%8D%E5%BA%A6%E5%87%BA%E4%BB%BB%E5%A4%96%E4%BA%A4%E9%83%A8%E6%96%B0%E9%97%BB%E5%8F%91%E8%A8%80%E4%BA%BA"
+            }
+          ],
+          "rank": 13
+        },
+        {
+          "title": "演员荣梓杉涉嫌强奸被刑拘，律师解读量刑可能",
+          "titleOrig": "演员荣梓杉与周某某涉嫌强奸被刑拘，律师解读量刑可能 - 中国网新闻中心",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBKZGFMeVZjb3VOT2NGQXdpcFltcDhzVFVOdlFlaU9iRi1XVk5YVEFMSm42UzE5dEhmRWZQZXEydlEzcFJldHl5RGh4RTBGM3VaSEY3d0Y1bmRJMTkzOGd1WDBCZ0JWRUZKcWRF?oc=5",
+          "source": "Google 新闻 · 中文",
+          "sourceId": "gn-cn",
+          "tier": "b",
+          "cat": "cn",
+          "region": "中国",
+          "lang": "zh",
+          "publishedAt": "2026-12-17T19:22:00+00:00",
+          "desc": "演员荣梓杉与周某某涉嫌强奸被刑拘，律师解读量刑可能 中国网新闻中心荣梓杉涉嫌强奸罪被刑拘 凤凰网多方删除荣梓杉相关内容，此前《沙海之门》制片人称考虑AI换脸 观察者网马上评｜荣梓杉留给文艺界的教训：法不可违，艺不失德 ThePaper.cn荣梓杉被刑拘，其待播电影《沙海之门》制片人公开谈追偿 明星“塌房”后剧组如何索赔？此前一演员被判赔2489万余元 新浪新闻",
+          "hotLabel": "",
+          "summary": "演员荣梓杉涉嫌强奸被刑拘，引发社会关注。",
+          "analysis": "此事件反映了我国对性侵犯罪的零容忍态度。在娱乐圈，此类事件频发，反映出行业监管的不足。事件对公众人物的行为规范提出了更高要求，对娱乐圈的净化和法治建设具有积极意义。后续可能引发对娱乐圈监管政策的调整和加强。",
+          "keywords": [
+            "演员",
+            "涉嫌强奸",
+            "刑拘",
+            "娱乐圈",
+            "法治"
           ],
           "category": "society",
           "importance": 80,
           "sources": [
             {
-              "name": "知乎热榜",
-              "url": "https://www.zhihu.com/search?q=%E5%AE%B6%E9%95%BF%E7%BE%A4%E6%8E%A5%E9%BE%99%E9%A9%B1%E9%80%909%E5%B2%81%E9%AA%A8%E6%8A%98%E5%AD%A6%E7%94%9F"
+              "name": "Google 新闻 · 中文",
+              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBKZGFMeVZjb3VOT2NGQXdpcFltcDhzVFVOdlFlaU9iRi1XVk5YVEFMSm42UzE5dEhmRWZQZXEydlEzcFJldHl5RGh4RTBGM3VaSEY3d0Y1bmRJMTkzOGd1WDBCZ0JWRUZKcWRF?oc=5"
             }
           ],
-          "rank": 11
+          "rank": 14
+        },
+        {
+          "title": "第十三届“大江论坛”聚焦两岸交流",
+          "titleOrig": "第十三届“大江论坛”聚焦“推动两岸交流 共图民族复兴” - 新华网",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAwOEU4VjB3MkdhY1JqNkwwNDIwSFlfdXpNcm15ZzhlRFI2ams1QVkxUmlYRnY1STJTSE1TN2tUbmFpUk80Nlc2Ymo2aVg5eFROMnhXRVdpOS0wU0owTDFKd1BTQXVLQkdkd2hUYU5uSW15dGtoTlZ3R0V1dw?oc=5",
+          "source": "Google 新闻 · 中文",
+          "sourceId": "gn-cn",
+          "tier": "b",
+          "cat": "cn",
+          "region": "中国",
+          "lang": "zh",
+          "publishedAt": "2026-12-17T14:41:28+00:00",
+          "desc": "第十三届“大江论坛”聚焦“推动两岸交流 共图民族复兴” 新华网第十三届大江论坛吁推动两岸交流、共图民族复兴 中国新闻网在历史发展大势中持续推进两岸融合发展与民族复兴 https://www.hkong.cn/",
+          "hotLabel": "",
+          "summary": "第十三届“大江论坛”呼吁推动两岸交流，共图民族复兴。",
+          "analysis": "此次论坛的召开体现了我国政府对两岸关系的高度重视，旨在促进两岸交流与合作，推动民族复兴。论坛的成果将对两岸关系发展产生积极影响，有助于增进两岸同胞的了解与认同。",
+          "keywords": [
+            "大江论坛",
+            "两岸交流",
+            "民族复兴",
+            "两岸关系",
+            "交流合作"
+          ],
+          "category": "society",
+          "importance": 75,
+          "sources": [
+            {
+              "name": "Google 新闻 · 中文",
+              "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAwOEU4VjB3MkdhY1JqNkwwNDIwSFlfdXpNcm15ZzhlRFI2ams1QVkxUmlYRnY1STJTSE1TN2tUbmFpUk80Nlc2Ymo2aVg5eFROMnhXRVdpOS0wU0owTDFKd1BTQXVLQkdkd2hUYU5uSW15dGtoTlZ3R0V1dw?oc=5"
+            }
+          ],
+          "rank": 15
         },
         {
           "title": "特朗普称愿向中国出口更多芯片",
@@ -1146,20 +1328,26 @@
           "lang": "zh",
           "publishedAt": null,
           "desc": "",
-          "hotLabel": "",
+          "hotLabel": "#1",
           "summary": "特朗普表示愿意增加对中国的芯片出口。",
-          "analysis": "这一表态可能源于美国对自身科技产业的担忧，希望通过增加对中国的芯片出口来缓解紧张关系。对中国来说，增加芯片进口有助于缓解国内芯片短缺问题，但同时也可能引发对技术依赖的担忧。后续可能涉及双边贸易谈判，对中美经济关系产生影响。",
+          "analysis": "特朗普的这一表态可能反映了美国在芯片出口政策上的调整，旨在缓解中美贸易紧张关系。增加芯片出口可能有助于满足中国市场的需求，同时也有利于美国芯片企业的利益。然而，这一举措可能受到技术转移和国家安全等因素的限制。后续可能需要观察中美双方在芯片领域的合作进展。",
           "keywords": [
             "特朗普",
             "芯片出口",
-            "中美贸易"
+            "中美贸易",
+            "技术转移",
+            "国家安全"
           ],
           "category": "international",
-          "importance": 80,
+          "importance": 75,
           "sources": [
             {
               "name": "知乎热榜",
               "url": "https://www.zhihu.com/search?q=%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E6%84%BF%E5%90%91%E4%B8%AD%E5%9B%BD%E5%87%BA%E5%8F%A3%E6%9B%B4%E5%A4%9A%E8%8A%AF%E7%89%87"
+            },
+            {
+              "name": "NPR News",
+              "url": "https://www.npr.org/2026/12/17/nx-s1-6003539/china-shock-layoffs-lessons-for-ai"
             },
             {
               "name": "BBC World",
@@ -1168,174 +1356,14 @@
             {
               "name": "BBC World",
               "url": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china"
-            }
-          ],
-          "rank": 12
-        },
-        {
-          "title": "石泰峰强调深化习近平党建思想体系化学理化研究工作",
-          "titleOrig": "石泰峰在深化习近平党建思想体系化学理化研究工作座谈会上强调以高度政治责任感深化研究阐释不断把学习贯彻习近平党建思想引向深入 - 新华网",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQT0Y4VUZCY3VocEtka1hEZ2JEdkF0X2toQUVueUNPczJjLVZMMnVxRUxzaDZDTDFyQy0wTjc5SlFPaUJKYkdqOWRJNTFtangxMzhKRU5ycFJsQlRBNUZiMk1fRnhKc2lRQUFFVFZlRnU2LUs2RkxiaDgtSFpQdjhNQzdR?oc=5",
-          "source": "Google 新闻 · 中文",
-          "sourceId": "gn-cn",
-          "tier": "b",
-          "cat": "cn",
-          "region": "中国",
-          "lang": "zh",
-          "publishedAt": "2026-12-17T10:28:27+00:00",
-          "desc": "石泰峰在深化习近平党建思想体系化学理化研究工作座谈会上强调以高度政治责任感深化研究阐释不断把学习贯彻习近平党建思想引向深入 新华网学习贯彻习近平党建思想研讨会在南昌召开 刘金波出席并讲话 凤凰网江西深学细悟用好习近平党建思想这个“纲”和“魂” 党建研究《书山有路——习近平总书记的书单·党建思想》，北京卫视12月17日开播！ 京报网石泰峰在深化习近平党建思想体系化学理化研究工作座谈会上强调以高度政治责任感深化研究阐释不断把学习贯彻习近平党建思想引向深入-中新网 中国新闻网",
-          "hotLabel": "",
-          "summary": "石泰峰强调深化习近平党建思想体系化学理化研究。",
-          "analysis": "石泰峰的讲话强调了习近平党建思想的重要性，体现了中国共产党对理论建设的重视。这一事件对国内意味着党建思想的深入学习和实践，对党的建设和国家治理体系现代化具有重要意义。后续可能推动党建思想的进一步研究和实践。",
-          "keywords": [
-            "习近平党建思想",
-            "党建",
-            "理论研究",
-            "国家治理",
-            "党的建设"
-          ],
-          "category": "society",
-          "importance": 75,
-          "sources": [
-            {
-              "name": "Google 新闻 · 中文",
-              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQT0Y4VUZCY3VocEtka1hEZ2JEdkF0X2toQUVueUNPczJjLVZMMnVxRUxzaDZDTDFyQy0wTjc5SlFPaUJKYkdqOWRJNTFtangxMzhKRU5ycFJsQlRBNUZiMk1fRnhKc2lRQUFFVFZlRnU2LUs2RkxiaDgtSFpQdjhNQzdR?oc=5"
-            }
-          ],
-          "rank": 13
-        },
-        {
-          "title": "以色列新总理访美首要议题是伊朗 调整策略应对新局面",
-          "titleOrig": "以色列新总理访美首要议题是伊朗 调整策略应对新局面 - 中华军事",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92RUNhQnZIaVBwWmFCcWNnLTF2RW1lb1RCMTA4NjgzY05vYzNWb3VpUVVxaldKcFlTOVhmendyenRTeF9BT2N4SlJRc0hPU29aMlJGUXJUNHhKcm1LenFiRGNvV2QxZ1dQY3l3RVU5UGw?oc=5",
-          "source": "Google 新闻 · 中文",
-          "sourceId": "gn-cn",
-          "tier": "b",
-          "cat": "cn",
-          "region": "中国",
-          "lang": "zh",
-          "publishedAt": "2026-12-17T07:48:53+00:00",
-          "desc": "以色列新总理访美首要议题是伊朗 调整策略应对新局面 中华军事播客 | 内塔卷土重来有难度，中东和平转折未到点 新浪财经以色列新任总理计划访美 双方可能谈什么？ 中国网内塔尼亚胡：在清算中求生 风闻国际观察丨以色列新政府动作频频，释放四重信号 Sohu",
-          "hotLabel": "",
-          "summary": "以色列新总理访美，重点关注伊朗问题。",
-          "analysis": "背景：以色列新政府成立，面临伊朗核问题等挑战。影响：此次访问可能推动以色列与美国在伊朗问题上的合作，对中东地区安全格局产生影响。后续走向：以色列可能采取更积极的策略应对伊朗威胁。",
-          "keywords": [
-            "以色列",
-            "伊朗问题",
-            "新政府",
-            "美以关系"
-          ],
-          "category": "international",
-          "importance": 75,
-          "sources": [
-            {
-              "name": "Google 新闻 · 中文",
-              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92RUNhQnZIaVBwWmFCcWNnLTF2RW1lb1RCMTA4NjgzY05vYzNWb3VpUVVxaldKcFlTOVhmendyenRTeF9BT2N4SlJRc0hPU29aMlJGUXJUNHhKcm1LenFiRGNvV2QxZ1dQY3l3RVU5UGw?oc=5"
-            }
-          ],
-          "rank": 14
-        },
-        {
-          "title": "高市早苗赴美会谈遭冷遇",
-          "titleOrig": "",
-          "url": "https://www.zhihu.com/search?q=%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E8%B5%B4%E7%BE%8E%E4%BC%9A%E8%B0%88%E9%81%AD%E5%86%B7%E9%81%87",
-          "source": "知乎热榜",
-          "sourceId": "zhihu",
-          "tier": "c",
-          "cat": "cn",
-          "region": "中国",
-          "lang": "zh",
-          "publishedAt": null,
-          "desc": "",
-          "hotLabel": "",
-          "summary": "日本外相高市早苗访问美国期间遭遇冷遇。",
-          "analysis": "这可能反映了当前美日关系中的紧张局势，以及美国对日本外交政策的某些不满。对日本来说，这可能是一次外交挫折，需要重新审视其外交策略。对地区安全局势可能产生一定影响，后续可能引发更多外交互动。",
-          "keywords": [
-            "高市早苗",
-            "美日关系",
-            "外交政策"
-          ],
-          "category": "international",
-          "importance": 75,
-          "sources": [
-            {
-              "name": "知乎热榜",
-              "url": "https://www.zhihu.com/search?q=%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E8%B5%B4%E7%BE%8E%E4%BC%9A%E8%B0%88%E9%81%AD%E5%86%B7%E9%81%87"
-            }
-          ],
-          "rank": 15
-        },
-        {
-          "title": "以军宣布：打死哈马斯政治局成员之子及海军部队指挥官",
-          "titleOrig": "以军宣布：打死哈马斯政治局成员之子及海军部队指挥官 - 中国新闻网",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBlWjVGdE0ycFBOOVpBX2EtTjhLWV9XQXZsMWpnbmNFck5pVlFlbkt3dlBUa2lnRXVsVHdiTVNuVTRRLWp4cW9rNjNEbDkwNkVnUWs3SGU1Y1M2bnpjZU5XTE5aNE1LZXc3?oc=5",
-          "source": "Google 新闻 · 中文",
-          "sourceId": "gn-cn",
-          "tier": "b",
-          "cat": "cn",
-          "region": "中国",
-          "lang": "zh",
-          "publishedAt": "2026-12-17T10:51:42+00:00",
-          "desc": "以军宣布：打死哈马斯政治局成员之子及海军部队指挥官 中国新闻网在Google 新闻上查看更多头条新闻和观点",
-          "hotLabel": "",
-          "summary": "以色列军方打死哈马斯高级成员之子及海军指挥官。",
-          "analysis": "背景：以色列与哈马斯之间的冲突持续，以军采取军事行动以打击敌方力量。影响：此次行动可能加剧地区紧张局势，增加中东地区不稳定因素。后续走向：中东地区可能面临更多冲突，国际社会可能介入调解。",
-          "keywords": [
-            "以色列",
-            "哈马斯",
-            "军事行动",
-            "中东冲突"
-          ],
-          "category": "international",
-          "importance": 70,
-          "sources": [
-            {
-              "name": "Google 新闻 · 中文",
-              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBlWjVGdE0ycFBOOVpBX2EtTjhLWV9XQXZsMWpnbmNFck5pVlFlbkt3dlBUa2lnRXVsVHdiTVNuVTRRLWp4cW9rNjNEbDkwNkVnUWs3SGU1Y1M2bnpjZU5XTE5aNE1LZXc3?oc=5"
             }
           ],
           "rank": 16
         },
         {
-          "title": "港股午评：恒指水下震荡收跌0.18% 有色金属、存储板块涨幅居前",
-          "titleOrig": "港股午评：恒指水下震荡收跌0.18% 有色金属、存储板块涨幅居前- AI - 光通信Pro",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5NamhxT3lyZlNWazNacmlqS3JkblpYSUZKb2FHLVBUQlFuOUFBTHVLaU1xOVZnX1lkTGRQT3lOSlRLRGQtbjl1T1ktbEpHVXZmX2pDMg?oc=5",
-          "source": "Google 新闻 · 中文",
-          "sourceId": "gn-cn",
-          "tier": "b",
-          "cat": "cn",
-          "region": "中国",
-          "lang": "zh",
-          "publishedAt": "2026-12-17T04:05:28+00:00",
-          "desc": "港股午评：恒指水下震荡收跌0.18% 有色金属、存储板块涨幅居前- AI 光通信Pro恒生指数收跌0.38%，黄金股却涨近6%，资金在寻找什么？|万国黄金集团|香港恒生指数|恒生科技指数_新浪新闻 手机新浪网港股开盘：恒指、恒科低开，有色、房地产、传媒、银行跌幅居前 凤凰网港股风向标｜恒指交投萎靡失守22000点 机构预计短线反弹动能有限 Sohu港股速报 | 恒指创年内新低 这家公司“股权高度集中” 每日经济新闻",
-          "hotLabel": "",
-          "summary": "港股市场震荡，恒指下跌，但有色金属和存储板块表现强劲。",
-          "analysis": "恒指下跌反映了市场对于宏观经济前景的担忧，而有色金属和存储板块的上涨可能反映了市场对于特定行业或板块的乐观预期。这可能受到国内外政策、市场需求变化等因素的影响。对国内经济而言，这表明市场对于某些行业的发展前景持积极态度，但整体经济环境仍需关注。后续可能需要关注政策调整和市场情绪变化。",
-          "keywords": [
-            "港股市场",
-            "恒指",
-            "有色金属",
-            "存储板块",
-            "市场情绪"
-          ],
-          "category": "economy",
-          "importance": 70,
-          "sources": [
-            {
-              "name": "Google 新闻 · 中文",
-              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5NamhxT3lyZlNWazNacmlqS3JkblpYSUZKb2FHLVBUQlFuOUFBTHVLaU1xOVZnX1lkTGRQT3lOSlRLRGQtbjl1T1ktbEpHVXZmX2pDMg?oc=5"
-            }
-          ],
-          "rank": 17
-        },
-        {
-          "title": "民航局回应充电宝新规",
-          "titleOrig": "",
-          "url": "https://www.zhihu.com/search?q=%E6%B0%91%E8%88%AA%E5%B1%80%E5%9B%9E%E5%BA%94%E5%85%85%E7%94%B5%E5%AE%9D%E6%96%B0%E8%A7%84",
+          "title": "欧盟重罚TikTok 19亿欧元",
+          "titleOrig": "欧盟重罚TikTok19亿欧元",
+          "url": "https://www.zhihu.com/search?q=%E6%AC%A7%E7%9B%9F%E9%87%8D%E7%BD%9ATikTok19%E4%BA%BF%E6%AC%A7%E5%85%83",
           "source": "知乎热榜",
           "sourceId": "zhihu",
           "tier": "c",
@@ -1345,84 +1373,117 @@
           "publishedAt": null,
           "desc": "",
           "hotLabel": "",
-          "summary": "民航局就充电宝携带新规定进行回应。",
-          "analysis": "新规可能是为了提高航空安全，减少飞行中的安全隐患。对旅客而言，新规可能带来不便，但长期来看有利于航空安全。对航空公司和充电宝行业可能带来调整，需要适应新的规定。",
+          "summary": "欧盟对TikTok罚款19亿欧元。",
+          "analysis": "此事件反映了欧盟对数据隐私和安全的重视。TikTok作为一款在中国和全球都有广泛用户的基础设施，其数据安全受到多国关注。对TikTok来说，这可能是其全球扩张道路上的一个挑战。对国内互联网企业而言，此事件提醒了数据安全和合规的重要性。",
           "keywords": [
-            "民航局",
-            "充电宝",
-            "航空安全"
+            "欧盟",
+            "TikTok",
+            "罚款",
+            "数据安全",
+            "互联网企业"
+          ],
+          "category": "international",
+          "importance": 75,
+          "sources": [
+            {
+              "name": "知乎热榜",
+              "url": "https://www.zhihu.com/search?q=%E6%AC%A7%E7%9B%9F%E9%87%8D%E7%BD%9ATikTok19%E4%BA%BF%E6%AC%A7%E5%85%83"
+            }
+          ],
+          "rank": 17
+        },
+        {
+          "title": "演员荣梓杉涉嫌强奸罪被刑拘",
+          "titleOrig": "",
+          "url": "https://www.zhihu.com/search?q=%E6%BC%94%E5%91%98%E8%8D%A3%E6%A2%93%E6%9D%89%E6%B6%89%E5%AB%8C%E5%BC%BA%E5%A5%B8%E7%BD%AA%E8%A2%AB%E5%88%91%E6%8B%98",
+          "source": "知乎热榜",
+          "sourceId": "zhihu",
+          "tier": "c",
+          "cat": "cn",
+          "region": "中国",
+          "lang": "zh",
+          "publishedAt": null,
+          "desc": "",
+          "hotLabel": "#2",
+          "summary": "演员荣梓杉因涉嫌强奸罪被刑事拘留。",
+          "analysis": "此事件揭示了娱乐圈中可能存在的道德和法律问题。荣梓杉的涉嫌犯罪将对娱乐圈的形象和公众信任产生负面影响。后续可能引发对娱乐圈道德规范的讨论和监管加强。",
+          "keywords": [
+            "荣梓杉",
+            "强奸罪",
+            "娱乐圈",
+            "道德规范",
+            "法律监管"
           ],
           "category": "society",
           "importance": 70,
           "sources": [
             {
               "name": "知乎热榜",
-              "url": "https://www.zhihu.com/search?q=%E6%B0%91%E8%88%AA%E5%B1%80%E5%9B%9E%E5%BA%94%E5%85%85%E7%94%B5%E5%AE%9D%E6%96%B0%E8%A7%84"
+              "url": "https://www.zhihu.com/search?q=%E6%BC%94%E5%91%98%E8%8D%A3%E6%A2%93%E6%9D%89%E6%B6%89%E5%AB%8C%E5%BC%BA%E5%A5%B8%E7%BD%AA%E8%A2%AB%E5%88%91%E6%8B%98"
             }
           ],
           "rank": 18
         },
         {
-          "title": "联合国秘书长选举第11轮投票仍未果 或推举临时领导人",
-          "titleOrig": "联合国秘书长选举第11轮投票仍未果 或推举临时领导人 - 财新",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ob19rSHgxbUlVYXhsRi1Ha1hiNkd6M0xXX3YzbTVqeHVlWGhNZGRjTjZVN09OaXJWVDNLVXRmV1JmelpNRzhzNmd1QkRQY0txang3ZTljMHFWSmRCNzN4UGR5TnZZUjA2WEE?oc=5",
-          "source": "Google 新闻 · 中文",
-          "sourceId": "gn-cn",
-          "tier": "b",
+          "title": "网红白虎宫百万在乌克兰被举报带走",
+          "titleOrig": "网红白虎宫百万在乌遭举报带走",
+          "url": "https://www.zhihu.com/search?q=%E7%BD%91%E7%BA%A2%E7%99%BD%E8%99%8E%E5%AE%AB%E7%99%BE%E4%B8%87%E5%9C%A8%E4%B9%8C%E9%81%AD%E4%B8%BE%E6%8A%A5%E5%B8%A6%E8%B5%B0",
+          "source": "知乎热榜",
+          "sourceId": "zhihu",
+          "tier": "c",
           "cat": "cn",
           "region": "中国",
           "lang": "zh",
-          "publishedAt": "2026-12-17T11:37:00+00:00",
-          "desc": "联合国秘书长选举第11轮投票仍未果 或推举临时领导人 财新离任在即，古特雷斯呼吁维护国际法以促进和平 新浪财经11轮投票仍未敲定继任人选，古特雷斯呼吁反思联合国秘书长选举程序 ThePaper.cn卸任联合国秘书长前，古特雷斯这样评价中国 凤凰网五常仍无法达成一致，联合国或再次出现代理秘书长 Jiemian.com",
+          "publishedAt": null,
+          "desc": "",
           "hotLabel": "",
-          "summary": "联合国秘书长选举第11轮投票未果，可能推举临时领导人。",
-          "analysis": "背景：联合国秘书长选举陷入僵局，五常国意见分歧。影响：联合国秘书长空缺可能影响国际组织运作和全球治理。后续走向：联合国可能采取临时措施，如推举临时领导人，以维持组织运作。",
+          "summary": "网红在乌克兰被举报后带走。",
+          "analysis": "此事件反映了网络红人在国际社会中的敏感性和风险。在当前国际形势下，中国网红在海外活动可能面临更多监管和审查。对国内网红行业来说，这提示了在海外活动时需遵守当地法律法规，加强自我约束。后续可能引发国内对网红海外活动的关注和规范。",
           "keywords": [
-            "联合国",
-            "秘书长选举",
-            "五常国",
-            "全球治理"
+            "网红",
+            "乌克兰",
+            "举报",
+            "国际监管",
+            "网红行业"
           ],
-          "category": "international",
-          "importance": 65,
+          "category": "society",
+          "importance": 70,
           "sources": [
             {
-              "name": "Google 新闻 · 中文",
-              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ob19rSHgxbUlVYXhsRi1Ha1hiNkd6M0xXX3YzbTVqeHVlWGhNZGRjTjZVN09OaXJWVDNLVXRmV1JmelpNRzhzNmd1QkRQY0txang3ZTljMHFWSmRCNzN4UGR5TnZZUjA2WEE?oc=5"
+              "name": "知乎热榜",
+              "url": "https://www.zhihu.com/search?q=%E7%BD%91%E7%BA%A2%E7%99%BD%E8%99%8E%E5%AE%AB%E7%99%BE%E4%B8%87%E5%9C%A8%E4%B9%8C%E9%81%AD%E4%B8%BE%E6%8A%A5%E5%B8%A6%E8%B5%B0"
             }
           ],
           "rank": 19
         },
         {
-          "title": "北京对“习特会”高度评价，但现实情况更为复杂 - 纽约时报中文网",
-          "titleOrig": "",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBhY3JiU0M0Z0xCT3prLUxtVUdjN1hVdnlQMjM5aFdlVTBWSDAwaHoyOC1VaFVGVDc5cmduel84dzBJdW81NXA5bzFrQkg2Q185NGJHVlVLcnNMZUM0NlMxVkd2V1kzY0pORU9aQ3hNT1ladw?oc=5",
+          "title": "2024成人观看指的是什么？词义与使用场景",
+          "titleOrig": "2024成人观看指的是什么？词义与使用场景- 环球网 - 中国汽车流通协会",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9hV3RBamViV2lmbzVoR2oxRzd3YnE0WlZLeUpCWjFLUkl4WEFDVWJmYXFrLUJJdUxnM3FvS2NGR3BwSW1QMlFycGVaNmd3R3ZpSndwd0RlVQ?oc=5",
           "source": "Google 新闻 · 中文",
           "sourceId": "gn-cn",
           "tier": "b",
           "cat": "cn",
           "region": "中国",
           "lang": "zh",
-          "publishedAt": "2026-12-17T01:49:26+00:00",
-          "desc": "北京对“习特会”高度评价，但现实情况更为复杂 纽约时报中文网一见·2026中美元首外交的四城印记 新浪新闻_手机新浪网全球媒体聚焦丨“这是中美关系前所未有的里程碑” 光明网特朗普与习近平在迈阿密举行今年第四次会晤 美国之音中美双方在G20期间商定推进的芯片合作将涉及哪些芯片，是否已签署或起草协议，外交部回应 凤凰网",
+          "publishedAt": "2026-12-17T16:48:56+00:00",
+          "desc": "2024成人观看指的是什么？词义与使用场景- 环球网 中国汽车流通协会生活中的玛丽免费怎么读？读音、出处与常见用法- 环球网 中国汽车流通协会亚洲码欧洲码一二三区别码：从名称来源到常见用法看边界- 环球网 中国汽车流通协会成人网站是什么东西？词义、出处与常见说法- 环球网 中国汽车流通协会成人影片安全吗？识别风险与合规选择- 环球网 中国汽车流通协会",
           "hotLabel": "",
-          "summary": "北京对“习特会”高度评价，但现实情况更为复杂 纽约时报中文网…",
-          "analysis": "（LLM 解读生成失败，以下为原始摘要）\n北京对“习特会”高度评价，但现实情况更为复杂 纽约时报中文网一见·2026中美元首外交的四城印记 新浪新闻_手机新浪网全球媒体聚焦丨“这是中美关系前所未有的里程碑” 光明网特朗普与习近平在迈阿密举行今年第四次会晤 美国之音中美双方在G20期间商定推进的芯片合作将涉及哪些芯片，是否已签署或起草协议，外交部回应 凤凰网",
-          "keywords": [],
-          "category": "domestic",
+          "summary": "探讨“2024成人观看”的词义和使用场景。",
+          "analysis": "这可能是对网络流行语的一种解读。网络流行语往往反映了社会文化现象和价值观的变化。对“2024成人观看”的解读可能涉及对当前社会文化趋势的观察和分析，对理解年轻一代的价值观和消费习惯有重要意义。",
+          "keywords": [
+            "网络流行语",
+            "词义",
+            "使用场景",
+            "社会文化",
+            "年轻一代"
+          ],
+          "category": "society",
           "importance": 60,
           "sources": [
             {
               "name": "Google 新闻 · 中文",
-              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBhY3JiU0M0Z0xCT3prLUxtVUdjN1hVdnlQMjM5aFdlVTBWSDAwaHoyOC1VaFVGVDc5cmduel84dzBJdW81NXA5bzFrQkg2Q185NGJHVlVLcnNMZUM0NlMxVkd2V1kzY0pORU9aQ3hNT1ladw?oc=5"
-            },
-            {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/world/2026/dec/17/beijing-distorting-us-position-on-taiwan-after-trump-xi-meeting-taipei-claims"
-            },
-            {
-              "name": "Deutsche Welle",
-              "url": "https://www.dw.com/en/is-china-s-ai-boom-starting-to-show-cracks/a-80218710?maca=en-rss-en-all-1573-rdf"
+              "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9hV3RBamViV2lmbzVoR2oxRzd3YnE0WlZLeUpCWjFLUkl4WEFDVWJmYXFrLUJJdUxnM3FvS2NGR3BwSW1QMlFycGVaNmd3R3ZpSndwd0RlVQ?oc=5"
             }
           ],
           "rank": 20
