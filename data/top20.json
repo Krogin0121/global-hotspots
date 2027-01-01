@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T22:57:35.971829+00:00",
+  "generatedAt": "2027-01-01T04:31:18.455165+00:00",
   "model": "glm-4-flash",
   "sourceStats": [
     {
@@ -47,8 +47,8 @@
     {
       "id": "gn-cn",
       "name": "Google 新闻 · 中文",
-      "count": 20,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "id": "weibo",
@@ -59,7 +59,7 @@
     {
       "id": "zhihu",
       "name": "知乎热榜",
-      "count": 13,
+      "count": 16,
       "ok": true
     },
     {
@@ -90,283 +90,139 @@
   "sections": {
     "international": {
       "title": "国际热点 20",
-      "digest": "今日国际局势呈现出多领域紧张与变革交织的态势。在安全领域，中美台海紧张局势加剧，中国演练阻止美军介入引发关注；贸易摩擦持续，美国对加拿大汽车业施加关税压力，并对中国汽车销售实施限制。此外，德国国防军备战加速，而伊斯兰国在非洲的恐怖活动仍不容忽视。在科技领域，澳大利亚超市巨头遭受网络攻击，FAA与AI公司达成潜在股权协议。经济方面，美国提高学生贷款资助上限。政治局势方面，南非非洲国民大会面临挑战，苏丹和尼日尔的政治动荡持续，古巴释放反对派人士。整体来看，国际局势复杂多变，各领域问题交织，值得持续关注。",
+      "digest": "今日国际局势紧张，中东地区伊朗与美国的紧张关系升级，双方均表示准备战争，特朗普考虑新军事行动。贸易战方面，特朗普提高对加拿大汽车关税，引发新一轮贸易争端。非洲、南亚地区冲突频发，莫桑比克、巴基斯坦等地恐怖袭击事件频传，造成重大人员伤亡。同时，全球范围内人工智能发展迅速，成为无法忽视的存在。这些事件均表明，当前国际形势复杂多变，各大国之间的博弈与冲突不断，需密切关注后续发展。",
       "totalSelected": 20,
       "items": [
         {
-          "title": "五角大楼称中国演练阻止美军介入台海冲突",
-          "titleOrig": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-          "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
-          "source": "CNBC World",
-          "sourceId": "cnbc",
-          "tier": "a",
-          "cat": "economy",
-          "region": "美国",
-          "lang": "en",
-          "publishedAt": "2026-12-31T17:03:21+00:00",
-          "desc": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.",
-          "hotLabel": "",
-          "summary": "中国演练多种阻止美军介入台海冲突的方法。",
-          "analysis": "这一行动表明中国对台海局势的重视，并暗示其军事准备的加强。这可能导致台海紧张局势的进一步升级，对地区安全和中美关系产生重大影响。",
-          "keywords": [
-            "中国",
-            "美军",
-            "台海冲突",
-            "军事准备",
-            "地区安全"
-          ],
-          "category": "international",
-          "importance": 95,
-          "sources": [
-            {
-              "name": "CNBC World",
-              "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html"
-            },
-            {
-              "name": "CNBC World",
-              "url": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html"
-            }
-          ],
-          "rank": 1
-        },
-        {
-          "title": "美国关税打击下，加拿大汽车业面临新的贸易威胁",
-          "titleOrig": "Battered by U.S. Tariffs, Canada’s Auto Industry Faces a New Trade Threat",
-          "url": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
+          "title": "伊朗外长称“准备战争”，特朗普考虑新军事行动",
+          "titleOrig": "Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",
+          "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html",
           "source": "NYT World",
           "sourceId": "nyt",
           "tier": "s",
           "cat": "intl",
           "region": "美国",
           "lang": "en",
-          "publishedAt": "2026-12-31T21:49:58+00:00",
-          "desc": "President Trump said he would double tariffs on Canadian-made cars and auto parts. If he carries through with the threat, some warn, it may stall industry on both sides of the border.",
+          "publishedAt": "2026-12-31T15:08:32+00:00",
+          "desc": "The comments by the Iranian minister, Abbas Araghchi, came after reports that President Trump was thinking about new military action.",
           "hotLabel": "",
-          "summary": "美国总统特朗普威胁加倍对加拿大汽车和零部件征收关税。",
-          "analysis": "此举可能加剧美加贸易紧张关系，对两国汽车业产生深远影响。长期来看，这可能促使加拿大寻求新的贸易伙伴，并对北美自由贸易协定（NAFTA）的未来构成挑战。",
+          "summary": "伊朗外长表示伊朗准备战争，特朗普考虑新军事行动。",
+          "analysis": "伊朗外长阿克拉奇的话表明伊朗在美伊紧张关系中的强硬立场，而特朗普考虑新军事行动则进一步加剧了地区紧张局势。美伊关系的紧张可能引发中东地区的冲突升级，对全球能源供应和地缘政治格局产生重大影响。",
           "keywords": [
-            "美国",
-            "加拿大",
-            "汽车业",
-            "关税",
-            "贸易战"
+            "伊朗",
+            "战争",
+            "特朗普",
+            "中东",
+            "能源"
           ],
           "category": "international",
-          "importance": 90,
+          "importance": 95,
           "sources": [
             {
               "name": "NYT World",
-              "url": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html"
-            },
+              "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html"
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "title": "2026年：人工智能成为无法忽视的存在",
+          "titleOrig": "2026 was the year that AI became impossible to ignore",
+          "url": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
+          "source": "NPR News",
+          "sourceId": "npr",
+          "tier": "a",
+          "cat": "intl",
+          "region": "美国",
+          "lang": "en",
+          "publishedAt": "2026-12-31T17:31:03+00:00",
+          "desc": "From AI agents going \"rogue\" to record-breaking mega-listings of AI companies on the stock market, AI demanded our attention and triggered concern.",
+          "hotLabel": "",
+          "summary": "人工智能在2026年成为公众和投资者关注的焦点。",
+          "analysis": "人工智能技术的快速发展引发了广泛关注和担忧，包括技术失控和隐私问题。这可能导致全球范围内对人工智能监管的加强，并对科技行业和全球经济产生深远影响。",
+          "keywords": [
+            "人工智能",
+            "技术发展",
+            "监管挑战",
+            "经济影响",
+            "社会变革"
+          ],
+          "category": "tech",
+          "importance": 95,
+          "sources": [
             {
-              "name": "NYT World",
-              "url": "https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html"
+              "name": "NPR News",
+              "url": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai"
             }
           ],
           "rank": 2
         },
         {
-          "title": "特朗普签署法案，禁止至少到2042年在中国汽车在美国销售",
-          "titleOrig": "Trump signs bill banning Chinese car sales in US until at least 2042",
-          "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
-          "source": "The Guardian",
-          "sourceId": "guardian",
-          "tier": "a",
+          "title": "特朗普在贸易战中提高对加拿大汽车关税",
+          "titleOrig": "Trump raises US auto tariffs on Canada in trade war escalation",
+          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "sourceId": "bbc",
+          "tier": "s",
           "cat": "intl",
           "region": "英国",
           "lang": "en",
-          "publishedAt": "2026-12-31T10:27:05+00:00",
-          "desc": "Lawmakers and automotive firms had sounded ​alarm over national security and job concernsDonald Trump has banned the sale of Chinese cars in the US until at least 2042, a step framed as an effort to protect the American automotive sector from cheap electric vehicles and allay national security conce",
+          "publishedAt": "2027-01-01T04:10:27+00:00",
+          "desc": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
           "hotLabel": "",
-          "summary": "特朗普签署法案禁止中国汽车至少到2042年在美销售，以保护美国汽车行业。",
-          "analysis": "此举反映了美国对国家安全和经济利益的担忧，以及对中美贸易关系的紧张。该法案可能加剧中美贸易摩擦，影响两国汽车行业和电动汽车市场的竞争格局。后续可能引发中美两国在贸易和科技领域的进一步对抗。",
+          "summary": "美国对加拿大汽车关税提升，贸易战升级。",
+          "analysis": "美国对加拿大汽车关税的提升标志着美加贸易战的升级，这对北美乃至全球汽车产业都将产生重大影响。此举可能引发加拿大和其他北美国家采取报复措施，进一步加剧贸易紧张局势。长远来看，这可能对全球汽车产业链和供应链稳定构成挑战。",
           "keywords": [
             "特朗普",
-            "中国汽车",
-            "美国",
-            "国家安全",
-            "贸易摩擦"
+            "关税",
+            "贸易战",
+            "北美",
+            "汽车产业"
           ],
           "category": "international",
           "importance": 90,
           "sources": [
             {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill"
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
             }
           ],
           "rank": 3
         },
         {
-          "title": "喜马拉雅山区雪崩致31死多人失踪",
-          "titleOrig": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-          "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC World",
-          "sourceId": "bbc",
+          "title": "乌克兰今年最大反攻行动：海豚行动",
+          "titleOrig": "Inside Ukraine’s Largest Counteroffensive of the Year",
+          "url": "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html",
+          "source": "NYT World",
+          "sourceId": "nyt",
           "tier": "s",
           "cat": "intl",
-          "region": "英国",
+          "region": "美国",
           "lang": "en",
-          "publishedAt": "2026-12-31T17:53:40+00:00",
-          "desc": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+          "publishedAt": "2026-12-31T15:44:07+00:00",
+          "desc": "Operation Whale shows that momentum on the battlefield is no longer going Russia’s way.",
           "hotLabel": "",
-          "summary": "喜马拉雅山区雪崩造成重大人员伤亡。",
-          "analysis": "该事件反映了极端天气事件对偏远地区的巨大威胁。对于受灾地区而言，重建家园和基础设施将是长期挑战。同时，国际社会对这类灾难的援助和应对措施也将受到关注。后续可能引发国际援助和区域安全合作的讨论。",
+          "summary": "乌克兰展开今年最大规模的反攻行动。",
+          "analysis": "乌克兰的反攻行动反映了乌克兰政府在冲突中的积极态度，以及在国际社会支持下对抗俄罗斯的压力。这场行动的进展将对乌克兰东部地区的局势产生重要影响，并可能改变战场上的力量对比。对于国际社会而言，这起事件可能加剧乌克兰危机，并对欧洲安全格局产生深远影响。",
           "keywords": [
-            "雪崩",
-            "喜马拉雅",
-            "人员伤亡",
-            "国际援助",
-            "区域安全"
+            "乌克兰",
+            "反攻",
+            "俄罗斯",
+            "欧洲",
+            "安全"
           ],
           "category": "international",
-          "importance": 85,
+          "importance": 90,
           "sources": [
             {
-              "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "name": "NPR News",
-              "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir"
+              "name": "NYT World",
+              "url": "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html"
             }
           ],
           "rank": 4
         },
         {
-          "title": "澳大利亚超市巨头伍尔沃斯遭受网络攻击，损失6.47亿美元",
-          "titleOrig": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
-          "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC World",
-          "sourceId": "bbc",
-          "tier": "s",
-          "cat": "intl",
-          "region": "英国",
-          "lang": "en",
-          "publishedAt": "2026-12-31T01:52:39+00:00",
-          "desc": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
-          "hotLabel": "",
-          "summary": "澳大利亚超市巨头伍尔沃斯表示，其遭受的网络攻击导致损失6.47亿美元。",
-          "analysis": "这起网络攻击凸显了全球范围内网络安全的脆弱性，对零售业的影响尤为严重。伍尔沃斯此次损失巨大，可能对其财务状况和品牌信誉造成长期影响。后续可能看到更多大型企业遭受网络攻击，并引发对网络安全政策的讨论。",
-          "keywords": [
-            "澳大利亚",
-            "网络攻击",
-            "伍尔沃斯",
-            "网络安全",
-            "经济损失"
-          ],
-          "category": "tech",
-          "importance": 85,
-          "sources": [
-            {
-              "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
-            }
-          ],
-          "rank": 5
-        },
-        {
-          "title": "南非非洲国民大会30年后政治优势是否衰退？",
-          "titleOrig": "After 30 years, is the ANC’s domination of South African politics fading?",
-          "url": "https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading",
-          "source": "The Guardian",
-          "sourceId": "guardian",
-          "tier": "a",
-          "cat": "intl",
-          "region": "英国",
-          "lang": "en",
-          "publishedAt": "2026-12-31T06:00:44+00:00",
-          "desc": "Failure to improve people’s lives and persistent corruption allegations cost the party dearly in recent electionsAs the dust settled on November’s local elections, South Africans faced a familiar sight: the once mighty African National Congress in decline. As the party prepares to choose a new leade",
-          "hotLabel": "",
-          "summary": "南非非洲国民大会在最近的地方选举中遭遇重挫，面临领导层更迭。",
-          "analysis": "非洲国民大会的衰落反映了南非政治格局的变化。腐败问题和民生改善不力导致其在选举中的失利。这一事件可能引发南非政治力量的重新分配，对地区稳定和非洲大陆的政治格局产生重要影响。未来，南非政治将更加多元化和竞争激烈。",
-          "keywords": [
-            "南非",
-            "非洲国民大会",
-            "政治选举",
-            "腐败",
-            "地区稳定"
-          ],
-          "category": "international",
-          "importance": 85,
-          "sources": [
-            {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading"
-            }
-          ],
-          "rank": 6
-        },
-        {
-          "title": "数千阿拉伯少数族裔逃离尼日尔，面临大规模驱逐令",
-          "titleOrig": "Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order",
-          "url": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order",
-          "source": "The Guardian",
-          "sourceId": "guardian",
-          "tier": "a",
-          "cat": "intl",
-          "region": "英国",
-          "lang": "en",
-          "publishedAt": "2026-12-31T05:00:42+00:00",
-          "desc": "Ruling junta’s ‘unlawful’ order could leave Mahamid nomads stateless, say rights groupsTens of thousands of Arab nomads have fled Niger ahead of a 31 December deadline for them to leave the country over alleged support for jihadists.The interior minister, Gen Mohamed Toumba, announced the expulsion ",
-          "hotLabel": "",
-          "summary": "尼日尔阿拉伯游牧民因涉嫌支持极端分子，面临驱逐，数万人逃离。",
-          "analysis": "尼日尔政府驱逐令背后的原因是国家试图维护国家安全，但此举可能引发地区冲突和人权问题。对尼日尔而言，可能导致国内民族矛盾加剧，对阿拉伯游牧民而言，可能面临无国籍状态。国际社会可能对此事件进行关注，并可能对尼日尔政府施加压力。后续可能发展为国际援助和难民安置问题。",
-          "keywords": [
-            "尼日尔",
-            "驱逐令",
-            "阿拉伯少数族裔",
-            "人权",
-            "难民"
-          ],
-          "category": "international",
-          "importance": 85,
-          "sources": [
-            {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order"
-            }
-          ],
-          "rank": 7
-        },
-        {
-          "title": "德国联邦国防军加速备战，代价几何？",
-          "titleOrig": "Germany's Bundeswehr races to rearm — but at what cost?",
-          "url": "https://www.dw.com/en/germany-s-bundeswehr-races-to-rearm-but-at-what-cost/a-80314143?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "sourceId": "dw",
-          "tier": "a",
-          "cat": "intl",
-          "region": "德国",
-          "lang": "en",
-          "publishedAt": "2026-12-31T10:16:00+00:00",
-          "desc": "Germany's armed forces will have more money than ever in 2027. But the record budget raises questions: Will it be spent on the right weapons? Can they manage to recruit thousands of new soldiers?",
-          "hotLabel": "",
-          "summary": "德国国防预算创新高，引发武器选择和兵员招募疑问。",
-          "analysis": "德国国防预算的显著增加反映了其对外部安全威胁的担忧。这一决策可能加剧北约内部的军事竞争，同时引发关于武器选择和兵员招募的讨论。若投资于不当的武器系统，可能导致资源浪费；而兵员招募挑战可能影响德国军队的作战能力。后续可能看到德国在国际舞台上的军事角色更加活跃，同时引发其他欧洲国家对此类投资的反应。",
-          "keywords": [
-            "德国",
-            "国防预算",
-            "北约",
-            "军事竞争",
-            "兵员招募"
-          ],
-          "category": "international",
-          "importance": 85,
-          "sources": [
-            {
-              "name": "Deutsche Welle",
-              "url": "https://www.dw.com/en/germany-s-bundeswehr-races-to-rearm-but-at-what-cost/a-80314143?maca=en-rss-en-all-1573-rdf"
-            }
-          ],
-          "rank": 8
-        },
-        {
-          "title": "伊斯兰国武装分子在莫桑比克斩首34名天主教徒",
+          "title": "莫桑比克伊斯兰武装分子斩首34名天主教徒",
           "titleOrig": "Islamic State Militants Behead 34 Catholics in Mozambique",
           "url": "https://www.nytimes.com/2026/12/31/world/africa/islamic-state-mozambique-church-attack.html",
           "source": "NYT World",
@@ -378,327 +234,231 @@
           "publishedAt": "2026-12-31T21:10:22+00:00",
           "desc": "An insurgent group in the country’s north has carried out several attacks on churches in recent weeks, according to church leaders.",
           "hotLabel": "",
-          "summary": "莫桑比克北部一激进组织对教堂发动袭击。",
-          "analysis": "这一事件凸显了极端主义在非洲地区的威胁。对于莫桑比克而言，维护国内安全和宗教和谐将是紧迫任务。同时，这也可能引发国际社会对地区安全和宗教自由的关注。",
+          "summary": "莫桑比克北部一武装组织近期对教堂发动多起袭击。",
+          "analysis": "这起事件揭示了莫桑比克北部地区的安全局势恶化，可能涉及宗教冲突。对当地社会稳定和宗教和谐构成威胁，可能影响区域安全局势。后续可能引发国际社会的关注和干预。",
           "keywords": [
-            "伊斯兰国",
             "莫桑比克",
             "宗教冲突",
-            "极端主义",
-            "国际关注"
+            "恐怖主义",
+            "区域安全",
+            "国际干预"
           ],
           "category": "international",
-          "importance": 80,
+          "importance": 90,
           "sources": [
             {
               "name": "NYT World",
               "url": "https://www.nytimes.com/2026/12/31/world/africa/islamic-state-mozambique-church-attack.html"
             }
           ],
-          "rank": 9
+          "rank": 5
         },
         {
-          "title": "苏丹酒店遭无人机袭击，半岛电视台摄影师遇难",
-          "titleOrig": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-          "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC World",
-          "sourceId": "bbc",
-          "tier": "s",
-          "cat": "intl",
-          "region": "英国",
-          "lang": "en",
-          "publishedAt": "2026-12-31T10:52:37+00:00",
-          "desc": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
-          "hotLabel": "",
-          "summary": "半岛电视台摄影师在苏丹酒店遭无人机袭击中丧生，苏丹城市发生多起爆炸。",
-          "analysis": "此次袭击可能表明了苏丹内部冲突的升级，以及极端主义或政治势力对媒体从业人员的威胁。这一事件可能加剧苏丹的政治不稳定，并对国际社会对苏丹局势的关注度产生影响。后续可能看到更多针对媒体和安全人员的暴力事件。",
-          "keywords": [
-            "苏丹",
-            "无人机袭击",
-            "半岛电视台",
-            "摄影师",
-            "政治冲突"
-          ],
-          "category": "international",
-          "importance": 80,
-          "sources": [
-            {
-              "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
-            }
-          ],
-          "rank": 10
-        },
-        {
-          "title": "亚洲小国将成为首个使用空中出租车接待游客的国家",
-          "titleOrig": "This tiny Asian country is set to be the first to fly tourists in air taxis",
-          "url": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
-          "source": "CNBC World",
-          "sourceId": "cnbc",
-          "tier": "a",
-          "cat": "economy",
-          "region": "美国",
-          "lang": "en",
-          "publishedAt": "2026-12-30T23:13:14+00:00",
-          "desc": "Chinese air taxi company Ehang on Wednesday received an air operator certificate from Sri Lanka, the first outside of China.",
-          "hotLabel": "",
-          "summary": "中国空中出租车公司Ehang获得斯里兰卡颁发的运营许可，成为首个在中国以外运营的公司。",
-          "analysis": "这一事件标志着空中出租车技术的国际推广迈出了重要一步。Ehang的成功将推动空中出租车在全球范围内的应用，对航空业和旅游业产生深远影响。同时，这也体现了中国在高科技领域的国际竞争力。未来，空中出租车可能成为城市交通的新选择，改变人们的出行方式。",
-          "keywords": [
-            "空中出租车",
-            "Ehang",
-            "斯里兰卡",
-            "航空业",
-            "旅游业"
-          ],
-          "category": "international",
-          "importance": 80,
-          "sources": [
-            {
-              "name": "CNBC World",
-              "url": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html"
-            }
-          ],
-          "rank": 11
-        },
-        {
-          "title": "特朗普提高加拿大汽车关税至35%",
-          "titleOrig": "Trump hikes Canada auto tariffs to 35%",
-          "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
-          "source": "CNBC World",
-          "sourceId": "cnbc",
-          "tier": "a",
-          "cat": "economy",
-          "region": "美国",
-          "lang": "en",
-          "publishedAt": "2026-12-31T22:42:42+00:00",
-          "desc": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
-          "hotLabel": "",
-          "summary": "特朗普对加拿大提高汽车关税，称其旨在保护国家安全。",
-          "analysis": "特朗普的这一举措是对加拿大贸易政策的直接回应，可能加剧美加之间的贸易紧张。此举可能对两国汽车产业产生负面影响，并可能引发加拿大和其他贸易伙伴的报复措施。后续可能看到北美自由贸易协定（NAFTA）的谈判进一步复杂化，并可能对全球汽车供应链产生广泛影响。",
-          "keywords": [
-            "特朗普",
-            "汽车关税",
-            "美加关系",
-            "贸易战",
-            "NAFTA"
-          ],
-          "category": "international",
-          "importance": 80,
-          "sources": [
-            {
-              "name": "CNBC World",
-              "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
-            }
-          ],
-          "rank": 12
-        },
-        {
-          "title": "2027年起雇主可资助员工最高5400美元学生贷款，了解详情",
-          "titleOrig": "Your boss can put $5,400 toward your student loans in 2027. Here's what to know",
-          "url": "https://www.cnbc.com/2026/12/31/employer-student-loan-repayment-benefits-2027.html",
-          "source": "CNBC World",
-          "sourceId": "cnbc",
-          "tier": "a",
-          "cat": "economy",
-          "region": "美国",
-          "lang": "en",
-          "publishedAt": "2026-12-31T15:23:57+00:00",
-          "desc": "Your boss could put up to $5,400 toward your student loans in 2027. And if you borrowed for your child’s degree, your loan payments could earn a 401(k) match.",
-          "hotLabel": "",
-          "summary": "2027年起，雇主可资助员工最高5400美元学生贷款，若为子女贷款，还款可计入401(k)退休金计划。",
-          "analysis": "这一政策旨在减轻学生贷款负担，鼓励雇主支持员工的教育。此举可能提高员工的忠诚度和工作满意度，同时也有助于缓解学生贷款危机。长期来看，这有助于提高美国劳动力市场的整体素质。未来，类似政策可能在全球范围内推广，成为促进教育公平和经济增长的重要手段。",
-          "keywords": [
-            "学生贷款",
-            "雇主资助",
-            "401(k)计划",
-            "教育公平",
-            "经济增长"
-          ],
-          "category": "economy",
-          "importance": 75,
-          "sources": [
-            {
-              "name": "CNBC World",
-              "url": "https://www.cnbc.com/2026/12/31/employer-student-loan-repayment-benefits-2027.html"
-            },
-            {
-              "name": "CNBC World",
-              "url": "https://www.cnbc.com/2026/12/31/medicaid-work-requirements-eligibility.html"
-            }
-          ],
-          "rank": 13
-        },
-        {
-          "title": "俄罗斯和乌克兰进入两天新年停火，准备交换更多囚犯",
-          "titleOrig": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
-          "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
-          "source": "NPR News",
-          "sourceId": "npr",
-          "tier": "a",
-          "cat": "intl",
-          "region": "美国",
-          "lang": "en",
-          "publishedAt": "2026-12-31T09:56:52+00:00",
-          "desc": "Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time. A third holiday ceasefire is set to last from Jan. 6 to Jan. 8 for Orthodox Christmas.",
-          "hotLabel": "",
-          "summary": "俄罗斯和乌克兰进入两天新年停火，并计划交换更多囚犯。",
-          "analysis": "这次停火是双方在圣诞节期间停火后的延续，可能表明双方在冲突中寻求缓和。交换囚犯可能有助于改善两国关系，但长期和平仍需双方在政治和领土问题上的进一步谈判。后续可能发展为双方在冲突地区的进一步互动和可能的和平协议。",
-          "keywords": [
-            "俄罗斯",
-            "乌克兰",
-            "停火",
-            "囚犯交换",
-            "和平谈判"
-          ],
-          "category": "international",
-          "importance": 75,
-          "sources": [
-            {
-              "name": "NPR News",
-              "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire"
-            },
-            {
-              "name": "Deutsche Welle",
-              "url": "https://www.dw.com/en/russia-ukraine-exchange-350-pows-each-in-latest-swap/a-80325254?maca=en-rss-en-all-1573-rdf"
-            }
-          ],
-          "rank": 14
-        },
-        {
-          "title": "FAA与AI公司Air Space Intelligence达成潜在股权协议",
-          "titleOrig": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
-          "url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
-          "source": "CNBC World",
-          "sourceId": "cnbc",
-          "tier": "a",
-          "cat": "economy",
-          "region": "美国",
-          "lang": "en",
-          "publishedAt": "2026-12-31T21:18:13+00:00",
-          "desc": "The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure.",
-          "hotLabel": "",
-          "summary": "FAA与航空AI公司达成协议，旨在改善空中旅行和基础设施。",
-          "analysis": "这一协议标志着航空业向自动化和智能化的转变。通过引入AI技术，FAA旨在提高空中旅行的安全性和效率。此举可能推动航空业的技术创新，并可能对全球航空业产生长远影响。后续可能看到更多航空监管机构采用类似技术，以应对不断增长的空中交通。",
-          "keywords": [
-            "FAA",
-            "AI",
-            "航空业",
-            "技术创新",
-            "空中交通"
-          ],
-          "category": "tech",
-          "importance": 75,
-          "sources": [
-            {
-              "name": "CNBC World",
-              "url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html"
-            }
-          ],
-          "rank": 15
-        },
-        {
-          "title": "古巴释放被捕反对派人士",
-          "titleOrig": "Cuba releases dissident arrested shortly after US attack on Havana base",
-          "url": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
-          "source": "The Guardian",
-          "sourceId": "guardian",
-          "tier": "a",
-          "cat": "intl",
-          "region": "英国",
-          "lang": "en",
-          "publishedAt": "2026-12-31T18:24:38+00:00",
-          "desc": "Detention of Manuel Cuesta Morúa, who is now under house arrest, had raised fears of crackdown on activistsAuthorities in Cuba have released a prominent political activist whose arrest earlier this week sparked fears of an intensified crackdown on dissidents.Manuel Cuesta Morúa, 64, was fined and re",
-          "hotLabel": "",
-          "summary": "古巴释放了被捕的政治活动家，此前其被捕引发了对镇压反对派的担忧。",
-          "analysis": "古巴释放反对派人士可能是为了缓解国际压力，但此举可能不会改变政府对异见人士的总体态度。这一事件反映了古巴国内政治环境的紧张，以及国际社会对古巴人权状况的关注。后续可能继续有反对派人士被捕，古巴与西方国家的关系可能进一步紧张。",
-          "keywords": [
-            "古巴",
-            "反对派",
-            "政治活动家",
-            "人权",
-            "国际关系"
-          ],
-          "category": "international",
-          "importance": 70,
-          "sources": [
-            {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua"
-            },
-            {
-              "name": "Deutsche Welle",
-              "url": "https://www.dw.com/en/after-us-airstrikes-an-uneasy-calm-in-havana/a-80325266?maca=en-rss-en-all-1573-rdf"
-            }
-          ],
-          "rank": 16
-        },
-        {
-          "title": "加拿大偏远社区首次采用街道名称以应对现代化压力",
-          "titleOrig": "Street Names and Numbers Are Coming to Rural Canadian Communities",
-          "url": "https://www.nytimes.com/2026/12/31/world/canada/rural-canada-street-names-numbers.html",
+          "title": "德黑兰的秘密计划与关键失误如何重塑伊朗战争",
+          "titleOrig": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
+          "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
           "source": "NYT World",
           "sourceId": "nyt",
           "tier": "s",
           "cat": "intl",
           "region": "美国",
           "lang": "en",
-          "publishedAt": "2026-12-31T10:01:04+00:00",
-          "desc": "In the Northwest Territories, small communities are adopting street names for the first time as they face pressure to modernize.",
+          "publishedAt": "2026-12-31T20:51:03+00:00",
+          "desc": "An early salvo of the Israeli and American attack killed Ayatollah Ali Khamenei and top military officials. The regime turned to Plan 110.",
           "hotLabel": "",
-          "summary": "加拿大西北地区的小社区首次引入街道名称，以适应现代化需求。",
-          "analysis": "这一举措反映了加拿大偏远地区对现代化和基础设施建设的追求。随着全球化的深入，偏远地区也在努力融入国际社会，提升自身的发展水平。这对当地社区的发展、居民的生活质量以及加拿大在国际舞台上的形象都有积极影响。未来，可能会有更多类似地区效仿这一做法，推动全球范围内的城市化进程。",
+          "summary": "以色列和美国对伊朗的攻击中，伊朗高层被击毙，导致伊朗采取新的应对计划",
+          "analysis": "伊朗战争的重塑反映了中东地区复杂的政治和安全局势。以色列和美国的攻击以及伊朗的应对计划，揭示了地区冲突的复杂性和不确定性。后续可能包括更多的地区冲突和外交博弈，对中东地区的稳定构成威胁。",
           "keywords": [
-            "加拿大",
-            "街道名称",
-            "现代化",
-            "基础设施",
-            "城市化"
+            "伊朗战争",
+            "以色列",
+            "美国",
+            "中东冲突",
+            "政治博弈"
           ],
           "category": "international",
-          "importance": 70,
+          "importance": 90,
           "sources": [
             {
               "name": "NYT World",
-              "url": "https://www.nytimes.com/2026/12/31/world/canada/rural-canada-street-names-numbers.html"
+              "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html"
             }
           ],
-          "rank": 17
+          "rank": 6
         },
         {
-          "title": "匈牙利一男子枪杀9岁罗姆女孩",
-          "titleOrig": "Hungary: Man shoots dead 9-year-old Roma girl",
-          "url": "https://www.dw.com/en/hungary-man-shoots-dead-9-year-old-roma-girl/a-80326055?maca=en-rss-en-all-1573-rdf",
+          "title": "克什米尔村庄发生雪崩，至少60人死亡",
+          "titleOrig": "At least 60 dead after avalanche buries Kashmir village",
+          "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "sourceId": "bbc",
+          "tier": "s",
+          "cat": "intl",
+          "region": "英国",
+          "lang": "en",
+          "publishedAt": "2027-01-01T01:43:18+00:00",
+          "desc": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
+          "hotLabel": "",
+          "summary": "克什米尔地区发生雪崩，造成重大人员伤亡，救援困难。",
+          "analysis": "克什米尔地区地形复杂，极端天气频发，此类自然灾害对当地居民生活构成严重威胁。此次雪崩事件凸显了该地区基础设施脆弱和救援能力不足的问题。对于国际社会而言，这起事件可能引发对该地区安全状况的关注，并对南亚地区的稳定产生一定影响。后续可能需要国际援助，加强地区基础设施建设。",
+          "keywords": [
+            "雪崩",
+            "克什米尔",
+            "救援",
+            "南亚",
+            "基础设施"
+          ],
+          "category": "international",
+          "importance": 85,
+          "sources": [
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
+            }
+          ],
+          "rank": 7
+        },
+        {
+          "title": "土耳其发生旅游大巴事故致至少23人死亡",
+          "titleOrig": "Tour Bus Crash in Turkey Kills at Least 23",
+          "url": "https://www.nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html",
+          "source": "NYT World",
+          "sourceId": "nyt",
+          "tier": "s",
+          "cat": "intl",
+          "region": "美国",
+          "lang": "en",
+          "publishedAt": "2026-12-31T13:00:22+00:00",
+          "desc": "In icy conditions, a passenger bus broke through barriers and rolled some 50 yards down a snowy bank. The vehicle had been traveling to Georgia for New Year’s.",
+          "hotLabel": "",
+          "summary": "土耳其旅游大巴在恶劣天气下翻车，造成重大伤亡。",
+          "analysis": "这起事故反映了土耳其交通安全问题的严重性，可能与当地基础设施不足和冬季恶劣天气有关。对旅游业造成负面影响，可能加剧土耳其经济困境。后续可能引发对旅游安全的全球关注。",
+          "keywords": [
+            "土耳其",
+            "交通事故",
+            "旅游安全",
+            "经济影响",
+            "基础设施"
+          ],
+          "category": "international",
+          "importance": 85,
+          "sources": [
+            {
+              "name": "NYT World",
+              "url": "https://www.nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html"
+            },
+            {
+              "name": "NYT World",
+              "url": "https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html"
+            }
+          ],
+          "rank": 8
+        },
+        {
+          "title": "南非非洲人国民大会（ANC）的政治统治是否在30年后衰落？",
+          "titleOrig": "After 30 years, is the ANC’s domination of South African politics fading?",
+          "url": "https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading",
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "tier": "a",
+          "cat": "intl",
+          "region": "英国",
+          "lang": "en",
+          "publishedAt": "2026-12-31T06:00:44+00:00",
+          "desc": "Failure to improve people’s lives and persistent corruption allegations cost the party dearly in recent electionsAs the dust settled on November’s local elections, South Africans faced a familiar sight: the once mighty African National Congress in decline. As the party prepares to choose a new leade",
+          "hotLabel": "",
+          "summary": "南非非洲人国民大会在近期地方选举中失利，面临腐败指控。",
+          "analysis": "南非非洲人国民大会（ANC）自1994年南非民主化以来一直执政，但近年来因未能改善民众生活及持续的腐败指控，在地方选举中遭遇重挫。这反映出南非社会对ANC治理的不满，以及民众对变革的渴望。对南非而言，ANC的衰落可能引发政治格局的变化，对区域稳定和经济发展产生重要影响。后续可能看到反对党力量上升，政策方向可能更加倾向于改革和开放。对国际格局而言，南非作为非洲重要国家，其政治变动可能影响区域合作和全球治理结构。",
+          "keywords": [
+            "南非",
+            "非洲人国民大会",
+            "选举",
+            "腐败",
+            "政治变革"
+          ],
+          "category": "international",
+          "importance": 85,
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/31/cuban-american-congressman-cuba-government-trump"
+            }
+          ],
+          "rank": 9
+        },
+        {
+          "title": "巴基斯坦：俾路支叛军袭击军营造成数十人死亡",
+          "titleOrig": "Pakistan: Dozens killed as Baloch rebels target army post",
+          "url": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "sourceId": "dw",
           "tier": "a",
           "cat": "intl",
           "region": "德国",
           "lang": "en",
-          "publishedAt": "2026-12-31T13:45:00+00:00",
-          "desc": "A man suspected of posting racist threats on social media shot and killed a 9-year-old Roma girl in western Hungary. Prime Minister Peter Magyar has described the ‌attack as \"incomprehensible.\"",
+          "publishedAt": "2026-12-31T21:01:00+00:00",
+          "desc": "Pakistan's military said 45 militants and 23 soldiers were killed in two separate ‌clashes ⁠in Balochistan and another province on the border with Afghanistan.",
           "hotLabel": "",
-          "summary": "匈牙利一名涉嫌在社交媒体上发布种族威胁的男子枪杀了一名9岁的罗姆女孩。",
-          "analysis": "这起事件反映了匈牙利社会中存在的种族歧视和暴力问题。事件可能引发社会对种族平等和安全的关注，并对匈牙利政府的种族政策提出质疑。后续可能发展为对匈牙利社会和种族问题的深入讨论和改革。",
+          "summary": "俾路支叛军袭击巴基斯坦军营，造成大量人员伤亡。",
+          "analysis": "事件背景：俾路支地区长期存在民族矛盾和分离主义活动，叛军与政府军冲突不断。关键影响：加剧了巴基斯坦国内安全形势的紧张，可能影响地区稳定。后续走向：预计政府将加强在该地区的军事行动，同时寻求国际社会的支持。关键词：巴基斯坦、俾路支、叛军、冲突、安全。category: international, importance: 85",
           "keywords": [
-            "匈牙利",
-            "种族歧视",
-            "枪杀",
-            "罗姆人",
-            "社会问题"
+            "巴基斯坦",
+            "俾路支",
+            "叛军",
+            "冲突",
+            "安全"
           ],
           "category": "international",
-          "importance": 70,
+          "importance": 85,
           "sources": [
             {
               "name": "Deutsche Welle",
-              "url": "https://www.dw.com/en/hungary-man-shoots-dead-9-year-old-roma-girl/a-80326055?maca=en-rss-en-all-1573-rdf"
+              "url": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-all-1573-rdf"
             }
           ],
-          "rank": 18
+          "rank": 10
         },
         {
-          "title": "古巴面临最艰难一年——BBC从哈瓦那报道",
+          "title": "特朗普对加拿大汽车及零部件关税升至35%，贸易战再起",
+          "titleOrig": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+          "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "tier": "a",
+          "cat": "intl",
+          "region": "英国",
+          "lang": "en",
+          "publishedAt": "2026-12-31T23:20:27+00:00",
+          "desc": "However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports⁠Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade war with Canada, but s",
+          "hotLabel": "",
+          "summary": "特朗普提高加拿大汽车及零部件关税，引发美加贸易战升级",
+          "analysis": "特朗普提高加拿大汽车及零部件的关税，是对先前贸易战的一种延续。这一举措可能会对美加两国的汽车产业造成影响，并可能引发其他国家的反应，进一步加剧全球贸易紧张局势。后续可能包括双方进一步的关税升级，以及可能对全球经济产生影响的贸易战。",
+          "keywords": [
+            "特朗普",
+            "关税",
+            "美加贸易战",
+            "汽车产业",
+            "全球经济"
+          ],
+          "category": "international",
+          "importance": 85,
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts"
+            }
+          ],
+          "rank": 11
+        },
+        {
+          "title": "BBC报道：古巴经历最艰难的一年",
           "titleOrig": "'The toughest year for Cubans' - BBC reports from Havana",
           "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
           "source": "BBC World",
@@ -710,27 +470,199 @@
           "publishedAt": "2026-12-31T21:09:02+00:00",
           "desc": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
           "hotLabel": "",
-          "summary": "BBC报道古巴紧张局势，美古关系紧张。",
-          "analysis": "古巴面临的紧张局势与美国的外交政策密切相关。美国对古巴的制裁和军事行动加剧了古巴的经济和政治压力。BBC的报道可能揭示古巴国内对国际形势的反应，以及对美国政策的不满。后续可能看到古巴寻求更多的国际支持，并可能加剧与美国的关系紧张。",
+          "summary": "BBC报道古巴在美打击后，国内紧张局势持续。",
+          "analysis": "美古关系紧张导致古巴经济困境加剧，民众生活受到严重影响。这反映了古巴在国际政治中的脆弱性，可能促使古巴寻求新的经济和政治伙伴。后续可能影响中美洲地区的政治经济格局。",
           "keywords": [
             "古巴",
-            "美国",
-            "BBC",
-            "制裁",
-            "外交关系"
+            "美古关系",
+            "经济困境",
+            "政治变革",
+            "地区影响"
           ],
           "category": "international",
-          "importance": 70,
+          "importance": 80,
           "sources": [
             {
               "name": "BBC World",
               "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss"
             }
           ],
-          "rank": 19
+          "rank": 12
         },
         {
-          "title": "德国总理默茨发表新年演讲",
+          "title": "中国引擎推动俄罗斯新一代无人机",
+          "titleOrig": "Chinese engines are powering new wave of Russian drones, experts say",
+          "url": "https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine",
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "tier": "a",
+          "cat": "intl",
+          "region": "英国",
+          "lang": "en",
+          "publishedAt": "2026-12-31T05:00:43+00:00",
+          "desc": "Many of latest jet-powered drones wreaking havoc in Ukraine appear to include Chinese dual-use technologiesA new generation of jet-powered drones wreaking havoc on Ukraine are powered by engines that mostly come from China, according to experts.Russia’s latest model of attack drone can reach speeds ",
+          "hotLabel": "",
+          "summary": "许多最新的喷气式无人机在乌克兰造成破坏，其引擎主要来自中国。",
+          "analysis": "中国与俄罗斯在军事技术领域的合作日益紧密，这表明中国军事技术在国际市场上的竞争力正在增强。对俄罗斯而言，使用中国引擎的无人机可能在技术上具有优势，但这也可能引发国际社会对武器扩散的担忧。对国际格局而言，这可能加剧地区紧张局势，影响全球战略平衡。",
+          "keywords": [
+            "中国",
+            "俄罗斯",
+            "无人机",
+            "军事技术",
+            "国际关系"
+          ],
+          "category": "international",
+          "importance": 80,
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine"
+            }
+          ],
+          "rank": 13
+        },
+        {
+          "title": "特朗普欲利用1950年代反共法案针对古巴政府支持者",
+          "titleOrig": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
+          "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "tier": "a",
+          "cat": "intl",
+          "region": "英国",
+          "lang": "en",
+          "publishedAt": "2027-01-01T01:02:27+00:00",
+          "desc": "Critics say application of Communist Control Act to pursue pro-Cuba groups or individuals ‘unconstitutional on its face’Donald Trump has directed his administration to identify people or organizations whose support for the Cuban government could be prosecuted under a rarely used 1950s law that targe",
+          "hotLabel": "",
+          "summary": "特朗普政府寻求对支持古巴政府的人或组织进行起诉",
+          "analysis": "特朗普政府利用1950年代的反共法案来打击支持古巴政府的人或组织，反映了美国政府在国际政治中对抗共产主义的传统立场。此举可能加剧美国与古巴之间的紧张关系，并对拉丁美洲的政治格局产生影响。后续可能引发国际社会的关注和谴责，甚至可能导致外交关系的进一步恶化。",
+          "keywords": [
+            "特朗普",
+            "反共法案",
+            "古巴政府",
+            "美国外交",
+            "政治紧张"
+          ],
+          "category": "international",
+          "importance": 80,
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law"
+            }
+          ],
+          "rank": 14
+        },
+        {
+          "title": "中国被指控在2026年打压非官方基督教团体",
+          "titleOrig": "China accused of crackdown on unofficial Christian groups in 2026",
+          "url": "https://www.theguardian.com/world/2026/dec/31/china-unofficial-christian-groups-raids-arrests",
+          "source": "The Guardian",
+          "sourceId": "guardian",
+          "tier": "a",
+          "cat": "intl",
+          "region": "英国",
+          "lang": "en",
+          "publishedAt": "2026-12-31T14:18:30+00:00",
+          "desc": "Guardian review of data from church and rights groups reveals raids and arrests across the countryChina has been accused by rights organisations and churches of steadily pursuing a crackdown on unregistered Christian groups throughout 2026, with services raided and dozens of people reportedly detain",
+          "hotLabel": "",
+          "summary": "据教堂和人权组织的数据，中国全国范围内对非注册基督教团体进行打压。",
+          "analysis": "中国近年来在宗教政策上持续加强管理，特别是对非官方基督教团体的打压。这一举措可能源于对国家安全的考虑，但同时也引发了国际社会的关注和批评。对中国而言，这一政策可能加剧国内社会矛盾，影响国际形象。对国际格局而言，这可能加剧西方国家对中国的负面看法，对中西方关系产生负面影响。",
+          "keywords": [
+            "中国",
+            "基督教",
+            "宗教政策",
+            "人权",
+            "国际关系"
+          ],
+          "category": "international",
+          "importance": 75,
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/31/china-unofficial-christian-groups-raids-arrests"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill"
+            }
+          ],
+          "rank": 15
+        },
+        {
+          "title": "美国联邦航空管理局（FAA）与AI公司Air Space Intelligence达成潜在股权协议",
+          "titleOrig": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+          "url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+          "source": "CNBC World",
+          "sourceId": "cnbc",
+          "tier": "a",
+          "cat": "economy",
+          "region": "美国",
+          "lang": "en",
+          "publishedAt": "2026-12-31T21:18:13+00:00",
+          "desc": "The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure.",
+          "hotLabel": "",
+          "summary": "FAA宣布与一家航空AI公司达成协议，旨在改善空中旅行并现代化现有基础设施。",
+          "analysis": "美国联邦航空管理局（FAA）与AI公司的合作标志着航空业向智能化和自动化迈出重要一步。这一举措可能加速航空业的技术革新，提高飞行安全性和效率。对美国而言，这可能加强其在航空AI领域的领导地位。对国际航空业而言，这可能成为全球航空业发展的新趋势。",
+          "keywords": [
+            "FAA",
+            "AI",
+            "航空业",
+            "技术创新",
+            "经济"
+          ],
+          "category": "economy",
+          "importance": 70,
+          "sources": [
+            {
+              "name": "CNBC World",
+              "url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html"
+            }
+          ],
+          "rank": 16
+        },
+        {
+          "title": "俄罗斯与乌克兰交换350名战俘，双方均表示满意",
+          "titleOrig": "Russia, Ukraine exchange 350 POWs each in latest swap",
+          "url": "https://www.dw.com/en/russia-ukraine-exchange-350-pows-each-in-latest-swap/a-80325254?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "sourceId": "dw",
+          "tier": "a",
+          "cat": "intl",
+          "region": "德国",
+          "lang": "en",
+          "publishedAt": "2026-12-31T12:27:00+00:00",
+          "desc": "Russia and Ukraine have completed the latest stage of a prisoner-of-war exchange, bringing the total number of personnel swapped this week to 1,400. A 48-hour ceasefire to mark the New Year also came into effect.",
+          "hotLabel": "",
+          "summary": "俄罗斯与乌克兰完成新一轮战俘交换，双方各交换350名。",
+          "analysis": "事件背景：俄乌冲突持续，双方在战俘交换问题上达成一致。关键影响：交换战俘有助于缓解双方紧张关系，但并未解决根本问题。后续走向：双方可能继续寻求通过外交途径解决冲突。关键词：俄罗斯、乌克兰、战俘交换、冲突、外交。category: international, importance: 70",
+          "keywords": [
+            "俄罗斯",
+            "乌克兰",
+            "战俘交换",
+            "冲突",
+            "外交"
+          ],
+          "category": "international",
+          "importance": 70,
+          "sources": [
+            {
+              "name": "Deutsche Welle",
+              "url": "https://www.dw.com/en/russia-ukraine-exchange-350-pows-each-in-latest-swap/a-80325254?maca=en-rss-en-all-1573-rdf"
+            },
+            {
+              "name": "Deutsche Welle",
+              "url": "https://www.dw.com/en/germany-s-bundeswehr-races-to-rearm-but-at-what-cost/a-80314143?maca=en-rss-en-all-1573-rdf"
+            },
+            {
+              "name": "Deutsche Welle",
+              "url": "https://www.dw.com/en/ban-on-czech-beer-government-looks-to-restrict-alcohol-sales/a-80321081?maca=en-rss-en-all-1573-rdf"
+            }
+          ],
+          "rank": 17
+        },
+        {
+          "title": "德国总理默克尔发表新年演讲",
           "titleOrig": "Chancellor Friedrich Merz of Germany Delivers New Year’s Speech",
           "url": "https://www.nytimes.com/2026/12/31/world/europe/merz-germany-new-year-speech.html",
           "source": "NYT World",
@@ -742,21 +674,84 @@
           "publishedAt": "2026-12-31T15:57:43+00:00",
           "desc": "A politically weakened Chancellor Friedrich Merz used his New Year’s speech to call for patience and national pride.",
           "hotLabel": "",
-          "summary": "政治地位不稳的德国总理默茨在新年演讲中呼吁耐心和民族自豪感。",
-          "analysis": "默茨的演讲反映了德国国内政治的不确定性，以及他作为总理面临的挑战。他的呼吁可能旨在团结民众，但德国的政治局势可能继续动荡。后续可能看到德国政府内部的权力斗争，以及对默茨领导能力的进一步质疑。",
+          "summary": "政治弱势的德国总理默克尔在新年演讲中呼吁耐心和民族自豪感",
+          "analysis": "默克尔在新年演讲中的言论反映了德国国内政治的复杂性。她呼吁的耐心和民族自豪感可能是在应对当前政治挑战时的策略。后续可能包括德国国内政治的进一步演变，以及对欧洲政治格局的影响。",
           "keywords": [
-            "德国",
-            "默茨",
-            "新年演讲",
-            "政治局势",
-            "领导能力"
+            "默克尔",
+            "德国政治",
+            "欧洲政治",
+            "民族自豪感",
+            "政治挑战"
+          ],
+          "category": "international",
+          "importance": 70,
+          "sources": [
+            {
+              "name": "NYT World",
+              "url": "https://www.nytimes.com/2026/12/31/world/europe/merz-germany-new-year-speech.html"
+            }
+          ],
+          "rank": 18
+        },
+        {
+          "title": "美国对加拿大汽车及零部件征收35%关税",
+          "titleOrig": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
+          "url": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
+          "source": "NPR News",
+          "sourceId": "npr",
+          "tier": "a",
+          "cat": "intl",
+          "region": "美国",
+          "lang": "en",
+          "publishedAt": "2026-12-31T22:50:49+00:00",
+          "desc": "What the latest tariffs on Canadian imports will mean for the American car industry.",
+          "hotLabel": "",
+          "summary": "美国对加拿大汽车及零部件提高关税至35%。",
+          "analysis": "事件背景：美加贸易摩擦持续，美国对加拿大汽车及零部件加征关税。关键影响：可能影响美加两国汽车产业，并对全球汽车供应链造成影响。后续走向：预计双方将继续在贸易问题上进行谈判。关键词：美国、加拿大、汽车、关税、贸易。category: international, importance: 65",
+          "keywords": [
+            "美国",
+            "加拿大",
+            "汽车",
+            "关税",
+            "贸易"
           ],
           "category": "international",
           "importance": 65,
           "sources": [
             {
+              "name": "NPR News",
+              "url": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent"
+            }
+          ],
+          "rank": 19
+        },
+        {
+          "title": "2027年新年全球庆祝活动",
+          "titleOrig": "New Year’s 2027: Celebrations Around the World",
+          "url": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html",
+          "source": "NYT World",
+          "sourceId": "nyt",
+          "tier": "s",
+          "cat": "intl",
+          "region": "美国",
+          "lang": "en",
+          "publishedAt": "2027-01-01T03:04:45+00:00",
+          "desc": "See how people across the globe ushered in the new year.",
+          "hotLabel": "",
+          "summary": "世界各地迎接新年的庆祝活动。",
+          "analysis": "事件背景：新年是全球性的庆祝活动，反映了人们对新年的期待和祝福。关键影响：无直接政治经济影响。后续走向：全球庆祝活动将促进文化交流和友好关系。关键词：新年、庆祝、文化交流、友好关系。category: international, importance: 20",
+          "keywords": [
+            "新年",
+            "庆祝",
+            "文化交流",
+            "友好关系"
+          ],
+          "category": "international",
+          "importance": 20,
+          "sources": [
+            {
               "name": "NYT World",
-              "url": "https://www.nytimes.com/2026/12/31/world/europe/merz-germany-new-year-speech.html"
+              "url": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html"
             }
           ],
           "rank": 20
@@ -765,110 +760,46 @@
     },
     "domestic": {
       "title": "国内热点 20",
-      "digest": "今日国内形势综述显示，国内政策与社会动向呈现以下脉络：一方面，习近平主席强调深入学习贯彻党的二十届五中全会精神，强调科技创新和社会稳定的重要性；另一方面，经济领域政策调整，证监会发布证券市场先行赔付指导意见，美联储加息概率增加，2027年手机国补退出。社会方面，关注点集中在学术诚信、反诈宣传、养老医疗改革等民生议题上，同时国际形势对国内政策和社会心态产生一定影响。总体而言，当前国内形势复杂多变，值得关注的走向是政策调整与民生保障的平衡，以及国际环境对国内稳定的影响。",
+      "digest": "今日国内热点新闻反映出我国政策与社会动向的多个方面。首先，国家层面发布了2027新年贺词，强调了团结协作、共同创造和守护幸福的重要性，展现了国家对于社会和谐与发展的坚定承诺。经济领域，深圳公积金的调整和手机降价潮体现了政策对市场动态的积极响应。社会层面，警方对南大碎尸案的回应、央视跨年晚会及明星们的精彩表现，反映出社会秩序的稳定和大众文化的繁荣。在国际关系方面，特朗普对“台独”的打击显示了我国在维护国家主权和领土完整方面的坚定立场。总体来看，我国正朝着更加和谐、稳定和发展的方向迈进，值得持续关注。",
       "totalSelected": 20,
       "items": [
         {
-          "title": "北大教授宣称攻克朗兰兹函子性",
+          "title": "2027新年贺词",
           "titleOrig": "",
-          "url": "https://www.zhihu.com/search?q=%E5%8C%97%E5%A4%A7%E6%95%99%E6%8E%88%E5%AE%A3%E7%A7%B0%E6%94%BB%E5%85%8B%E6%9C%97%E5%85%B0%E5%85%B9%E5%87%BD%E5%AD%90%E6%80%A7",
-          "source": "知乎热榜",
-          "sourceId": "zhihu",
+          "url": "https://s.weibo.com/weibo?q=%232027%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%23&t=31&band_rank=2&Refer=top",
+          "source": "微博热搜",
+          "sourceId": "weibo",
           "tier": "c",
           "cat": "cn",
           "region": "中国",
           "lang": "zh",
           "publishedAt": null,
           "desc": "",
-          "hotLabel": "",
-          "summary": "北京大学教授宣称在数学领域取得重大突破，攻克朗兰兹函子性。",
-          "analysis": "该事件标志着我国在数学领域取得重要进展，对国内科技领域具有重大意义。对国际社会而言，提升了我国在基础科学研究领域的国际地位。后续可能引发国际学术界的关注和合作。",
+          "hotLabel": "#2",
+          "summary": "国家领导人发布新年贺词。",
+          "analysis": "新年贺词通常反映国家领导人对过去一年的总结和对未来的展望，体现了国家的政策意图和方向。通过贺词，可以窥见国家在政治、经济、社会等领域的战略部署。对于民众而言，贺词传达了国家的信心和期望，对社会情绪有积极影响。后续可能伴随着一系列政策的出台和实施。",
           "keywords": [
-            "北大教授",
-            "朗兰兹函子性",
-            "数学突破",
-            "科学研究"
-          ],
-          "category": "tech",
-          "importance": 95,
-          "sources": [
-            {
-              "name": "知乎热榜",
-              "url": "https://www.zhihu.com/search?q=%E5%8C%97%E5%A4%A7%E6%95%99%E6%8E%88%E5%AE%A3%E7%A7%B0%E6%94%BB%E5%85%8B%E6%9C%97%E5%85%B0%E5%85%B9%E5%87%BD%E5%AD%90%E6%80%A7"
-            }
-          ],
-          "rank": 1
-        },
-        {
-          "title": "习近平强调深入学习贯彻党的二十届五中全会精神",
-          "titleOrig": "习近平：深入学习贯彻党的二十届五中全会精神 - 搜狐网",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdG1UTDJ4RlNkbnVEQldTVEpZMHpyS1kyVjBLd0VjUmdhdHgzMkNnMnJYMmJNUDd6RU9MUTBzZ1c0OC01ZTNzdkotMHBpY2t3OEVGaF9uNlQ3ODRUYjFNcFNxMmh5QXZYcHdybE1aRnRtY05ZMUZqWnRSQlZnS1ZkZENWV2ZGSTZQakpOUw?oc=5",
-          "source": "Google 新闻 · 中文",
-          "sourceId": "gn-cn",
-          "tier": "b",
-          "cat": "cn",
-          "region": "中国",
-          "lang": "zh",
-          "publishedAt": "2026-12-31T15:09:00+00:00",
-          "desc": "习近平：深入学习贯彻党的二十届五中全会精神 搜狐网深入学习贯彻党的二十届五中全会精神 光明网面向基层、创新形式、凝聚共识——河北、江苏、广西、中管高校组织开展多种形式宣讲活动 中国青年网持之以恒推进全面从严治党，到底为了什么？ 中国网共青团中央组织青年讲师团到浙江、山东、湖北宣讲党的二十届五中全会精神 搜狐网",
-          "hotLabel": "",
-          "summary": "习近平强调深入学习贯彻党的二十届五中全会精神。",
-          "analysis": "习近平主席的指示强调了学习贯彻党的二十届五中全会精神的重要性，这是中国政治生活中的重要事件。背景是党的政策制定和实施，以及领导层的指导思想。关键影响包括政策执行和党的领导力的加强。后续走向可能涉及政策的具体落实和效果评估。",
-          "keywords": [
-            "习近平",
-            "二十届五中全会精神",
-            "政策执行",
-            "党的领导",
-            "指导思想"
+            "新年贺词",
+            "政策意图",
+            "社会情绪",
+            "国家战略"
           ],
           "category": "domestic",
           "importance": 90,
           "sources": [
             {
-              "name": "Google 新闻 · 中文",
-              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdG1UTDJ4RlNkbnVEQldTVEpZMHpyS1kyVjBLd0VjUmdhdHgzMkNnMnJYMmJNUDd6RU9MUTBzZ1c0OC01ZTNzdkotMHBpY2t3OEVGaF9uNlQ3ODRUYjFNcFNxMmh5QXZYcHdybE1aRnRtY05ZMUZqWnRSQlZnS1ZkZENWV2ZGSTZQakpOUw?oc=5"
+              "name": "微博热搜",
+              "url": "https://s.weibo.com/weibo?q=%232027%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%23&t=31&band_rank=2&Refer=top"
             }
           ],
-          "rank": 2
+          "rank": 1
         },
         {
-          "title": "联合国人权高专敦促俄乌全面遵守停火协议",
-          "titleOrig": "联合国人权高专敦促俄乌双方全面遵守新年停火协议 - UN News",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBpSmFLMFRoTTB6Y05acWpsTlNwNG9kOEtuOG1QUk1CMVM3SENaemc2eHd4YV9KZHMzdzRHY3ZVQUQtR2Z3UHlBbTVoVGJoMHVnT1hia20wWQ?oc=5",
-          "source": "Google 新闻 · 中文",
-          "sourceId": "gn-cn",
-          "tier": "b",
-          "cat": "cn",
-          "region": "中国",
-          "lang": "zh",
-          "publishedAt": "2026-12-31T16:51:34+00:00",
-          "desc": "联合国人权高专敦促俄乌双方全面遵守新年停火协议 UN News俄国防部宣布新年期间特别军事行动全线临时停火 央视网停火结束就挨炸，没水没电没暖气，乌克兰的“心脏”正在停止跳动 凤凰网3404 人裹着国旗回家过年，真正的谈判桌却在阿布扎比|乌沙科夫|新华社|俄军|停火|俄乌|阿布扎比_新浪新闻 新浪网俄乌开启新年停火，终结冲突依然道阻且长 中国青年网",
-          "hotLabel": "",
-          "summary": "联合国人权高专要求俄乌双方全面遵守新年停火协议。",
-          "analysis": "俄乌冲突持续，联合国人权高专的敦促反映了国际社会对和平解决冲突的期待。停火协议的遵守对缓解冲突、保护平民至关重要。这对国际社会和乌克兰的民生、经济恢复具有深远影响。后续可能看到国际社会在调解俄乌冲突方面的更多努力。",
-          "keywords": [
-            "俄乌冲突",
-            "停火协议",
-            "联合国",
-            "人权",
-            "和平"
-          ],
-          "category": "international",
-          "importance": 90,
-          "sources": [
-            {
-              "name": "Google 新闻 · 中文",
-              "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBpSmFLMFRoTTB6Y05acWpsTlNwNG9kOEtuOG1QUk1CMVM3SENaemc2eHd4YV9KZHMzdzRHY3ZVQUQtR2Z3UHlBbTVoVGJoMHVnT1hia20wWQ?oc=5"
-            }
-          ],
-          "rank": 3
-        },
-        {
-          "title": "姚顺雨被质疑论文造假",
+          "title": "幸福需要大家一起创造和守护",
           "titleOrig": "",
-          "url": "https://www.zhihu.com/search?q=%E5%A7%9A%E9%A1%BA%E9%9B%A8%E8%A2%AB%E8%B4%A8%E7%96%91%E8%AE%BA%E6%96%87%E9%80%A0%E5%81%87",
-          "source": "知乎热榜",
-          "sourceId": "zhihu",
+          "url": "https://www.baidu.com/s?wd=%E5%B9%B8%E7%A6%8F%E9%9C%80%E8%A6%81%E5%A4%A7%E5%AE%B6%E4%B8%80%E8%B5%B7%E5%88%9B%E9%80%A0%E5%92%8C%E5%AE%88%E6%8A%A4",
+          "source": "百度热搜",
+          "sourceId": "baidu",
           "tier": "c",
           "cat": "cn",
           "region": "中国",
@@ -876,191 +807,125 @@
           "publishedAt": null,
           "desc": "",
           "hotLabel": "",
-          "summary": "知名学者姚顺雨被质疑其论文存在造假行为。",
-          "analysis": "论文造假事件反映了学术界的诚信问题。对国内民生而言，损害了学术界的公信力，对科研诚信体系构成冲击。后续可能引发学术界对论文质量和学术诚信的更严格审查。",
+          "summary": "强调幸福生活的共同创造与维护。",
+          "analysis": "这一表述强调了集体主义精神，鼓励民众共同参与社会建设。它体现了国家对民众参与社会管理的重视，有助于提升社会凝聚力。后续可能引导公众参与社会治理，促进社会和谐。",
           "keywords": [
-            "学术造假",
-            "姚顺雨",
-            "学术界",
-            "诚信问题"
+            "幸福生活",
+            "集体主义",
+            "社会治理",
+            "社会凝聚力"
           ],
           "category": "society",
-          "importance": 90,
+          "importance": 85,
           "sources": [
             {
-              "name": "知乎热榜",
-              "url": "https://www.zhihu.com/search?q=%E5%A7%9A%E9%A1%BA%E9%9B%A8%E8%A2%AB%E8%B4%A8%E7%96%91%E8%AE%BA%E6%96%87%E9%80%A0%E5%81%87"
+              "name": "百度热搜",
+              "url": "https://www.baidu.com/s?wd=%E5%B9%B8%E7%A6%8F%E9%9C%80%E8%A6%81%E5%A4%A7%E5%AE%B6%E4%B8%80%E8%B5%B7%E5%88%9B%E9%80%A0%E5%92%8C%E5%AE%88%E6%8A%A4"
+            },
+            {
+              "name": "今日头条",
+              "url": "https://www.toutiao.com/trending/7725087025723899954/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227725087025723899954%22%2C%22hot_board_impr_id%22%3A%2220270101005300BA700241BD15C2880BD7%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%B9%B8%E7%A6%8F%E9%9C%80%E8%A6%81%E5%A4%A7%E5%AE%B6%E4%B8%80%E8%B5%B7%E5%88%9B%E9%80%A0%E5%92%8C%E5%AE%88%E6%8A%A4%22%7D&rank=&style_id=40132&topic_id=7725087025723899954"
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "title": "深圳公积金大调整",
+          "titleOrig": "",
+          "url": "https://www.baidu.com/s?wd=%E6%B7%B1%E5%9C%B3%E5%85%AC%E7%A7%AF%E9%87%91%E5%A4%A7%E8%B0%83%E6%95%B4",
+          "source": "百度热搜",
+          "sourceId": "baidu",
+          "tier": "c",
+          "cat": "cn",
+          "region": "中国",
+          "lang": "zh",
+          "publishedAt": null,
+          "desc": "",
+          "hotLabel": "",
+          "summary": "深圳公积金政策进行重大调整。",
+          "analysis": "深圳公积金大调整是政府为了更好地保障居民住房权益和促进房地产市场稳定而采取的措施。这一政策对国内房地产市场和居民生活有重要影响，可能引发其他城市跟进调整。后续可能对公积金使用、提取等方面进行更细致的规定。",
+          "keywords": [
+            "深圳",
+            "公积金",
+            "政策调整",
+            "房地产市场"
+          ],
+          "category": "economy",
+          "importance": 85,
+          "sources": [
+            {
+              "name": "百度热搜",
+              "url": "https://www.baidu.com/s?wd=%E6%B7%B1%E5%9C%B3%E5%85%AC%E7%A7%AF%E9%87%91%E5%A4%A7%E8%B0%83%E6%95%B4"
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "title": "特朗普六度打击“台独”",
+          "titleOrig": "",
+          "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E5%85%AD%E5%BA%A6%E6%89%93%E5%87%BB%E2%80%9C%E5%8F%B0%E7%8B%AC%E2%80%9D",
+          "source": "百度热搜",
+          "sourceId": "baidu",
+          "tier": "c",
+          "cat": "cn",
+          "region": "中国",
+          "lang": "zh",
+          "publishedAt": null,
+          "desc": "",
+          "hotLabel": "",
+          "summary": "特朗普连续六次发表反对“台独”言论。",
+          "analysis": "特朗普的连续表态体现了美国对台湾问题的关注和立场，背后反映的是美国对台海地区战略利益的重视。这一系列动作可能加剧台海紧张局势，对两岸关系和地区稳定产生负面影响。后续可能引发两岸关系的新一轮博弈，以及国际社会对台海问题的关注。",
+          "keywords": [
+            "特朗普",
+            "台独",
+            "两岸关系",
+            "地区稳定",
+            "美国政策"
+          ],
+          "category": "international",
+          "importance": 85,
+          "sources": [
+            {
+              "name": "百度热搜",
+              "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E5%85%AD%E5%BA%A6%E6%89%93%E5%87%BB%E2%80%9C%E5%8F%B0%E7%8B%AC%E2%80%9D"
             }
           ],
           "rank": 4
         },
         {
-          "title": "五角大楼称中国演练阻止美军介入台海冲突",
-          "titleOrig": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-          "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
-          "source": "CNBC World",
-          "sourceId": "cnbc",
-          "tier": "a",
-          "cat": "economy",
-          "region": "美国",
-          "lang": "en",
-          "publishedAt": "2026-12-31T17:03:21+00:00",
-          "desc": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.",
-          "hotLabel": "",
-          "summary": "中国演练多种阻止美军介入台海冲突的方法。",
-          "analysis": "这一行动表明中国对台海局势的重视，并暗示其军事准备的加强。这可能导致台海紧张局势的进一步升级，对地区安全和中美关系产生重大影响。",
-          "keywords": [
-            "中国",
-            "美军",
-            "台海冲突",
-            "军事准备",
-            "地区安全"
-          ],
-          "category": "international",
-          "importance": 95,
-          "sources": [
-            {
-              "name": "CNBC World",
-              "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html"
-            },
-            {
-              "name": "CNBC World",
-              "url": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html"
-            }
-          ],
-          "rank": 1
-        },
-        {
-          "title": "国际媒体热议习近平主席新年贺词：传递中华文化魅力",
-          "titleOrig": "国际媒体热议习近平主席新年贺词：传递中华文化“光彩熠熠”的魅力 - 中国新闻网",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QYlFPUzJtaFZLODJSd0dPb0xSZ0UwU2JKVTlOT2VuZURpN1pjaUdaazBhZDBTRWZ5Zjk5VjRMOFdIaTdvY0N5V0lxXy02YzhBUDF6UWRpVkktMkJHUUczUmktSURfbEoy?oc=5",
-          "source": "Google 新闻 · 中文",
-          "sourceId": "gn-cn",
-          "tier": "b",
+          "title": "祝祖国时和岁稔物阜民丰",
+          "titleOrig": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%A5%9D%E7%A5%96%E5%9B%BD%E6%97%B6%E5%92%8C%E5%B2%81%E7%A8%94%E7%89%A9%E9%98%9C%E6%B0%91%E4%B8%B0%23&t=31&band_rank=10&Refer=top",
+          "source": "微博热搜",
+          "sourceId": "weibo",
+          "tier": "c",
           "cat": "cn",
           "region": "中国",
           "lang": "zh",
-          "publishedAt": "2026-12-31T16:21:55+00:00",
-          "desc": "国际媒体热议习近平主席新年贺词：传递中华文化“光彩熠熠”的魅力 中国新闻网学习手记·聆听新年贺词｜相互支撑的“人”字 立己达人的胸怀 新华网带着热爱和期许，一起奔赴二〇二七 新浪财经【央视快评】积聚奋发向上的力量 成就每个人的荣光和梦想 央视网习近平：幸福需要大家一起创造和守护 光明网",
+          "publishedAt": null,
+          "desc": "",
           "hotLabel": "",
-          "summary": "国际媒体关注习近平主席新年贺词，强调中华文化影响力。",
-          "analysis": "习近平主席的新年贺词在国际上引起热议，体现了中国文化的国际传播和软实力提升。这一事件背景是中国政府近年来推动中华文化走出去的政策意图，旨在提升国家形象和文化自信。关键影响包括增强国际社会对中华文化的认知和兴趣，以及促进文化交流与合作。后续走向可能包括更多文化交流活动和国际合作项目的开展。",
+          "summary": "网络传播祝福祖国的话语。",
+          "analysis": "这类祝福话语体现了民众对国家的良好祝愿，反映了社会和谐稳定的大背景。它有助于增强民族凝聚力，传递积极向上的社会情绪。后续可能成为网络热门话题，促进社会正能量的传播。",
           "keywords": [
-            "习近平",
-            "新年贺词",
-            "中华文化",
-            "国际传播",
-            "软实力"
+            "祝福祖国",
+            "社会和谐",
+            "民族凝聚力",
+            "正能量"
           ],
-          "category": "international",
-          "importance": 85,
-          "sources": [
-            {
-              "name": "Google 新闻 · 中文",
-              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QYlFPUzJtaFZLODJSd0dPb0xSZ0UwU2JKVTlOT2VuZURpN1pjaUdaazBhZDBTRWZ5Zjk5VjRMOFdIaTdvY0N5V0lxXy02YzhBUDF6UWRpVkktMkJHUUczUmktSURfbEoy?oc=5"
-            }
-          ],
-          "rank": 6
-        },
-        {
-          "title": "默茨呼吁推进养老金、医疗与长护改革",
-          "titleOrig": "德国总理默茨呼吁民众以坚定信心迎接新年：养老金、医疗与长护改革必须推进，否则福利国家难以为继 - DW.com",
-          "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNOExPcG5INm9TV1lBNTJmOGs4ZGk2WW9HNFh6OFlEUUtOcE5rSEtabE5CRkw4OWRjYWFtMnRzd3F5WHFmWXY5QmRkUlR1aUl6N1VTOTV1QjRtYzNJb0ZXbDN0OC1pNjNDWmVGU2c3Tzhwb3RONk13aXN6WHROOTF2VDBDX0tMQWt5VmRxSldsakd1aFZHMmJJV2RQMXVZMDBvUWpEOE9RblpwY0ZId0FQT1RHQ0l4NUZVUmNQZHVvOFBLX0NQNjNmSnpMN2JqWlpCZl91MlNITjdoNWFHcFpWMklNTGdlbFJ6SjJwRmZ5dFZ2TDJScExwaGM4SDNkZFpmVjhyTVFaZTN3dkduMkNWaHM5SE0xYnZhZGNIbnpnXzl1MVFPZ0hocnBZODBLZXhYSDE5YzNIZnNUdWtZVGlXVURZdDE3ckFRemxGNUtNU1PSAdACQVVfeXFMUDN0YkhDV2M3SkxRMlpuUnBrVEdFSjFpeVBLM0R2MTRhUUpqVjc0UVNjQnJ4LVc3R25TWi1JZlhxdmdZZWdqWFJucUhoOXpYZ0RRT290bkwyU1NZY1RDMHVxZDgxaEJNN25xazN6TGNuc2dpOERWY3pya3lJRlFub1JDQ25WckRhWWNEWGxVOXI3NjRORlZQSUl5S25TOFdKcDJyd2o4c2VITHBPZ1NsY3lsTUp4ZDhhdFJkMFBPb2Z2aFJBMVcxQzhwRFh5MGhWdjNWTnRFTWl5TFR1MG9ERllZbU5wNkJrVlJFSnlBUkdNS3pZMUFGamhDcXBrTlFfckYyME12bTlkNi1wM2RCVF9VMlU2MUNKUDNjdWEzcGVCLTJiNUdRRmM1aTFKMW9iUWVKVXhvQ3d6UlhuQmRZY1ZTVHowby1fTFpNUThGMXkz?oc=5",
-          "source": "Google 新闻 · 中文",
-          "sourceId": "gn-cn",
-          "tier": "b",
-          "cat": "cn",
-          "region": "中国",
-          "lang": "zh",
-          "publishedAt": "2026-12-31T11:07:23+00:00",
-          "desc": "德国总理默茨呼吁民众以坚定信心迎接新年：养老金、医疗与长护改革必须推进，否则福利国家难以为继 DW.com经济低迷，默茨吃老本：德国仍然是世界第三大经济体 观察者网默茨：乌克兰可能在春季实现停火 Uza.uz德国总理默茨新年致辞：“我们不能让分裂塑造我们的国家” RFI德总理默茨呼吁民众以信心和耐心迎接2027年 中国新闻网",
-          "hotLabel": "",
-          "summary": "德国总理默茨强调养老金、医疗与长护改革的重要性。",
-          "analysis": "默茨的讲话反映了德国在福利国家面临的经济压力和人口老龄化问题。养老金、医疗和长期护理改革的推进是为了确保福利国家的可持续性。这对德国国内民生和经济发展具有重要意义，同时也可能影响德国在国际社会中的地位。后续可能看到德国政府在这些领域的具体改革措施和政策调整。",
-          "keywords": [
-            "德国",
-            "养老金改革",
-            "医疗改革",
-            "长护改革",
-            "福利国家"
-          ],
-          "category": "international",
-          "importance": 85,
-          "sources": [
-            {
-              "name": "Google 新闻 · 中文",
-              "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNOExPcG5INm9TV1lBNTJmOGs4ZGk2WW9HNFh6OFlEUUtOcE5rSEtabE5CRkw4OWRjYWFtMnRzd3F5WHFmWXY5QmRkUlR1aUl6N1VTOTV1QjRtYzNJb0ZXbDN0OC1pNjNDWmVGU2c3Tzhwb3RONk13aXN6WHROOTF2VDBDX0tMQWt5VmRxSldsakd1aFZHMmJJV2RQMXVZMDBvUWpEOE9RblpwY0ZId0FQT1RHQ0l4NUZVUmNQZHVvOFBLX0NQNjNmSnpMN2JqWlpCZl91MlNITjdoNWFHcFpWMklNTGdlbFJ6SjJwRmZ5dFZ2TDJScExwaGM4SDNkZFpmVjhyTVFaZTN3dkduMkNWaHM5SE0xYnZhZGNIbnpnXzl1MVFPZ0hocnBZODBLZXhYSDE5YzNIZnNUdWtZVGlXVURZdDE3ckFRemxGNUtNU1PSAdACQVVfeXFMUDN0YkhDV2M3SkxRMlpuUnBrVEdFSjFpeVBLM0R2MTRhUUpqVjc0UVNjQnJ4LVc3R25TWi1JZlhxdmdZZWdqWFJucUhoOXpYZ0RRT290bkwyU1NZY1RDMHVxZDgxaEJNN25xazN6TGNuc2dpOERWY3pya3lJRlFub1JDQ25WckRhWWNEWGxVOXI3NjRORlZQSUl5S25TOFdKcDJyd2o4c2VITHBPZ1NsY3lsTUp4ZDhhdFJkMFBPb2Z2aFJBMVcxQzhwRFh5MGhWdjNWTnRFTWl5TFR1MG9ERllZbU5wNkJrVlJFSnlBUkdNS3pZMUFGamhDcXBrTlFfckYyME12bTlkNi1wM2RCVF9VMlU2MUNKUDNjdWEzcGVCLTJiNUdRRmM1aTFKMW9iUWVKVXhvQ3d6UlhuQmRZY1ZTVHowby1fTFpNUThGMXkz?oc=5"
-            }
-          ],
-          "rank": 7
-        },
-        {
-          "title": "伊朗战事担忧推动国际油价大涨",
-          "titleOrig": "伊朗战事担忧刺激国际油价大涨 - 新华网客户端",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUVZrTnZtODJVVEdnaDBUak05LWdlY1h2RjVIOW1uWEc0SG1jWkp4am5rTUlGRDByZ3dxQXZDLUo1M0dEMnZsWWNtQl9KeDNsbFZBdDFiOFNVX1pVWXBTTkV2eUJBWURBWUVYbjJrZE4tNmRJTHlWaXBQNUhxVThST3VOUk1JcHhEZGVYMVNudWEzZ252WUxXbUt3?oc=5",
-          "source": "Google 新闻 · 中文",
-          "sourceId": "gn-cn",
-          "tier": "b",
-          "cat": "cn",
-          "region": "中国",
-          "lang": "zh",
-          "publishedAt": "2026-12-31T15:49:20+00:00",
-          "desc": "伊朗战事担忧刺激国际油价大涨 新华网客户端国际油价31日显著上涨 新浪网黄金、原油，突然大涨 凤凰网财经国际油价下挫，美油跌破77美元，现货黄金失守3530美元，美股期指集体拉升，特朗普：鲁比奥正与古巴进行密集沟通，谈判进展顺利 ThePaper.cn国际油价30日显著下跌 中国日报网",
-          "hotLabel": "",
-          "summary": "伊朗战事担忧导致国际油价显著上涨。",
-          "analysis": "伊朗局势的不确定性是推动国际油价上涨的主要因素。这对全球能源市场、经济发展和民生产生了重要影响。后续可能看到国际油价波动加剧，对全球经济产生连锁反应。",
-          "keywords": [
-            "伊朗",
-            "油价上涨",
-            "能源市场",
-            "全球经济",
-            "不确定性"
-          ],
-          "category": "international",
-          "importance": 85,
-          "sources": [
-            {
-              "name": "Google 新闻 · 中文",
-              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUVZrTnZtODJVVEdnaDBUak05LWdlY1h2RjVIOW1uWEc0SG1jWkp4am5rTUlGRDByZ3dxQXZDLUo1M0dEMnZsWWNtQl9KeDNsbFZBdDFiOFNVX1pVWXBTTkV2eUJBWURBWUVYbjJrZE4tNmRJTHlWaXBQNUhxVThST3VOUk1JcHhEZGVYMVNudWEzZ252WUxXbUt3?oc=5"
-            }
-          ],
-          "rank": 8
-        },
-        {
-          "title": "证监会发布证券市场先行赔付指导意见",
-          "titleOrig": "证监会发布证券市场先行赔付指导意见 - 人民网财经",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfYmxjZFhYMS11c0N1NHVFV2Mxc0dKblZzZ2wxc2o4alQ3VXFNQmlQUWlNVXMxbS1zczdfdXNORkVSUldWZHZVWXM5TktTbFY2QlUzUmZ6ZGNNalh3ZlpiUEVjNDEybGd6aEZaeW53?oc=5",
-          "source": "Google 新闻 · 中文",
-          "sourceId": "gn-cn",
-          "tier": "b",
-          "cat": "cn",
-          "region": "中国",
-          "lang": "zh",
-          "publishedAt": "2026-12-31T15:05:00+00:00",
-          "desc": "证监会发布证券市场先行赔付指导意见 人民网财经中国证监会：推动更多先行赔付案例落地 切实保护好中小投资者合法权益 央视网证券市场先行赔付，并非“花钱了事”的权宜之计 搜狐网新浪网· 新浪网证监会：支持、鼓励实施先行赔付 凤凰网财经",
-          "hotLabel": "",
-          "summary": "证监会发布证券市场先行赔付指导意见。",
-          "analysis": "证监会发布先行赔付指导意见旨在保护中小投资者合法权益，推动证券市场健康发展。这对提高市场透明度、增强投资者信心具有积极作用。后续可能看到更多先行赔付案例的落地，对证券市场的治理和监管产生深远影响。",
-          "keywords": [
-            "证监会",
-            "先行赔付",
-            "中小投资者",
-            "证券市场",
-            "监管"
-          ],
-          "category": "economy",
+          "category": "society",
           "importance": 80,
           "sources": [
             {
-              "name": "Google 新闻 · 中文",
-              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfYmxjZFhYMS11c0N1NHVFV2Mxc0dKblZzZ2wxc2o4alQ3VXFNQmlQUWlNVXMxbS1zczdfdXNORkVSUldWZHZVWXM5TktTbFY2QlUzUmZ6ZGNNalh3ZlpiUEVjNDEybGd6aEZaeW53?oc=5"
+              "name": "微博热搜",
+              "url": "https://s.weibo.com/weibo?q=%23%E7%A5%9D%E7%A5%96%E5%9B%BD%E6%97%B6%E5%92%8C%E5%B2%81%E7%A8%94%E7%89%A9%E9%98%9C%E6%B0%91%E4%B8%B0%23&t=31&band_rank=10&Refer=top"
             }
           ],
-          "rank": 9
+          "rank": 5
         },
         {
-          "title": "警方回应南大碎尸案告破",
-          "titleOrig": "警方回应网传南大碎尸案告破",
+          "title": "警方回应网传南大碎尸案告破",
+          "titleOrig": "",
           "url": "https://www.zhihu.com/search?q=%E8%AD%A6%E6%96%B9%E5%9B%9E%E5%BA%94%E7%BD%91%E4%BC%A0%E5%8D%97%E5%A4%A7%E7%A2%8E%E5%B0%B8%E6%A1%88%E5%91%8A%E7%A0%B4",
           "source": "知乎热榜",
           "sourceId": "zhihu",
@@ -1072,13 +937,12 @@
           "desc": "",
           "hotLabel": "#3",
           "summary": "警方就南大碎尸案告破进行回应。",
-          "analysis": "南大碎尸案的告破体现了中国警方在打击犯罪、维护社会治安方面的决心和能力。这一事件背后反映了社会对于公共安全的关切，以及警方在侦破案件、保护人民生命财产安全方面的责任。案件告破对于受害者家属和社会公众都是一个交代，有助于恢复社会秩序和公众信心。后续可能包括对案件细节的进一步披露和对相关责任人的法律追究。",
+          "analysis": "南大碎尸案告破体现了警方打击犯罪的决心和能力。此事件背后是社会对法治的期待和对正义的追求。对社会稳定和公众安全感有积极影响。后续可能对案件细节进行详细披露，并对相关责任人进行追责。",
           "keywords": [
             "南大碎尸案",
             "警方回应",
-            "犯罪侦破",
-            "社会治安",
-            "公共安全"
+            "法治",
+            "社会安全"
           ],
           "category": "society",
           "importance": 80,
@@ -1088,14 +952,14 @@
               "url": "https://www.zhihu.com/search?q=%E8%AD%A6%E6%96%B9%E5%9B%9E%E5%BA%94%E7%BD%91%E4%BC%A0%E5%8D%97%E5%A4%A7%E7%A2%8E%E5%B0%B8%E6%A1%88%E5%91%8A%E7%A0%B4"
             }
           ],
-          "rank": 10
+          "rank": 6
         },
         {
-          "title": "反诈老陈自曝辞职后亏损百万",
+          "title": "2027第一条微博",
           "titleOrig": "",
-          "url": "https://www.zhihu.com/search?q=%E5%8F%8D%E8%AF%88%E8%80%81%E9%99%88%E8%87%AA%E6%9B%9D%E8%BE%9E%E8%81%8C%E5%90%8E%E4%BA%8F%E6%8D%9F%E7%99%BE%E4%B8%87",
-          "source": "知乎热榜",
-          "sourceId": "zhihu",
+          "url": "https://s.weibo.com/weibo?q=%232027%E7%AC%AC%E4%B8%80%E6%9D%A1%E5%BE%AE%E5%8D%9A%23&t=31&band_rank=5&Refer=top",
+          "source": "微博热搜",
+          "sourceId": "weibo",
           "tier": "c",
           "cat": "cn",
           "region": "中国",
@@ -1103,94 +967,220 @@
           "publishedAt": null,
           "desc": "",
           "hotLabel": "",
-          "summary": "知名反诈专家老陈辞职后自曝亏损百万。",
-          "analysis": "该事件揭示了反诈工作的艰辛和风险。对国内民生而言，提醒公众反诈工作的重要性，同时也反映了反诈工作在人力资源和资金支持方面的不足。后续可能推动政府和社会对反诈工作的更多关注和支持。",
+          "summary": "知名人士发布2027年第一条微博。",
+          "analysis": "知名人士的微博发布通常具有社会影响力，第一条微博可能包含对新一年的期望、对国家政策的看法或对民众的寄语。这反映了社会精英的声音和态度，对社会舆论有一定引导作用。后续可能引发网友的广泛讨论和解读。",
           "keywords": [
-            "反诈专家",
-            "老陈",
-            "辞职",
-            "反诈工作"
+            "微博",
+            "社会舆论",
+            "知名人士",
+            "新年寄语"
           ],
           "category": "society",
-          "importance": 80,
+          "importance": 75,
           "sources": [
             {
-              "name": "知乎热榜",
-              "url": "https://www.zhihu.com/search?q=%E5%8F%8D%E8%AF%88%E8%80%81%E9%99%88%E8%87%AA%E6%9B%9D%E8%BE%9E%E8%81%8C%E5%90%8E%E4%BA%8F%E6%8D%9F%E7%99%BE%E4%B8%87"
+              "name": "微博热搜",
+              "url": "https://s.weibo.com/weibo?q=%232027%E7%AC%AC%E4%B8%80%E6%9D%A1%E5%BE%AE%E5%8D%9A%23&t=31&band_rank=5&Refer=top"
+            }
+          ],
+          "rank": 7
+        },
+        {
+          "title": "新年启新程 开篇先清朗",
+          "titleOrig": "",
+          "url": "https://www.baidu.com/s?wd=%E6%96%B0%E5%B9%B4%E5%90%AF%E6%96%B0%E7%A8%8B%2B%E5%BC%80%E7%AF%87%E5%85%88%E6%B8%85%E6%9C%97",
+          "source": "百度热搜",
+          "sourceId": "baidu",
+          "tier": "c",
+          "cat": "cn",
+          "region": "中国",
+          "lang": "zh",
+          "publishedAt": null,
+          "desc": "",
+          "hotLabel": "",
+          "summary": "新年伊始，强调清朗网络环境的重要性。",
+          "analysis": "新年启新程，开篇先清朗体现了政府对网络环境整治的决心。这背后是政策意图对互联网内容的规范化管理，旨在营造一个健康、清朗的网络空间。对社会而言，这有助于提升网络安全意识，减少网络谣言和不良信息的传播。后续可能出台更多相关政策，加强网络监管，促进网络环境的持续改善。",
+          "keywords": [
+            "新年",
+            "网络环境",
+            "政策意图",
+            "清朗网络"
+          ],
+          "category": "society",
+          "importance": 75,
+          "sources": [
+            {
+              "name": "百度热搜",
+              "url": "https://www.baidu.com/s?wd=%E6%96%B0%E5%B9%B4%E5%90%AF%E6%96%B0%E7%A8%8B%2B%E5%BC%80%E7%AF%87%E5%85%88%E6%B8%85%E6%9C%97"
+            }
+          ],
+          "rank": 8
+        },
+        {
+          "title": "手机降价潮来了",
+          "titleOrig": "",
+          "url": "https://www.baidu.com/s?wd=%E6%89%8B%E6%9C%BA%E9%99%8D%E4%BB%B7%E6%BD%AE%E6%9D%A5%E4%BA%86",
+          "source": "百度热搜",
+          "sourceId": "baidu",
+          "tier": "c",
+          "cat": "cn",
+          "region": "中国",
+          "lang": "zh",
+          "publishedAt": null,
+          "desc": "",
+          "hotLabel": "",
+          "summary": "手机市场出现降价潮。",
+          "analysis": "手机降价潮可能由多种因素驱动，包括市场竞争加剧、厂商库存调整、原材料成本下降等。这将对消费者购买力提升和市场需求增加产生积极影响，但同时也可能对手机厂商的利润率造成压力。后续可能看到更多厂商参与降价竞争，市场格局可能发生变化。",
+          "keywords": [
+            "手机市场",
+            "降价潮",
+            "市场竞争",
+            "消费者购买力",
+            "厂商利润"
+          ],
+          "category": "economy",
+          "importance": 75,
+          "sources": [
+            {
+              "name": "百度热搜",
+              "url": "https://www.baidu.com/s?wd=%E6%89%8B%E6%9C%BA%E9%99%8D%E4%BB%B7%E6%BD%AE%E6%9D%A5%E4%BA%86"
+            }
+          ],
+          "rank": 9
+        },
+        {
+          "title": "孟子义央视跨年舞台太飒了",
+          "titleOrig": "",
+          "url": "https://www.baidu.com/s?wd=%E5%AD%9F%E5%AD%90%E4%B9%89%E5%A4%AE%E8%A7%86%E8%B7%A8%E5%B9%B4%E8%88%9E%E5%8F%B0%E5%A4%AA%E9%A3%92%E4%BA%86",
+          "source": "百度热搜",
+          "sourceId": "baidu",
+          "tier": "c",
+          "cat": "cn",
+          "region": "中国",
+          "lang": "zh",
+          "publishedAt": null,
+          "desc": "",
+          "hotLabel": "",
+          "summary": "孟子义在央视跨年舞台上表现惊艳。",
+          "analysis": "孟子义在央视跨年舞台上的出色表现体现了文化娱乐产业的繁荣和观众对高质量娱乐内容的追求。这也反映了媒体平台在文化传播中的重要作用。这一事件可能激发更多艺人参与公共文化活动，同时也可能促进媒体平台在内容创新和传播效果上的提升。后续可能会看到更多类似的文化娱乐活动，同时也可能引发关于媒体责任和文化传播的讨论。",
+          "keywords": [
+            "孟子义",
+            "央视",
+            "跨年",
+            "文化娱乐",
+            "媒体责任"
+          ],
+          "category": "society",
+          "importance": 75,
+          "sources": [
+            {
+              "name": "百度热搜",
+              "url": "https://www.baidu.com/s?wd=%E5%AD%9F%E5%AD%90%E4%B9%89%E5%A4%AE%E8%A7%86%E8%B7%A8%E5%B9%B4%E8%88%9E%E5%8F%B0%E5%A4%AA%E9%A3%92%E4%BA%86"
+            }
+          ],
+          "rank": 10
+        },
+        {
+          "title": "明星假唱现象消失",
+          "titleOrig": "明星假唱演都不演了",
+          "url": "https://www.baidu.com/s?wd=%E6%98%8E%E6%98%9F%E5%81%87%E5%94%B1%E6%BC%94%E9%83%BD%E4%B8%8D%E6%BC%94%E4%BA%86",
+          "source": "百度热搜",
+          "sourceId": "baidu",
+          "tier": "c",
+          "cat": "cn",
+          "region": "中国",
+          "lang": "zh",
+          "publishedAt": null,
+          "desc": "",
+          "hotLabel": "",
+          "summary": "明星假唱现象逐渐减少，演出质量提升。",
+          "analysis": "近年来，随着观众对娱乐质量要求的提高以及监管部门对演出市场的规范，明星假唱现象逐渐减少。这反映了我国文化市场的健康发展趋势，以及政策对娱乐行业规范化管理的意图。对国内民生而言，意味着观众将享受到更高品质的娱乐体验；对经济而言，有助于推动文化产业向高质量方向发展；后续可能的发展包括明星个人品牌价值的提升和演出市场的进一步规范。",
+          "keywords": [
+            "明星",
+            "假唱",
+            "演出市场",
+            "文化规范",
+            "观众体验"
+          ],
+          "category": "society",
+          "importance": 75,
+          "sources": [
+            {
+              "name": "百度热搜",
+              "url": "https://www.baidu.com/s?wd=%E6%98%8E%E6%98%9F%E5%81%87%E5%94%B1%E6%BC%94%E9%83%BD%E4%B8%8D%E6%BC%94%E4%BA%86"
             }
           ],
           "rank": 11
         },
         {
-          "title": "美国多地民众抗议对古巴袭击",
-          "titleOrig": "美国多地民众继续抗议对古巴的袭击 - 中国网新闻中心",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1HbDhOTktuRjZ5Rm9zcmhSRGNoMkFscnREOXh0SWx0VFM1UmVCX3RlZTJqeVhjaGN2NGx6b201NEp5enlTZWtTTDlycVVxNG9TWXk5QTNJcmktY3RhVVp0a3lQWjM0UThCVHhv?oc=5",
-          "source": "Google 新闻 · 中文",
-          "sourceId": "gn-cn",
-          "tier": "b",
+          "title": "央视跨年晚会",
+          "titleOrig": "",
+          "url": "https://www.zhihu.com/search?q=%E5%A4%AE%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%99%9A%E4%BC%9A",
+          "source": "知乎热榜",
+          "sourceId": "zhihu",
+          "tier": "c",
           "cat": "cn",
           "region": "中国",
           "lang": "zh",
-          "publishedAt": "2026-12-31T07:28:00+00:00",
-          "desc": "美国多地民众继续抗议对古巴的袭击 中国网新闻中心美军，想全面入侵？ 凤凰网“违法”“侵略” 百余国际法专家批美对古巴动武--国际 人民网民调：六成美国民众反对美国升级对古巴军事行动 新华网安理会吵翻了 ThePaper.cn",
-          "hotLabel": "",
-          "summary": "美国民众抗议对古巴的袭击，反对军事行动。",
-          "analysis": "美国民众对古巴袭击的抗议反映了国际社会对军事行动的普遍担忧。这一事件背景是国际法与人道主义原则的冲突，以及美国在古巴问题上的政策。关键影响包括对国际关系和地区稳定的潜在影响。后续走向可能涉及国际社会的调解和外交努力。",
+          "publishedAt": null,
+          "desc": "",
+          "hotLabel": "#2",
+          "summary": "央视举办跨年晚会，庆祝新年。",
+          "analysis": "央视跨年晚会是每年新年的一项重要文化活动，具有很高的社会关注度。它不仅是对过去一年的总结，也是对未来一年的展望。对于国内文化产业发展和媒体影响力有积极推动作用。后续可能继续举办，成为新年文化传统。",
           "keywords": [
-            "美国",
-            "抗议",
-            "古巴",
-            "军事行动",
-            "国际法"
+            "央视",
+            "跨年晚会",
+            "文化活动",
+            "新年传统"
           ],
-          "category": "international",
-          "importance": 75,
+          "category": "society",
+          "importance": 70,
           "sources": [
             {
-              "name": "Google 新闻 · 中文",
-              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1HbDhOTktuRjZ5Rm9zcmhSRGNoMkFscnREOXh0SWx0VFM1UmVCX3RlZTJqeVhjaGN2NGx6b201NEp5enlTZWtTTDlycVVxNG9TWXk5QTNJcmktY3RhVVp0a3lQWjM0UThCVHhv?oc=5"
+              "name": "知乎热榜",
+              "url": "https://www.zhihu.com/search?q=%E5%A4%AE%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%99%9A%E4%BC%9A"
             }
           ],
           "rank": 12
         },
         {
-          "title": "南沙跨年演唱会智能安保小队亮相",
-          "titleOrig": "跨年演唱会在南沙开演，一支智能“安保小队”在站岗 - huacheng.gz-cmc.com",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcnhtNXkwQTRXanMtYmdzZ25GSHJFbkw3N3M5SlJJWmFhb2RUMkstZE5qQlQycVdWbHU2TFI5MzEyQmE1VUVUMnlPeGNIa244cTJaQU1BcGNWUHRCU1JxLVN3bnBrRS1YMklTc3ptb1ZRSWJmNi04WjI5S09ocVl4b2xTdm9JTndVVVE?oc=5",
-          "source": "Google 新闻 · 中文",
-          "sourceId": "gn-cn",
-          "tier": "b",
+          "title": "准备迎接能量爆棚的2027年了吗",
+          "titleOrig": "",
+          "url": "https://www.baidu.com/s?wd=%E5%87%86%E5%A4%87%E8%BF%8E%E6%8E%A5%E8%83%BD%E9%87%8F%E7%88%86%E6%A3%9A%E7%9A%842027%E5%B9%B4%E4%BA%86%E5%90%97",
+          "source": "百度热搜",
+          "sourceId": "baidu",
+          "tier": "c",
           "cat": "cn",
           "region": "中国",
           "lang": "zh",
-          "publishedAt": "2026-12-31T13:22:57+00:00",
-          "desc": "跨年演唱会在南沙开演，一支智能“安保小队”在站岗 huacheng.gz-cmc.com跨年夜把时间交给现场，广州南沙这场热浪值得定好闹钟|芒果 TV|湖南卫视|跨年演唱会|节目单_新浪新闻 新浪网湖南卫视跨年演唱会节目单来了，你最想期待哪个？ 凤凰网率先解锁芒果跨年！超有排面的开场和回忆杀都在这 搜狐网线上线下联动破圈，华为视频携手芒果跨年晚会 “热浪同行” 驱动中国",
+          "publishedAt": null,
+          "desc": "",
           "hotLabel": "",
-          "summary": "南沙跨年演唱会采用智能安保小队，展现科技在安保领域的应用。",
-          "analysis": "南沙跨年演唱会的智能安保小队体现了中国在科技安保领域的进步。这背后反映了中国政府对于公共安全的高度重视，以及利用科技手段提升社会治理效率的意图。智能安保的应用不仅提高了安保工作的效率，也展示了科技在服务社会、保障人民安全方面的积极作用。未来，智能安保技术有望在更多公共场合得到应用，推动社会治理现代化。对国内民生而言，这有助于提升公共安全水平，对经济则可能带动相关科技产业的发展。后续走向可能包括智能安保技术的进一步推广和普及。",
+          "summary": "探讨2027年的发展趋势。",
+          "analysis": "2027年作为未来一年的展望，可能涉及多个领域的发展预期，如经济、科技、社会等。政策制定者和社会各界可能根据当前趋势和未来规划，对2027年进行预测和准备。后续将出现更多关于2027年发展趋势的分析和讨论。",
           "keywords": [
-            "南沙跨年演唱会",
-            "智能安保",
-            "科技应用",
-            "公共安全",
-            "社会治理"
+            "2027年",
+            "发展趋势",
+            "政策规划",
+            "社会预期",
+            "未来展望"
           ],
           "category": "society",
-          "importance": 75,
+          "importance": 70,
           "sources": [
             {
-              "name": "Google 新闻 · 中文",
-              "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcnhtNXkwQTRXanMtYmdzZ25GSHJFbkw3N3M5SlJJWmFhb2RUMkstZE5qQlQycVdWbHU2TFI5MzEyQmE1VUVUMnlPeGNIa244cTJaQU1BcGNWUHRCU1JxLVN3bnBrRS1YMklTc3ptb1ZRSWJmNi04WjI5S09ocVl4b2xTdm9JTndVVVE?oc=5"
+              "name": "百度热搜",
+              "url": "https://www.baidu.com/s?wd=%E5%87%86%E5%A4%87%E8%BF%8E%E6%8E%A5%E8%83%BD%E9%87%8F%E7%88%86%E6%A3%9A%E7%9A%842027%E5%B9%B4%E4%BA%86%E5%90%97"
             }
           ],
           "rank": 13
         },
         {
-          "title": "字节跳动禁止员工从事有偿求职辅导",
-          "titleOrig": "字节禁止员工从事有偿求职辅导",
-          "url": "https://www.zhihu.com/search?q=%E5%AD%97%E8%8A%82%E7%A6%81%E6%AD%A2%E5%91%98%E5%B7%A5%E4%BB%8E%E4%BA%8B%E6%9C%89%E5%81%BF%E6%B1%82%E8%81%8C%E8%BE%85%E5%AF%BC",
-          "source": "知乎热榜",
-          "sourceId": "zhihu",
+          "title": "李在明突然反应过来：明天不用上班",
+          "titleOrig": "",
+          "url": "https://www.baidu.com/s?wd=%E6%9D%8E%E5%9C%A8%E6%98%8E%E7%AA%81%E7%84%B6%E5%8F%8D%E5%BA%94%E8%BF%87%E6%9D%A5%EF%BC%9A%E6%98%8E%E5%A4%A9%E4%B8%8D%E7%94%A8%E4%B8%8A%E7%8F%AD",
+          "source": "百度热搜",
+          "sourceId": "baidu",
           "tier": "c",
           "cat": "cn",
           "region": "中国",
@@ -1198,62 +1188,62 @@
           "publishedAt": null,
           "desc": "",
           "hotLabel": "",
-          "summary": "字节跳动发布内部通知，禁止员工从事有偿求职辅导。",
-          "analysis": "字节跳动此举旨在规范内部员工行为，避免利益冲突，维护公司形象。此举反映了当前互联网行业对职业道德的重视，以及对求职市场秩序的维护。对国内民生而言，有助于减少求职市场的灰色地带，提高求职透明度。后续可能引发行业对职业道德的更多讨论和规范。",
+          "summary": "李在明意外发现不用上班的消息。",
+          "analysis": "这可能是对当前社会节奏和压力的一种讽刺。在快节奏的现代社会，人们常常感到工作压力巨大，甚至忘记了休息和放松的重要性。这一事件反映了社会对工作与生活平衡的关注，以及对于提高生活质量的需求。后续可能促使企业和政府采取措施，鼓励员工合理安排工作和休息时间，以减轻工作压力，提高工作效率和生活满意度。",
           "keywords": [
-            "字节跳动",
-            "求职辅导",
-            "职业道德",
-            "行业规范"
+            "李在明",
+            "工作压力",
+            "生活平衡",
+            "社会关注"
           ],
           "category": "society",
-          "importance": 75,
+          "importance": 70,
           "sources": [
             {
-              "name": "知乎热榜",
-              "url": "https://www.zhihu.com/search?q=%E5%AD%97%E8%8A%82%E7%A6%81%E6%AD%A2%E5%91%98%E5%B7%A5%E4%BB%8E%E4%BA%8B%E6%9C%89%E5%81%BF%E6%B1%82%E8%81%8C%E8%BE%85%E5%AF%BC"
+              "name": "百度热搜",
+              "url": "https://www.baidu.com/s?wd=%E6%9D%8E%E5%9C%A8%E6%98%8E%E7%AA%81%E7%84%B6%E5%8F%8D%E5%BA%94%E8%BF%87%E6%9D%A5%EF%BC%9A%E6%98%8E%E5%A4%A9%E4%B8%8D%E7%94%A8%E4%B8%8A%E7%8F%AD"
             }
           ],
           "rank": 14
         },
         {
-          "title": "美联储1月加息25个基点的概率为87.3%",
-          "titleOrig": "美联储1月加息25个基点的概率为87.3% - 东方财富",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAyU3RXbXctTFhQRi1wLXFXLXhpTzFNUV9rblNac0N2QjVFX2V0TEppbEZpdUJzZ2l5dzl4MXNxQTl5aVkyZEN2MHZ6aG91dFc0NHNUa1A1N001R1pXSTZkTFkwUUFuUQ?oc=5",
-          "source": "Google 新闻 · 中文",
-          "sourceId": "gn-cn",
-          "tier": "b",
+          "title": "黄晓明唱《上海滩》不跑调",
+          "titleOrig": "黄晓明唱《上海滩》完全没跑调",
+          "url": "https://www.baidu.com/s?wd=%E9%BB%84%E6%99%93%E6%98%8E%E5%94%B1%E3%80%8A%E4%B8%8A%E6%B5%B7%E6%BB%A9%E3%80%8B%E5%AE%8C%E5%85%A8%E6%B2%A1%E8%B7%91%E8%B0%83",
+          "source": "百度热搜",
+          "sourceId": "baidu",
+          "tier": "c",
           "cat": "cn",
           "region": "中国",
           "lang": "zh",
-          "publishedAt": "2026-12-31T22:14:38+00:00",
-          "desc": "美联储1月加息25个基点的概率为87.3% 东方财富美股三连跌 新浪财经美联储会议纪要：几乎所有与会者均认为有必要加息 中国日报网道指失守五万点，芯片股普跌与加息路径重定价 同花顺财经美股回调到什么程度美联储才会在意 股市下跌容忍度提高 中华网",
+          "publishedAt": null,
+          "desc": "",
           "hotLabel": "",
-          "summary": "市场预计美联储1月加息25个基点的概率高达87.3%。",
-          "analysis": "美联储加息预期对全球经济和金融市场有重要影响。加息可能抑制通货膨胀，但同时也可能对经济增长和金融市场稳定性产生负面影响。对于中国而言，美联储加息可能增加资本外流压力，影响人民币汇率和国内金融市场。",
+          "summary": "黄晓明演唱《上海滩》表现良好，获得网友好评。",
+          "analysis": "黄晓明演唱《上海滩》不跑调，体现了他在音乐方面的才华和努力。这一事件反映了我国娱乐行业对专业素质的重视，以及观众对明星综合能力的期待。对国内社会而言，有助于提升明星的公众形象；对经济而言，可能带动相关音乐产品的销售；后续可能的发展包括更多明星尝试跨界发展，以及音乐市场的进一步繁荣。",
           "keywords": [
-            "美联储",
-            "加息",
-            "金融市场",
-            "通货膨胀",
-            "经济影响"
+            "明星",
+            "音乐",
+            "专业素质",
+            "公众形象",
+            "音乐市场"
           ],
-          "category": "economy",
+          "category": "society",
           "importance": 70,
           "sources": [
             {
-              "name": "Google 新闻 · 中文",
-              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAyU3RXbXctTFhQRi1wLXFXLXhpTzFNUV9rblNac0N2QjVFX2V0TEppbEZpdUJzZ2l5dzl4MXNxQTl5aVkyZEN2MHZ6aG91dFc0NHNUa1A1N001R1pXSTZkTFkwUUFuUQ?oc=5"
+              "name": "百度热搜",
+              "url": "https://www.baidu.com/s?wd=%E9%BB%84%E6%99%93%E6%98%8E%E5%94%B1%E3%80%8A%E4%B8%8A%E6%B5%B7%E6%BB%A9%E3%80%8B%E5%AE%8C%E5%85%A8%E6%B2%A1%E8%B7%91%E8%B0%83"
             }
           ],
           "rank": 15
         },
         {
-          "title": "2027年手机国补正式退出",
+          "title": "湖南跨晚封神舞台来了",
           "titleOrig": "",
-          "url": "https://www.zhihu.com/search?q=2027%E5%B9%B4%E6%89%8B%E6%9C%BA%E5%9B%BD%E8%A1%A5%E6%AD%A3%E5%BC%8F%E9%80%80%E5%87%BA",
-          "source": "知乎热榜",
-          "sourceId": "zhihu",
+          "url": "https://www.baidu.com/s?wd=%E6%B9%96%E5%8D%97%E8%B7%A8%E6%99%9A%E5%B0%81%E7%A5%9E%E8%88%9E%E5%8F%B0%E6%9D%A5%E4%BA%86",
+          "source": "百度热搜",
+          "sourceId": "baidu",
           "tier": "c",
           "cat": "cn",
           "region": "中国",
@@ -1261,63 +1251,31 @@
           "publishedAt": null,
           "desc": "",
           "hotLabel": "",
-          "summary": "2027年起，中国将正式退出手机国补政策。",
-          "analysis": "手机国补政策的退出是市场化和产业升级的体现。这一政策调整反映了政府对市场机制的信任，以及对手机产业发展的信心。退出国补政策将促使手机产业更加注重创新和竞争力，对国内消费者而言，可能带来更多选择和更实惠的价格。对经济而言，这有助于推动手机产业向高质量发展转型。后续可能包括手机市场竞争加剧和产业结构的优化。",
+          "summary": "湖南卫视跨年晚会将推出特别舞台。",
+          "analysis": "湖南卫视跨年晚会作为年度文化盛事，其特别舞台的推出可能预示着文化娱乐领域的创新和竞争。这一活动对提升媒体影响力、推动文化产业发展具有重要意义。后续可能带动相关产业链的发展，如广告、旅游等。",
           "keywords": [
-            "手机国补",
-            "政策退出",
-            "市场机制",
-            "产业升级",
-            "经济发展"
+            "湖南卫视",
+            "跨年晚会",
+            "文化娱乐",
+            "媒体影响力",
+            "文化产业发展"
           ],
-          "category": "economy",
-          "importance": 70,
+          "category": "society",
+          "importance": 65,
           "sources": [
             {
-              "name": "知乎热榜",
-              "url": "https://www.zhihu.com/search?q=2027%E5%B9%B4%E6%89%8B%E6%9C%BA%E5%9B%BD%E8%A1%A5%E6%AD%A3%E5%BC%8F%E9%80%80%E5%87%BA"
+              "name": "百度热搜",
+              "url": "https://www.baidu.com/s?wd=%E6%B9%96%E5%8D%97%E8%B7%A8%E6%99%9A%E5%B0%81%E7%A5%9E%E8%88%9E%E5%8F%B0%E6%9D%A5%E4%BA%86"
             }
           ],
           "rank": 16
         },
         {
-          "title": "北京元旦假期多弱冷空气 供热单位持续保障",
-          "titleOrig": "北京元旦假期多弱冷空气 供热单位持续做好保障 - 新华网",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9yYnAyVnF2VFVnWE0yOTN0ZlJzcUVEN2FpcE83Q1V2cDR0akpEekY3RVVLN0tXT2lOTl9NSkljcUtqOEFDUXdCZUM4WEt2MnhKR3dkRXlfQm5qb1FtSHNEdERvbV9zZUk2VHZta25tS3VEQTZOZndkM296VWRUY1U?oc=5",
-          "source": "Google 新闻 · 中文",
-          "sourceId": "gn-cn",
-          "tier": "b",
-          "cat": "cn",
-          "region": "中国",
-          "lang": "zh",
-          "publishedAt": "2026-12-31T13:06:46+00:00",
-          "desc": "北京元旦假期多弱冷空气 供热单位持续做好保障 新华网今天北京有大风降温天气 最低气温将创立秋以来新低 央视网寒潮大风 节前晚高峰，北京发布节前出行提示 双预警来袭 中华网气象北京 新浪网今日“风冷模式”强劲输出，元旦假期气温逐步回升 搜狐网",
-          "hotLabel": "",
-          "summary": "北京元旦假期受弱冷空气影响，供热单位加强保障。",
-          "analysis": "北京元旦假期弱冷空气事件反映了城市气候变化的挑战和城市基础设施的重要性。这一事件背景是气候变化对城市生活的影响，以及政府在民生保障方面的责任。关键影响包括居民生活质量和城市运行安全。后续走向可能涉及更多气候适应性措施和基础设施升级。",
-          "keywords": [
-            "北京",
-            "元旦假期",
-            "弱冷空气",
-            "供热保障",
-            "气候变化"
-          ],
-          "category": "society",
-          "importance": 65,
-          "sources": [
-            {
-              "name": "Google 新闻 · 中文",
-              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9yYnAyVnF2VFVnWE0yOTN0ZlJzcUVEN2FpcE83Q1V2cDR0akpEekY3RVVLN0tXT2lOTl9NSkljcUtqOEFDUXdCZUM4WEt2MnhKR3dkRXlfQm5qb1FtSHNEdERvbV9zZUk2VHZta25tS3VEQTZOZndkM296VWRUY1U?oc=5"
-            }
-          ],
-          "rank": 17
-        },
-        {
-          "title": "多国提醒民众备现金",
+          "title": "邓超跨年嗨到被调侃疯了",
           "titleOrig": "",
-          "url": "https://www.zhihu.com/search?q=%E5%A4%9A%E5%9B%BD%E6%8F%90%E9%86%92%E6%B0%91%E4%BC%97%E5%A4%87%E7%8E%B0%E9%87%91",
-          "source": "知乎热榜",
-          "sourceId": "zhihu",
+          "url": "https://www.baidu.com/s?wd=%E9%82%93%E8%B6%85%E8%B7%A8%E5%B9%B4%E5%97%A8%E5%88%B0%E8%A2%AB%E8%B0%83%E4%BE%83%E7%96%AF%E4%BA%86",
+          "source": "百度热搜",
+          "sourceId": "baidu",
           "tier": "c",
           "cat": "cn",
           "region": "中国",
@@ -1325,85 +1283,117 @@
           "publishedAt": null,
           "desc": "",
           "hotLabel": "",
-          "summary": "多国提醒民众备现金，应对可能的经济风险。",
-          "analysis": "多国提醒民众备现金可能是对全球金融形势的担忧。这一现象可能反映了国际金融市场的不稳定性和不确定性，以及一些国家可能面临的经济风险。对于中国而言，这提醒了国内金融体系的稳定性和风险防范的重要性。后续可能包括各国加强金融监管、稳定金融市场和加强国际合作。",
+          "summary": "邓超跨年活动过于投入，被网友调侃。",
+          "analysis": "邓超在跨年活动中的表现反映了当代年轻人追求快乐、释放压力的生活态度。这也体现了娱乐文化的普及和娱乐消费的增长。这一事件可能促使更多人关注娱乐消费对个人生活的影响，以及如何平衡娱乐与生活。后续可能会看到更多类似的活动，同时也可能引发关于娱乐消费和社会价值观的讨论。",
           "keywords": [
-            "备现金",
-            "经济风险",
-            "金融市场",
-            "国际金融",
-            "风险防范"
+            "邓超",
+            "跨年",
+            "娱乐消费",
+            "生活态度",
+            "社会价值观"
           ],
-          "category": "international",
+          "category": "society",
           "importance": 65,
           "sources": [
             {
-              "name": "知乎热榜",
-              "url": "https://www.zhihu.com/search?q=%E5%A4%9A%E5%9B%BD%E6%8F%90%E9%86%92%E6%B0%91%E4%BC%97%E5%A4%87%E7%8E%B0%E9%87%91"
+              "name": "百度热搜",
+              "url": "https://www.baidu.com/s?wd=%E9%82%93%E8%B6%85%E8%B7%A8%E5%B9%B4%E5%97%A8%E5%88%B0%E8%A2%AB%E8%B0%83%E4%BE%83%E7%96%AF%E4%BA%86"
+            }
+          ],
+          "rank": 17
+        },
+        {
+          "title": "张凌赫戴苹果网套出场",
+          "titleOrig": "张凌赫戴个苹果网套就出场了",
+          "url": "https://www.baidu.com/s?wd=%E5%BC%A0%E5%87%8C%E8%B5%AB%E6%88%B4%E4%B8%AA%E8%8B%B9%E6%9E%9C%E7%BD%91%E5%A5%97%E5%B0%B1%E5%87%BA%E5%9C%BA%E4%BA%86",
+          "source": "百度热搜",
+          "sourceId": "baidu",
+          "tier": "c",
+          "cat": "cn",
+          "region": "中国",
+          "lang": "zh",
+          "publishedAt": null,
+          "desc": "",
+          "hotLabel": "",
+          "summary": "张凌赫戴苹果网套出席活动，引发网友关注。",
+          "analysis": "张凌赫戴苹果网套出场，是一种新颖的时尚表达，体现了年轻一代的个性化和创意。这一现象反映了我国社会文化的多元化，以及年轻人对时尚的独特见解。对国内社会而言，有助于推动时尚文化的创新和传播；对经济而言，可能带动相关时尚产品的销售；后续可能的发展包括更多明星或公众人物采用类似的时尚表达方式。",
+          "keywords": [
+            "明星",
+            "时尚",
+            "个性表达",
+            "社会文化",
+            "时尚产品"
+          ],
+          "category": "society",
+          "importance": 65,
+          "sources": [
+            {
+              "name": "百度热搜",
+              "url": "https://www.baidu.com/s?wd=%E5%BC%A0%E5%87%8C%E8%B5%AB%E6%88%B4%E4%B8%AA%E8%8B%B9%E6%9E%9C%E7%BD%91%E5%A5%97%E5%B0%B1%E5%87%BA%E5%9C%BA%E4%BA%86"
             }
           ],
           "rank": 18
         },
         {
-          "title": "璀璨烟花映维港 香港跨年启新章",
-          "titleOrig": "特写：璀璨烟花映维港 香港跨年启新章 - 中国新闻网",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB5WFc5YlJKa1JvU2hoLU5scVl4dmhnZnprck1iQUZLQmxSS1VHNm54aWVRVjA2bXNVQnE0aXFtUHpHMmY3TUNTVmI1aEdfRzlxMFBfaXhJZWk0eGFweDNjc01IN3NhTXFTcmc?oc=5",
-          "source": "Google 新闻 · 中文",
-          "sourceId": "gn-cn",
-          "tier": "b",
+          "title": "陆毅女儿贝儿首秀 台风好稳",
+          "titleOrig": "",
+          "url": "https://www.baidu.com/s?wd=%E9%99%86%E6%AF%85%E5%A5%B3%E5%84%BF%E8%B4%9D%E5%84%BF%E9%A6%96%E7%A7%80%2B%E5%8F%B0%E9%A3%8E%E5%A5%BD%E7%A8%B3",
+          "source": "百度热搜",
+          "sourceId": "baidu",
+          "tier": "c",
           "cat": "cn",
           "region": "中国",
           "lang": "zh",
-          "publishedAt": "2026-12-31T21:19:01+00:00",
-          "desc": "特写：璀璨烟花映维港 香港跨年启新章 中国新闻网深圳两口岸延长通关时间，元旦口岸通关指南来了！ 新浪财经一图速览｜盛事连连！香港迎2027新年活动精彩纷呈--大湾区频道 人民网香港历年最大规模烟花汇演来了 凤凰网2027年元旦假期将至，深港各口岸将迎新一轮出入境高峰 搜狐网",
+          "publishedAt": null,
+          "desc": "",
           "hotLabel": "",
-          "summary": "香港举行跨年烟花汇演，庆祝新年的到来。",
-          "analysis": "香港跨年烟花汇演是香港的传统活动，展现了香港的繁荣和活力。这一活动对提升香港的国际形象和市民的节日氛围有积极作用。同时，也反映了香港社会的稳定和开放。",
+          "summary": "陆毅女儿贝儿首次公开亮相，台风表现稳定。",
+          "analysis": "贝儿的首次公开亮相体现了明星家庭对孩子的培养和对公众形象的重视。这也反映了当前社会对青少年明星的关注和期待。这一事件可能激发更多家长对子女教育的关注，以及对于青少年成长环境的讨论。后续可能会看到更多明星子女的公开活动，同时也可能引发关于青少年成长和公众形象塑造的讨论。",
           "keywords": [
-            "香港",
-            "跨年烟花",
-            "社会活动",
-            "国际形象",
-            "节日氛围"
+            "陆毅",
+            "贝儿",
+            "明星子女",
+            "公众形象",
+            "教育"
           ],
           "category": "society",
-          "importance": 50,
+          "importance": 60,
           "sources": [
             {
-              "name": "Google 新闻 · 中文",
-              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB5WFc5YlJKa1JvU2hoLU5scVl4dmhnZnprck1iQUZLQmxSS1VHNm54aWVRVjA2bXNVQnE0aXFtUHpHMmY3TUNTVmI1aEdfRzlxMFBfaXhJZWk0eGFweDNjc01IN3NhTXFTcmc?oc=5"
+              "name": "百度热搜",
+              "url": "https://www.baidu.com/s?wd=%E9%99%86%E6%AF%85%E5%A5%B3%E5%84%BF%E8%B4%9D%E5%84%BF%E9%A6%96%E7%A7%80%2B%E5%8F%B0%E9%A3%8E%E5%A5%BD%E7%A8%B3"
             }
           ],
           "rank": 19
         },
         {
-          "title": "江西发布最新天气预报：降温5～7℃，阵风7级",
-          "titleOrig": "降温5～7℃！阵风7级！江西发布最新天气预报 - 新浪财经",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTzBoNWFvT0NvTTRPcTRwaXpzeW9mdUdpTEYxRHhCVUh0NTd1TWtlR01SVXZsMFZfeUxGWWNJTUJaRTZxSXBoeFV3R19FWG1kWGVOSGJaTm5TSGswODVoS0JIdWtfMkZtc2hyMjFmN1BmS1RUQ1lLZFR1cGZTZmh6cDZnWmotS0pvMjBZRlNjSE14RWRTVENGbGQ0QnJiRVJRVzBqNGttOGlFNEhndDUyajV3cWdNUXpMU0ZuSE1LLWhYeWUtVlVVV01LS2pYWHJWMFZYMm1FbU8?oc=5",
-          "source": "Google 新闻 · 中文",
-          "sourceId": "gn-cn",
-          "tier": "b",
+          "title": "沈腾贾玲cos动力火车",
+          "titleOrig": "",
+          "url": "https://www.baidu.com/s?wd=%E6%B2%88%E8%85%BE%E8%B4%BE%E7%8E%B2cos%E5%8A%A8%E5%8A%9B%E7%81%AB%E8%BD%A6",
+          "source": "百度热搜",
+          "sourceId": "baidu",
+          "tier": "c",
           "cat": "cn",
           "region": "中国",
           "lang": "zh",
-          "publishedAt": "2026-12-31T17:13:26+00:00",
-          "desc": "降温5～7℃！阵风7级！江西发布最新天气预报 新浪财经寒潮+大风双预警 部分地区风力可达9级 央视网中央气象台发布寒潮黄色预警：中东部大部气温普遍下降6～8℃，局地降温16℃以上 ThePaper.cn元旦假期江西以多云天气为主 需防范大风和低温 凤凰网江西寒潮登场！全国跨年夜穿衣指数地图出炉，外出该如何穿衣？ 中国青年网",
+          "publishedAt": null,
+          "desc": "",
           "hotLabel": "",
-          "summary": "江西发布寒潮和大风预警，预计气温将下降5～7℃，阵风达7级。",
-          "analysis": "此次寒潮和大风天气是自然气候现象，对当地居民生活造成一定影响。政府发布预警旨在提醒公众做好防寒保暖和防风措施。此类天气事件对社会生活的影响有限，但提醒了政府和社会对极端天气事件的应对能力。",
+          "summary": "沈腾贾玲模仿动力火车，引发网友热议。",
+          "analysis": "沈腾和贾玲模仿动力火车的事件，体现了娱乐圈的活跃氛围和明星之间的互动。这一现象反映了我国娱乐文化的多样性，以及观众对明星模仿秀的喜爱。对国内社会而言，有助于增进明星与粉丝之间的互动，促进娱乐文化的传播；对经济而言，可能带动相关周边产品的销售；后续可能的发展包括更多明星参与模仿秀，以及模仿秀节目形式的创新。",
           "keywords": [
-            "寒潮",
-            "大风",
-            "天气预报",
-            "公众安全",
-            "社会影响"
+            "明星",
+            "模仿",
+            "娱乐文化",
+            "粉丝互动",
+            "模仿秀"
           ],
           "category": "society",
-          "importance": 40,
+          "importance": 60,
           "sources": [
             {
-              "name": "Google 新闻 · 中文",
-              "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTzBoNWFvT0NvTTRPcTRwaXpzeW9mdUdpTEYxRHhCVUh0NTd1TWtlR01SVXZsMFZfeUxGWWNJTUJaRTZxSXBoeFV3R19FWG1kWGVOSGJaTm5TSGswODVoS0JIdWtfMkZtc2hyMjFmN1BmS1RUQ1lLZFR1cGZTZmh6cDZnWmotS0pvMjBZRlNjSE14RWRTVENGbGQ0QnJiRVJRVzBqNGttOGlFNEhndDUyajV3cWdNUXpMU0ZuSE1LLWhYeWUtVlVVV01LS2pYWHJWMFZYMm1FbU8?oc=5"
+              "name": "百度热搜",
+              "url": "https://www.baidu.com/s?wd=%E6%B2%88%E8%85%BE%E8%B4%BE%E7%8E%B2cos%E5%8A%A8%E5%8A%9B%E7%81%AB%E8%BD%A6"
             }
           ],
           "rank": 20
